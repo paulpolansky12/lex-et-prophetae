@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Out of Egypt</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+:root{
+  --paper:#EDF0F2; --paper-2:#E1E6EB; --ink:#1A2130; --ink-soft:#4F596A; --rule:#C2CAD4;
+  --judah:#24408A; --judah-tint:rgba(36,64,138,.11); --judah-strong:rgba(36,64,138,.28);
+  --israel:#74601A; --israel-tint:rgba(116,96,26,.11); --israel-strong:rgba(116,96,26,.28);
+  --band-a:#8A7425; --band-b:#C4B06A; --band-a-ink:#F6F3E6; --band-b-ink:#2A2410; --judah-ink:#EEF1F8;
+  --prophet:#9A2334; --prophet-tint:rgba(154,35,52,.09); --prophet-strong:rgba(154,35,52,.26);
+  --sheet:#F8F9FA; --shadow:0 -10px 32px rgba(18,24,38,.16);
+  --pc0:#0E7C78; --pc1:#7A3E9C; --pc2:#C0561A; --pc3:#B0263F; --pc4:#3D7B2A; --pc5:#2D5BC0; --pc6:#B0397F; --pc7:#9C760C;
+  --axis:30px; --gap:6px; --band:14px;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#121620; --paper-2:#1B212D; --ink:#E4E7EC; --ink-soft:#A5ADBA; --rule:#2F3746;
+    --judah:#94AAE6; --judah-tint:rgba(148,170,230,.12); --judah-strong:rgba(148,170,230,.30);
+    --israel:#D4BE6C; --israel-tint:rgba(212,190,108,.11); --israel-strong:rgba(212,190,108,.28);
+    --band-a:#B19C4D; --band-b:#5F5329; --band-a-ink:#16130A; --band-b-ink:#EDE5C6; --judah-ink:#10162A;
+    --prophet:#EA8C9C; --prophet-tint:rgba(234,140,156,.11); --prophet-strong:rgba(234,140,156,.28);
+    --sheet:#1A202B; --shadow:0 -10px 32px rgba(0,0,0,.5);
+    --pc0:#4CC3BD; --pc1:#BB8BDD; --pc2:#F28C4E; --pc3:#EF7287; --pc4:#82C76C; --pc5:#86A7F2; --pc6:#E87EC1; --pc7:#DCB64C;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --pc0:#4CC3BD; --pc1:#BB8BDD; --pc2:#F28C4E; --pc3:#EF7287; --pc4:#82C76C; --pc5:#86A7F2; --pc6:#E87EC1; --pc7:#DCB64C;
+  --paper:#121620; --paper-2:#1B212D; --ink:#E4E7EC; --ink-soft:#A5ADBA; --rule:#2F3746;
+  --judah:#94AAE6; --judah-tint:rgba(148,170,230,.12); --judah-strong:rgba(148,170,230,.30);
+  --israel:#D4BE6C; --israel-tint:rgba(212,190,108,.11); --israel-strong:rgba(212,190,108,.28);
+  --band-a:#B19C4D; --band-b:#5F5329; --band-a-ink:#16130A; --band-b-ink:#EDE5C6; --judah-ink:#10162A;
+  --prophet:#EA8C9C; --prophet-tint:rgba(234,140,156,.11); --prophet-strong:rgba(234,140,156,.28);
+  --sheet:#1A202B; --shadow:0 -10px 32px rgba(0,0,0,.5);
+  color-scheme:dark;
+}
+@media (min-width:720px){ :root{ --axis:42px; --gap:14px; --band:16px; } }
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"EB Garamond",Garamond,"Iowan Old Style","Palatino Linotype",Georgia,serif;font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+button:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gap)}
+
+/* Header */
+header{padding:40px 0 18px}
+h1{font-weight:500;font-size:clamp(2.5rem,9vw,4.6rem);line-height:1;letter-spacing:-.015em;margin:0 0 14px}
+.lede{max-width:36em;color:var(--ink-soft);margin:0 0 26px;font-size:1.08rem}
+.ledger{font-size:14px;line-height:1.4;align-items:start}
+.ledger p{margin:0}
+.ledger .lj{grid-column:1;color:var(--ink)}
+.ledger .lp{grid-column:2;color:var(--ink-soft);font-style:italic}
+.ledger .li{grid-column:3;text-align:right}
+.ledger b{font-weight:600;display:block;font-size:1.15rem;margin-bottom:2px}
+.ledger .lj b{color:var(--judah)} .ledger .li b{color:var(--israel)} .ledger .lp b{color:var(--prophet);font-style:normal}
+
+/* Sticky reading bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--rule);margin-top:18px}
+.bar-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px}
+.bar label{font-style:italic;color:var(--ink-soft)}
+select{font:inherit;font-size:16px;color:var(--ink);background:var(--paper-2);border:1px solid var(--rule);border-radius:4px;padding:3px 6px}
+.clear{font-size:15px;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;padding:4px}
+.clear[hidden]{display:none}
+.found{white-space:nowrap;overflow-x:auto;scrollbar-width:none;font-size:15px;padding:6px 0 4px;min-height:34px}
+.found::-webkit-scrollbar{display:none}
+.hint{color:var(--ink-soft);font-style:italic;margin-right:4px}
+.cols-head{font-size:15px;font-weight:600;padding:2px 0 6px}
+.cols-head .hj{grid-column:1;color:var(--judah);padding-left:calc(var(--band) + 6px)}
+.cols-head .hp{grid-column:2;color:var(--prophet)}
+.cols-head .hi{grid-column:3;color:var(--israel);text-align:right;padding-right:calc(var(--band) + 6px)}
+
+/* Chips */
+.chip{display:inline-flex;align-items:baseline;gap:4px;border:1px solid var(--cc,var(--rule));color:var(--ink);background:transparent;border-radius:999px;padding:1px 10px 2px;margin:2px 4px 2px 0;font-size:15px;line-height:1.35;white-space:nowrap}
+.chip small{font-size:12px;color:var(--ink-soft);font-style:italic}
+.c-judah{--cc:var(--judah)} .c-israel{--cc:var(--israel)} .c-prop{--cc:var(--prophet)} .c-neutral{--cc:var(--ink-soft)}
+.chip:hover{background:var(--paper-2)}
+
+/* Trunk: David to the split */
+.trunk{padding-top:14px}
+.node{--kc:var(--ink-soft);--kc-strong:var(--paper-2);display:flex;flex-direction:column;align-items:center;justify-self:center;width:100%;max-width:150px;padding:5px 8px 4px;border:1px solid var(--rule);background:var(--paper-2);border-radius:2px;line-height:1.15}
+.node .k-name{font-size:17px;font-weight:500}
+.node .k-years{font-size:12px;color:var(--ink-soft);font-variant-numeric:lining-nums tabular-nums}
+.stem{width:2px;height:14px;background:var(--ink-soft);justify-self:center}
+.t-note{font-size:13px;font-style:italic;color:var(--ink-soft);line-height:1.3;align-self:center}
+.fork{position:relative;height:30px}
+.fork span{position:absolute;display:block}
+.f-stem{left:calc(50% - 1px);top:0;width:2px;height:50%;background:var(--ink-soft)}
+.f-bar{top:calc(50% - 1px);height:2px;left:calc((100% - 2 * var(--gap)) / 6 - 1px);right:calc((100% - 2 * var(--gap)) / 6 - 1px);background:linear-gradient(to right,var(--judah) 50%,var(--israel) 50%)}
+.f-l,.f-r{top:50%;width:2px;height:50%}
+.f-l{left:calc((100% - 2 * var(--gap)) / 6 - 1px);background:var(--judah)}
+.f-r{right:calc((100% - 2 * var(--gap)) / 6 - 1px);background:var(--israel)}
+
+/* Chart */
+.chart{position:relative;grid-template-rows:100%}
+.col{position:relative;z-index:1}
+.overlay{position:absolute;inset:0;z-index:0;pointer-events:none}
+.gl{position:absolute;left:var(--axis);right:0;height:1px;background:var(--rule);opacity:.55}
+.axis span{position:absolute;right:4px;font-size:11.5px;color:var(--ink-soft);transform:translateY(-50%);font-variant-numeric:lining-nums tabular-nums;background:var(--paper);padding:0 2px}
+
+.k{position:absolute;left:0;right:0;display:flex;flex-direction:column;justify-content:flex-start;gap:1px;padding:6px 7px;border:1px solid var(--rule);border-radius:2px;text-align:left;overflow:hidden;line-height:1.2}
+.k-judah{--kc:var(--judah);--kc-strong:var(--judah-strong);--tint:var(--judah-tint);padding-left:calc(var(--band) + 6px)}
+.k-israel{--kc:var(--israel);--kc-strong:var(--israel-strong);--tint:var(--israel-tint);padding-right:calc(var(--band) + 6px);align-items:flex-end;text-align:right}
+.k .k-name{font-size:15px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.k .k-years{font-size:12px;color:var(--ink-soft);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.glyph{font-weight:600;color:var(--kc);margin-left:2px}
+.v-right{background:var(--tint)}
+.v-mixed{background-image:repeating-linear-gradient(135deg,var(--tint) 0 4px,transparent 4px 8px)}
+.usurper{border-style:dashed;border-color:var(--prophet)}
+.k:hover{border-color:var(--kc)}
+@media (min-width:720px){ .k .k-name{font-size:17px} .k .k-years{font-size:13px} }
+
+.band{position:absolute;width:var(--band);z-index:2;pointer-events:none;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:1px}
+.band i{writing-mode:vertical-rl;font-style:normal;font-size:11px;letter-spacing:.03em;white-space:nowrap}
+.band-j{left:0;background:var(--judah);color:var(--judah-ink)}
+.band-break{left:0;background:repeating-linear-gradient(135deg,var(--judah) 0 2px,transparent 2px 6px)}
+.band-a{right:0;background:var(--band-a);color:var(--band-a-ink)}
+.band-b{right:0;background:var(--band-b);color:var(--band-b-ink)}
+
+.fall{position:absolute;left:0;right:0;padding:8px;border:1px solid var(--rule);border-radius:2px;font-size:13.5px;line-height:1.3;text-align:left;background:repeating-linear-gradient(135deg,var(--tint) 0 5px,transparent 5px 11px)}
+.fall b{display:block;font-size:15px;font-weight:600;color:var(--kc)}
+.fall span{color:var(--ink-soft);font-style:italic}
+.fall.k-israel{text-align:right}
+
+.p{--kc:var(--pc);--kc-strong:var(--prophet-strong);position:absolute;right:0;height:28px;display:flex;align-items:center;gap:3px;padding:0 6px;font-size:14px;line-height:1;background:var(--pbg,var(--prophet-tint));border-left:4px solid var(--pc);border-radius:0 3px 3px 0;white-space:nowrap;overflow:hidden}
+.p span{overflow:hidden;text-overflow:ellipsis}
+.p .bk{color:var(--pc);font-size:13px;flex:none}
+.p.static{position:relative;right:auto;justify-self:start;align-self:center}
+.to-israel{--pc:var(--israel);--pbg:var(--israel-tint)} .to-judah,.to-united{--pc:var(--judah);--pbg:var(--judah-tint)} .to-both,.to-exile,.to-nations{--pc:var(--prophet);--pbg:var(--prophet-tint)}
+.pc0{--pc:var(--pc0)} .pc1{--pc:var(--pc1)} .pc2{--pc:var(--pc2)} .pc3{--pc:var(--pc3)} .pc4{--pc:var(--pc4)} .pc5{--pc:var(--pc5)} .pc6{--pc:var(--pc6)} .pc7{--pc:var(--pc7)}
+.hl{position:absolute;width:3px;background:var(--pc);opacity:.8;border-radius:2px;pointer-events:none}
+.hl.on{opacity:1;width:4px}
+@media (min-width:720px){ .p{font-size:15px} }
+
+/* States */
+.is-sel{outline:2px solid var(--kc);outline-offset:-1px;z-index:3}
+.chart-wrap.filtering [data-id]:not(.hit){opacity:.28}
+.chart-wrap.filtering .hl:not(.on){opacity:.1}
+.chart-wrap [data-id].hit{background-color:var(--kc-strong);border-color:var(--kc)}
+@media (prefers-reduced-motion:no-preference){ .chart-wrap [data-id]{transition:opacity .18s ease} }
+
+/* Key & lower sections */
+.key{margin:22px auto 0;display:grid;grid-template-columns:1fr;gap:10px;font-size:15.5px;line-height:1.45}
+@media (min-width:720px){ .key{grid-template-columns:1fr 1fr;column-gap:32px} }
+.key p{margin:0;display:flex;gap:10px;align-items:flex-start}
+.sw{flex:none;width:18px;height:20px;margin-top:2px;border-radius:1px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px}
+.sw-david{background:var(--judah)}
+.sw-dyn{background:linear-gradient(var(--band-a) 0 30%,var(--band-b) 30% 55%,var(--band-a) 55% 75%,var(--band-b) 75%)}
+.sw-v{background:var(--judah-tint);color:var(--judah);border:1px solid var(--rule)}
+.sw-p{background:var(--prophet-tint);color:var(--prophet);border-left:3px solid var(--prophet)}
+
+.lower{max-width:700px;margin:0 auto;padding:56px 14px 30vh}
+.lower h2{font-weight:500;font-size:1.9rem;line-height:1.1;margin:44px 0 6px}
+.lower h2:first-child{margin-top:0}
+.lower > p{margin:0 0 14px}
+.clashes{display:grid;gap:18px;margin-top:14px}
+.clashes article h3{font-size:1.15rem;font-weight:600;margin:0 0 2px}
+.clashes article p{margin:0 0 4px}
+.notes p{font-size:16px;color:var(--ink-soft);margin:0 0 10px}
+
+/* Prophet guide */
+.g-nav{margin:6px 0;line-height:1.9}
+.g-nav span{font-style:italic;color:var(--ink-soft);margin-right:6px;font-size:15px}
+.g-era{font-size:1.3rem;font-weight:600;margin:44px 0 2px}
+.g-era-n{margin:0 0 6px;color:var(--ink-soft);font-style:italic;font-size:16px}
+.g{border-left:4px solid var(--pc);padding:4px 0 6px 16px;margin:22px 0 34px;border-radius:0 4px 4px 0}
+@media (prefers-reduced-motion:no-preference){ .g{transition:background-color .8s ease} }
+.g.flash{background:var(--prophet-tint)}
+.g h4{font-size:1.6rem;font-weight:500;line-height:1.1;margin:0;outline:none}
+.g .g-meta{margin:3px 0 10px;color:var(--ink-soft);font-style:italic;font-size:16px}
+.g h5{font-size:1rem;font-weight:600;font-style:italic;margin:16px 0 2px}
+.g p{margin:0 0 6px}
+.g-m{margin:4px 0 0;padding-left:1.3em}
+.g-m li{margin:0 0 13px;padding-left:2px}
+.g-m li b{font-weight:600}
+.g-d{display:block;margin-top:2px}
+.g-m cite{font-style:normal;color:var(--ink-soft);font-size:15px;font-variant-numeric:lining-nums}
+.g-back{margin-top:8px;font-size:15px;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+.guide-link{display:inline-block;margin:4px 0 4px;padding:5px 14px;border:1px solid var(--prophet);color:var(--prophet);border-radius:999px;font-size:16px}
+.guide-link:hover{background:var(--prophet-tint)}
+a.guide-link{text-decoration:none}
+.g-deep{margin:4px 0 0}
+.g-deep p{margin:0 0 13px}
+.g-deep b{font-weight:600}
+.xref{display:inline;padding:0;font:inherit;color:var(--prophet);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.g-mom summary{cursor:pointer;font-weight:600;font-style:italic;margin:16px 0 4px}
+.g-mom[open] summary{margin-bottom:8px}
+.th{margin:18px 0 24px}
+.th h3{font-size:1.15rem;font-weight:600;margin:0 0 2px}
+.th p{margin:0}
+.home-link{margin:0 0 10px;font-size:16px}
+.home-link a{color:var(--ink-soft);text-underline-offset:3px}
+.page-nav{font-size:16px;color:var(--ink-soft)}
+.page-nav a{color:var(--prophet);text-underline-offset:3px}
+.lower h2{scroll-margin-top:150px}
+.era-strip{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:14px 0 6px;font-size:16px;line-height:1.4}
+.era-strip dt{color:var(--ink-soft);white-space:nowrap;font-variant-numeric:lining-nums}
+.era-strip dd{margin:0}
+.nb{border-left:4px solid var(--ink-soft);padding:4px 0 6px 16px;margin:24px 0 32px}
+.nb h3{font-size:1.6rem;font-weight:500;line-height:1.1;margin:0}
+.nb h3 span{font-size:1.1rem;color:var(--ink-soft)}
+.nb .nb-meta{margin:3px 0 10px;color:var(--ink-soft);font-style:italic;font-size:16px}
+.nb p{margin:0 0 8px}
+.nb h5{font-size:1rem;font-weight:600;font-style:italic;margin:14px 0 4px}
+.nb-r{margin:0 0 8px;padding-left:1.2em}
+.nb-r li{margin:0 0 8px}
+.nb-r cite{font-style:normal;color:var(--ink-soft);font-size:15px}
+
+/* Detail sheet */
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--sheet);border-top:1px solid var(--rule);box-shadow:var(--shadow);max-height:min(66vh,680px);overflow-y:auto;overscroll-behavior:contain;transform:translateY(105%);padding:16px 20px calc(22px + env(safe-area-inset-bottom,0px))}
+.sheet.open{transform:none}
+@media (prefers-reduced-motion:no-preference){ .sheet{transition:transform .22s ease} }
+.sheet-inner{max-width:680px;margin:0 auto;position:relative}
+.close{position:absolute;top:-4px;right:-6px;width:40px;height:40px;font-size:28px;line-height:1;color:var(--ink-soft)}
+.sheet h2{font-weight:500;font-size:2rem;line-height:1.05;margin:0 44px 2px 0;outline:none}
+.sh-sub{font-style:italic;color:var(--ink-soft);margin:0}
+.sh-aka{margin:4px 0 0;font-size:16px}
+.sh-aka span{color:var(--ink-soft)}
+.facts{display:grid;grid-template-columns:6.4em 1fr;gap:4px 12px;margin:14px 0;font-size:16.5px;line-height:1.4}
+.facts dt{font-style:italic;color:var(--ink-soft)}
+.facts dd{margin:0}
+.facts .vn{display:block;color:var(--ink-soft);font-size:15px}
+.facts .glyph{--kc:var(--ink);margin:0 3px 0 0}
+.sum{margin:0 0 12px}
+.sheet h3{font-size:1rem;font-weight:600;font-style:italic;margin:14px 0 4px}
+.refs{margin:0;font-variant-numeric:lining-nums}
+.clash{margin-top:16px;padding-top:10px;border-top:1px solid var(--rule)}
+.clash p{margin:0 0 8px;font-size:16px}
+
+@media print{
+  .bar,.sheet{display:none}
+  body{background:#fff;color:#000}
+  .chart-wrap.filtering [data-id]{opacity:1}
+  .lower{padding-bottom:0}
+}
+
+/* Samuel page */
+.reigns{font-size:14px;line-height:1.4;gap:14px}
+.reigns p{margin:0}
+.reigns b{font-weight:600;display:block;font-size:1.15rem;margin-bottom:2px}
+.reigns .rs b{color:var(--israel)} .reigns .rd b,.reigns .ro b{color:var(--judah)}
+.reigns .ro{text-align:right}
+.story{max-width:700px;margin:0 auto;padding:26px 14px 0}
+.story > h2,.lower h2{font-weight:500;font-size:1.9rem;line-height:1.1;margin:0 0 6px;scroll-margin-top:110px}
+.story > p{margin:0 0 10px}
+.verbs{font-size:15.5px;line-height:1.7;color:var(--ink-soft);margin:0 0 6px}
+.verbs span{white-space:nowrap;margin-right:10px}
+.verbs i{font-style:normal;font-weight:600;color:var(--tc)}
+.act{position:relative;margin:34px 0 4px;padding-left:30px}
+.act h3{font-size:1.45rem;font-weight:500;line-height:1.1;margin:0}
+.act p{margin:2px 0 0;font-style:italic;color:var(--ink-soft);font-size:16px}
+.a0,.a1,.a2{--ac:var(--judah)} .a3,.a4,.a5{--ac:var(--israel)}
+.scenes{list-style:none;margin:0;padding:0;position:relative}
+.scenes::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;background:var(--rule)}
+.scene{position:relative;padding:14px 0 18px 30px;scroll-margin-top:110px;border-radius:4px}
+.scene::before{content:"";position:absolute;left:1px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:2px solid var(--ac)}
+.scene.here{background:var(--judah-tint)}
+.scene.here::before{background:var(--ac)}
+@media (prefers-reduced-motion:no-preference){ .scene{transition:background-color .4s ease} }
+.scene h4{font-size:1.3rem;font-weight:500;line-height:1.15;margin:0;outline:none}
+.sc-ref{margin:1px 0 6px;font-size:15px;color:var(--ink-soft);font-variant-numeric:lining-nums}
+.sc-ref span{font-style:italic;margin-left:6px}
+.sc-n{margin:0 0 8px}
+.sc-who{margin:0 0 8px;line-height:1.9}
+.evs{list-style:none;margin:0;padding:0}
+.ev{--tc:var(--ink-soft);border-left:3px solid var(--tc);padding:1px 0 1px 11px;margin:0 0 11px;font-size:16.5px;line-height:1.45}
+.ev .vb{color:var(--tc);font-weight:600;font-style:italic}
+.ev cite{font-style:normal;color:var(--ink-soft);font-size:14.5px;margin-left:5px;white-space:nowrap;font-variant-numeric:lining-nums}
+.ev .nt{display:block;color:var(--ink-soft);font-size:15.5px}
+.ev .who{font-weight:600}
+.ev .who.plain{font-weight:500}
+.t-anoint{--tc:var(--pc7)} .t-save{--tc:var(--pc4)} .t-betray{--tc:var(--pc2)} .t-kill{--tc:var(--pc3)} .t-rebuke{--tc:var(--pc1)}
+.pn{display:inline;padding:0;font:inherit;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1.5px;text-underline-offset:3px}
+.pn:hover{text-decoration-color:var(--ink)}
+.c-saul{--cc:var(--israel)} .c-men{--cc:var(--ink-soft)} .c-dav{--cc:var(--judah)}
+
+.cast h3{font-size:1.15rem;font-weight:600;margin:26px 0 4px}
+.cast-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.cast-row{display:grid;grid-template-columns:8.2em 1fr;gap:10px;width:100%;text-align:left;padding:8px 2px;border-bottom:1px solid var(--rule);line-height:1.3}
+.cast-row b{font-weight:600}
+.cast-row span{color:var(--ink-soft);font-size:16px}
+.cast-row:hover{background:var(--paper-2)}
+
+.sheet .evs{margin-top:4px}
+.sheet .ev{font-size:16px}
+.sc-link{display:inline;padding:0;font:inherit;font-size:14.5px;font-style:italic;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.sc-chips{line-height:1.9}
+/* Deep dives */
+.dive{margin:12px 0 4px;border:1px solid var(--rule);border-left:4px solid var(--ac);border-radius:0 4px 4px 0;background:var(--paper-2);scroll-margin-top:110px}
+.dive summary{list-style:none;cursor:pointer;padding:10px 12px 11px;display:block}
+.dive summary::-webkit-details-marker{display:none}
+.dv-k{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ac);font-weight:600}
+.dv-t{display:block;font-size:1.2rem;font-weight:600;line-height:1.2;margin:1px 0 1px}
+.dv-r{display:block;font-size:14.5px;color:var(--ink-soft);font-variant-numeric:lining-nums}
+.dv-l{display:block;margin-top:5px;font-size:16.5px;line-height:1.45}
+.dv-more{display:inline-block;margin-top:6px;font-size:14.5px;font-style:italic;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+.dv-more .c,.dive[open] .dv-more .o{display:none}
+.dive[open] .dv-more .c{display:inline}
+.dv-body{padding:0 12px 6px;border-top:1px solid var(--rule)}
+.dv-body h5{font-size:1rem;font-weight:600;font-style:italic;margin:14px 0 4px}
+.dv-body p{margin:0 0 11px;font-size:17px;line-height:1.55}
+.dv-body p b{font-weight:600}
+.chs{margin:6px 0 4px}
+.chs summary{cursor:pointer;font-size:15.5px;font-style:italic;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;padding:2px 0}
+.chs ul{list-style:none;margin:6px 0 0;padding:0}
+.chs li{font-size:16px;line-height:1.45;margin:0 0 9px;padding:2px 0 2px 10px;border-left:3px solid var(--rule);scroll-margin-top:120px}
+.chs li b{font-weight:600;font-variant-numeric:lining-nums;margin-right:4px}
+.chs li.here{border-left-color:var(--ac);background:var(--paper)}
+.lead-in a,.notes a,#prophets+p a{color:var(--prophet)}
+.lead-in{font-size:16.5px;color:var(--ink-soft)}
+.lead-in b{color:var(--ink);font-weight:600}
+.split-next{margin:18px 0 0;padding:10px 12px;border:1px solid var(--rule);border-radius:2px;font-size:15.5px;line-height:1.4;color:var(--ink-soft)}
+.split-next b{display:block;color:var(--ink);font-weight:600}
+.rulers{list-style:none;margin:10px 0 0;padding:0}
+.rulers li{margin:0 0 14px;padding-left:12px;border-left:3px solid var(--judah);font-size:16.5px;line-height:1.45}
+.rulers li b{font-weight:600}
+.rulers li span{display:block;font-size:14.5px;color:var(--ink-soft);font-style:italic;margin-bottom:2px}
+.dv-close{margin:2px 0 8px;font-size:14.5px;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+.c-dive{--cc:var(--judah);font-weight:600}
+a.xref{color:var(--prophet)}
+a.guide-link{text-decoration:none}
+.hint .sc-link{font-style:normal;color:var(--ink);font-size:15px}
+
+/* Genesis page: family lists */
+.fam-list{margin:8px 0 34px}
+.fam-list h3{font-size:1.3rem;font-weight:600;margin:28px 0 2px;scroll-margin-top:120px}
+.fam-intro{font-size:16px;color:var(--ink-soft);margin:0 0 6px}
+.fam-ctl{font-size:14.5px;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;margin:0 14px 8px 0;padding:4px 0}
+ul.ft{list-style:none;margin:0;padding:0}
+ul.ft ul.ft{margin-left:10px;padding-left:9px;border-left:2px solid var(--rule)}
+ul.ft[hidden]{display:none}
+.fn{margin:0;padding:0;scroll-margin-top:130px}
+.fr{display:flex;align-items:baseline;gap:5px;padding:6px 2px;border-bottom:1px solid var(--rule);line-height:1.35;border-radius:2px}
+@media (prefers-reduced-motion:no-preference){ .fr{transition:background-color .6s ease} }
+.fn.flash>.fr{background:var(--judah-tint)}
+.ftg{flex:none;width:26px;min-height:26px;font-size:15px;line-height:1.35;color:var(--ink-soft);text-align:center;border-radius:4px}
+button.ftg{color:var(--ink);background:var(--paper-2);border:1px solid var(--rule)}
+.fgen{flex:none;width:1.7em;font-size:13px;color:var(--ink-soft);font-variant-numeric:lining-nums tabular-nums;text-align:right}
+.fb{flex:1;min-width:0}
+.fmark{color:var(--judah);font-size:12px}
+.fpr>.fr .pn{text-decoration-color:var(--judah)}
+.fage{font-size:14px;color:var(--ink-soft);font-style:italic;white-space:nowrap}
+.fnote{display:block;font-size:15.5px;color:var(--ink-soft)}
+.fm{font-size:14.5px;font-style:italic;color:var(--ink-soft);padding:9px 2px 2px 33px}
+.fam-key{font-size:15.5px;color:var(--ink-soft)}
+.th p b{font-weight:600}
+
+.tg{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--rule);border-radius:3px;padding:0 5px;margin:0 5px 0 0;line-height:1.55;color:var(--ink-soft);vertical-align:1px;font-style:normal;white-space:nowrap}
+.tg-s{border-color:var(--judah);color:var(--judah)}
+.tg-l{border-color:var(--israel);color:var(--israel)}
+.tg-t{border-color:var(--prophet);color:var(--prophet)}
+.strand-key{font-size:15.5px;color:var(--ink-soft);line-height:1.9}
+.blk{position:relative;margin:2px 0 8px 30px;padding:8px 12px 8px;border:1px dashed var(--rule);border-radius:3px;scroll-margin-top:110px}
+.blk.here{background:var(--israel-tint);border-style:solid}
+.blk h4{font-size:1.1rem;font-weight:500;line-height:1.2;margin:2px 0 0;outline:none}
+.blk-k{margin:0;font-size:13.5px;color:var(--ink-soft)}
+.blk .sc-ref{margin:0 0 3px}
+.blk-n{margin:0 0 2px;font-size:16px;line-height:1.4;color:var(--ink-soft)}
+.blk-go{margin:5px 0 0;font-size:14.5px;font-style:italic;color:var(--ink-soft)}
+.sc-dt{margin:0 0 9px;padding:6px 10px 7px;border-left:3px solid var(--israel);background:var(--paper);font-size:16px;line-height:1.42}
+.sc-dt b{font-weight:600;display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--israel)}
+.road{list-style:none;margin:12px 0 0;padding:0}
+.road li{position:relative;padding:0 0 13px 20px;border-left:2px solid var(--rule);margin-left:7px}
+.road li:last-child{border-left-color:transparent}
+.road li::before{content:"";position:absolute;left:-7px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--judah)}
+.road b{font-weight:600}
+.road cite,.texts cite{font-style:normal;font-size:14.5px;color:var(--ink-soft);margin-left:5px;font-variant-numeric:lining-nums}
+.road .rd-d{display:block;font-size:14.5px;font-style:italic;color:var(--ink-soft)}
+.road .rd-n,.texts .tx-n{display:block;font-size:16px;line-height:1.4}
+.texts{list-style:none;margin:12px 0 0;padding:0}
+.texts li{margin:0 0 12px;padding:1px 0 1px 11px;border-left:3px solid var(--rule)}
+.texts b{font-weight:600}
+.reigns.four{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+.reigns.four .ro{text-align:left}
+@media(min-width:720px){.reigns.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <p class="home-link" id="home-link" hidden><a href="./">Lex et Prophetae</a></p>
+  <h1>Out of Egypt</h1>
+  <p class="lede">Exodus, Leviticus, Numbers and Deuteronomy, read as one story: out of Egypt, a year at Sinai, forty years in the desert, and Moses’s last words on the plains of Moab. This page follows the narrative and steps over the law and the tabernacle, marking each block where it falls. Choose the chapter you’re reading to see which strand it belongs to and jump to its place. Tap any name for that person’s whole story.</p>
+  <div class="reigns grid four">
+    <p class="rs"><b>Egypt</b>Exodus 1–18. Slavery, the plagues, the sea.</p>
+    <p class="rd"><b>Sinai</b>Exodus 19 to Numbers 10. Covenant, calf, tent.</p>
+    <p class="rd"><b>The wilderness</b>Numbers 10–21. The refusal, and forty years.</p>
+    <p class="ro"><b>Moab</b>Numbers 22 to Deuteronomy 34. Balaam, and Moses’s farewell.</p>
+  </div>
+</header>
+
+<div class="bar" id="bar">
+  <div class="wrap">
+    <div class="bar-row">
+      <label for="book">Reading</label>
+      <select id="book" aria-label="Book">
+        <option value="Exod">Exodus</option>
+        <option value="Lev">Leviticus</option>
+        <option value="Num">Numbers</option>
+        <option value="Deut">Deuteronomy</option>
+      </select>
+      <select id="chap" aria-label="Chapter"></select>
+      <button type="button" class="clear" id="clear" hidden>Clear</button>
+    </div>
+    <div class="found" id="found" aria-live="polite"></div>
+  </div>
+</div>
+
+<main>
+  <div class="story">
+    <p class="page-nav">Further down: <a href="#road">The road</a>, <a href="#texts">The great texts</a>, <a href="#family">The family</a>, <a href="#cast">The cast</a>, <a href="#threads">Threads</a>, <a href="#names">Same name, different person</a>.</p>
+    <h2 id="scenes">The story in scenes</h2>
+    <p class="lead-in"><b>When.</b> The books give their own calendar, counted from the night of the exodus, and this page uses it. The date of the exodus itself is disputed, in the fifteenth century BC or the thirteenth; see the Notes. What came before is on the <a href="genesis.html">Genesis page</a>.</p>
+    <p class="strand-key"><b>Three strands.</b> Every chapter of the four books is one of these, and a few are two: <span class="tg tg-s">Story</span> told in the scenes below. <span class="tg tg-l">Law</span> and <span class="tg tg-t">Tabernacle</span> are stepped over here and shown as boxes with a dashed edge at the point where they fall. They will have a page of their own, which is not built yet.</p>
+    <p>Each scene lists who is in it and what passed between them. The verb’s color says what kind of thing it was:</p>
+    <p class="verbs"><span class="t-anoint"><i>blesses, promises or sends</i></span> <span class="t-save"><i>spares or saves</i></span> <span class="t-betray"><i>deceives or wrongs</i></span> <span class="t-kill"><i>kills, or means to</i></span> <span class="t-rebuke"><i>judges, rebukes or curses</i></span></p>
+    <div id="story"></div>
+    <p class="split-next"><b>Joshua 1:2</b>“Moses my servant is dead: arise, and pass over this Jordan.” The conquest, the judges and Ruth come next. That page is not built yet; after it the story picks up on the <a class="xref" href="samuel.html">united kingdom</a> page.</p>
+  </div>
+
+  <div class="lower">
+    <h2 id="road">The road</h2>
+    <p>The journey in order, with the dates the books give, counted from the exodus. Tap a place for its scene. Numbers 33 has the full list of camps.</p>
+    <ol class="road" id="road-list"></ol>
+
+    <h2 id="texts">The great texts</h2>
+    <p>Nine passages worth knowing where to find. Each is listed with the place it falls in the story. The full text of each will be printed here in a later pass; for now, the reference and the scene.</p>
+    <ul class="texts" id="texts-list"></ul>
+
+    <h2 id="family">The family</h2>
+    <p>One list, and the one that matters. Tap ▸ to open a branch, and any name for that person’s details.</p>
+    <div id="family-lists"></div>
+
+    <h2 id="cast">The cast</h2>
+    <p>Tap a name for the full record of what they did and what was done to them.</p>
+    <div class="cast" id="cast-list"></div>
+
+    <h2 id="threads">Threads</h2>
+    <p>Patterns that run through the four books and on into the rest of the Bible.</p>
+    <div id="threads-list"></div>
+
+    <h2 id="names">Same name, different person</h2>
+    <p>Names that repeat, people and places with two names, and spellings in the Douay that hide the difference.</p>
+    <div class="clashes" id="clashes"></div>
+
+    <h2>Notes</h2>
+    <div class="notes">
+      <p>Four books, one story. Exodus through Deuteronomy cover about forty-one years after a gap of centuries, and all but a few chapters fall in the first two years and the last. Jewish and Christian tradition ascribe the books to Moses. Most modern scholars hold that they were put together over a long time from older sources; where that view explains something visible in the text, such as an event told twice with differences, these pages say so in a clause and mark it as scholarship.</p>
+      <p>What is on this page and what is not. The story is here: every chapter of narrative, in order, by place. The laws and the tabernacle are named where they fall and otherwise left for a page of their own, which is not built yet. A chapter that mixes story and law, such as Exodus 12 or Numbers 15, is tagged as both. Deuteronomy is handled the way Chronicles is on the united kingdom page: where Moses retells an earlier event, the scene for that event has an “In Deuteronomy” note saying what he changes, and what remains of Deuteronomy’s own story is the last five scenes.</p>
+      <p>Dates. The books date events from the exodus, by month and day, and those dates are given as they stand. The year of the exodus is another matter. Counting back 480 years from Solomon’s Temple (1 Kgs 6:1) gives about 1446 BC. The store-city called Raamses (Exod 1:11) and the archaeology of Canaan have led many scholars to prefer the thirteenth century, under Ramesses II, about 1260 BC. The Church has no teaching on the question, and nothing on this page depends on it. The numbers in the censuses, about six hundred thousand fighting men, are given as the text gives them; how they are to be understood is also disputed.</p>
+      <p>Names and numbers. The Douay-Rheims follows the Latin and spells many names differently: Pharao, Mary for Miriam, Sephora for Zipporah, Josue, Core, Phinees, Madian, Sehon, Balac. Those spellings are in each person’s details. It also translates names that other Bibles leave in Hebrew: Massah is “Temptation,” Meribah “contradiction,” Taberah “The burning,” Kibroth-hattaavah “The graves of lust,” the Passover “the Phase,” Sheol “hell,” and a father-in-law is often a “kinsman.” Verse numbers follow the RSV-2CE. The Douay differs in a few places, each noted in its chapter line: the end of Exodus 40, the last verse of Leviticus 26, Numbers 11–13, the end of Numbers 20, and Numbers 29:40–30:16.</p>
+      <p>Quotations follow the Douay-Rheims, with its name forms left as printed inside quotation marks. Where the Douay, which follows the Latin, parts from the Hebrew in a way that matters, the note says what the Hebrew has. The main cases here: “ADONAI” for the divine name at Exodus 6:3; about twenty-three thousand dead after the calf, where the Hebrew has three thousand (Exod 32:28); Moses’s face “horned” (Exod 34:29); and the birth of Eliezer added at Exodus 2:22.</p>
+      <p>There are no deep dives on this page yet. When they are written, Church teaching will be cited from the Catechism first, then councils and popes, then the Fathers, and each type will be marked as named in the New Testament, drawn from the Fathers and the liturgy, or only a parallel. The Threads already follow that rule.</p>
+    </div>
+  </div>
+</main>
+
+<div class="sheet" id="sheet" role="dialog" aria-labelledby="sh-title" inert>
+  <div class="sheet-inner">
+    <button type="button" class="close" id="close" aria-label="Close details">×</button>
+    <div id="sheet-body"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+const R=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const SP=[
+// ---- Moses and his house (c:2)
+{id:'moses',name:'Moses',c:2,dates:'lived 120 years',role:'Levite, prophet and lawgiver; the man who brings Israel out',nn:'The name is explained from the Hebrew for drawing out (Exod 2:10); it is also an ordinary Egyptian name-ending, as in Thutmose, meaning born of',sum:'His life falls into three forties (Acts 7:23, 30; Deut 34:7): raised in Pharaoh’s house, a shepherd in Midian, and the leader of Israel. Called at the bush against his own five objections, he faces Pharaoh, leads the people through the sea, and goes up Sinai for the Law. He stands between God and Israel again and again, at the calf, after the spies, at Korah’s revolt, and each time the people live because he asks. He is “a man exceeding meek above all men,” speaks with God “mouth to mouth,” and is kept out of the land for what he did at the rock in Kadesh. He dies on Nebo within sight of it. He stands beside Elijah at the Transfiguration (Mt 17:3).',refs:'Exod 2–Deut 34',ch:{Exod:R(2,40),Lev:[8,9,10,24],Num:R(9,36),Deut:R(1,34)}},
+{id:'aaron',name:'Aaron',c:2,dates:'died at 123',role:'Moses’s elder brother; the first high priest',sum:'Three years older than Moses, and sent to speak for him: “he is eloquent.” His rod becomes the serpent and brings the first plagues. Left in charge at Sinai, he makes the calf and then explains that it came out of the fire by itself. He is ordained high priest all the same, loses two sons on the day his ministry begins, and “held his peace.” He joins Miriam’s complaint against Moses, stands “between the dead and the living” with the censer after Korah, and shares the fault at Meribah. He dies on Mount Hor, stripped of his vestments so that his son may wear them. Hebrews sets his priesthood beside Christ’s (Heb 5:1–5; 7:11).',refs:'Exod 4:14–Num 20:29; Deut 9:20; 10:6',ch:{Exod:[4,5,6,7,8,9,10,11,12,16,17,19,24,32,40],Lev:[8,9,10],Num:[12,13,14,16,17,20,33]}},
+{id:'miriam',name:'Miriam',c:2,role:'Sister of Moses and Aaron; a prophetess',dy:'Mary (Maria in the Latin). It is the same name as Our Lady’s',sum:'The sister who watches the basket in the reeds and offers to fetch a nurse is not named in Exodus 2, but tradition takes her to be Miriam. She leads the women with timbrels after the sea. At Hazeroth she and Aaron speak against Moses over his wife and over his standing as prophet; she alone is struck with leprosy, Moses prays for her in five words, and the camp waits seven days for her. She dies at Kadesh in the fortieth year, just before the water fails. Micah names her with her brothers as one of the three sent to lead Israel (Mic 6:4).',refs:'Exod 2:4–8; 15:20–21; Num 12; 20:1; 26:59; Deut 24:9',ch:{Exod:[2,15],Num:[12,20]}},
+{id:'jochebed',name:'Jochebed',c:2,role:'Mother of Aaron, Miriam and Moses; wife of Amram, and like him of the tribe of Levi',dy:'Jochabed',sum:'Exodus 2 does not name the parents: “a man of the house of Levi” takes a wife of his own tribe. She hides her son three months, then sets him in a basket on the river, which is one way of obeying the order to cast him into it. Pharaoh’s daughter pays her to nurse her own child. The names come from the genealogy (Exod 6:20), which adds that Jochebed was Amram’s aunt, a marriage the Law will later forbid (Lev 18:12). Hebrews credits both parents with faith (Heb 11:23).',refs:'Exod 2:1–10; 6:20; Num 26:59',ch:{Exod:[2,6]}},
+{id:'zipporah',name:'Zipporah',c:2,role:'Wife of Moses; daughter of the priest of Midian',dy:'Sephora',sum:'One of seven sisters Moses defends at a well in Midian. She bears him Gershom and Eliezer. On the road back to Egypt she saves a life with a flint knife, in three of the hardest verses in the book: “A bloody spouse art thou to me.” Moses sends her home at some point, and her father brings her and the boys back to him at Sinai. The “Ethiopian” wife Miriam objects to in Numbers 12 may be Zipporah or a second wife; the text does not say.',refs:'Exod 2:16–22; 4:20, 24–26; 18:2–6',ch:{Exod:[2,4,18]}},
+{id:'jethro',name:'Jethro',c:2,role:'Priest of Midian; father-in-law of Moses',aka:'Reuel (Exod 2:18)',dy:'Jethro and Raguel; where the Hebrew says father-in-law the Douay usually says “kinsman,” after the Latin',sum:'Moses keeps his flock for forty years and is at Horeb with it when the bush burns. After the exodus Jethro comes out to the camp, hears the story, and says, “Now I know that the Lord is great above all gods.” He offers sacrifice, and Aaron and the elders eat with him before God. The next day he watches Moses judge every case alone from morning to evening and tells him, “The thing thou dost is not good.” The system of judges over thousands, hundreds, fifties and tens is his. Then he goes home. He is a descendant of Abraham through Keturah.',refs:'Exod 2:16–21; 3:1; 4:18; 18',ch:{Exod:[2,3,4,18]}},
+{id:'hobab',name:'Hobab',c:2,role:'Moses’s Midianite kinsman',sum:'When the camp leaves Sinai, Moses asks him to come as a guide: “thou knowest in what places we should encamp in the wilderness.” He refuses at first, Moses presses him, and the text does not give his answer. His descendants the Kenites are later found living among Judah (Judg 1:16; 4:11), so he seems to have gone. Whether he is Jethro’s son or Jethro under another name depends on how Numbers 10:29 and Judges 4:11 are read.',refs:'Num 10:29–32; Judg 1:16; 4:11',ch:{Num:[10]}},
+{id:'gershom',name:'Gershom and Eliezer',short:'Gershom',c:2,role:'The sons of Moses and Zipporah',dy:'Gersam and Eliezer',sum:'Gershom is named for exile: “I have been a stranger in a foreign country.” Eliezer is named for rescue: God “is my helper.” One of them, not named, is the son circumcised on the road in Exodus 4. Neither inherits anything. Leadership passes to Joshua and the priesthood stays with Aaron’s line, and Moses’s sons are counted as ordinary Levites (1 Chr 23:14–17). A grandson of Moses turns up as priest of an idol at Dan (Judg 18:30).',refs:'Exod 2:22; 4:20, 24–26; 18:3–6',ch:{Exod:[2,4,18]}},
+{id:'nadab',name:'Nadab and Abihu',short:'Nadab and Abihu',c:2,role:'The two eldest sons of Aaron',dy:'Nadab and Abiu',sum:'They go up Sinai with Moses, Aaron and the seventy elders and see the God of Israel. They are ordained with their father. On the eighth day, the first day of their ministry, they offer “strange fire: which was not commanded them,” and fire from the Lord kills them in front of the tent. Their cousins carry them out by their tunics. Aaron may not mourn. They leave no sons, and the priesthood goes on through their younger brothers.',refs:'Exod 6:23; 24:1, 9–11; Lev 10:1–7; Num 3:4',ch:{Exod:[6,24],Lev:[8,10]}},
+{id:'eleazar',name:'Eleazar',c:2,role:'Third son of Aaron; high priest after him',sum:'With Ithamar he is one of the two sons left after the fire. He has charge of the sanctuary and its vessels, and hammers the rebels’ censers into a covering for the altar. On Mount Hor Moses takes Aaron’s vestments and puts them on him. From then on he stands beside Moses: at the second census, when Joshua is commissioned before him, and when the spoil of Midian is divided. He and Joshua will divide the land (Num 34:17).',refs:'Exod 6:23–25; Lev 10; Num 16:37–40; 20:25–28; 26–27; 31',ch:{Exod:[6],Lev:[10],Num:[16,19,20,26,27,31,32,34]}},
+{id:'ithamar',name:'Ithamar',c:2,role:'Youngest son of Aaron',sum:'He keeps the accounts of the tabernacle’s metals and oversees the Levite clans of Gershon and Merari, who carry its curtains and frames. With Eleazar he takes the rebuke over the uneaten sin offering on the day their brothers die, and Aaron answers for them. The house of Eli at Shiloh is traced to him.',refs:'Exod 6:23; 38:21; Lev 10:6, 12–20; Num 4:28, 33',ch:{Exod:[6,38],Lev:[10],Num:[4]}},
+{id:'phinehas',name:'Phinehas',c:2,role:'Son of Eleazar, grandson of Aaron',dy:'Phinees',sum:'At Shittim, while Israel is weeping at the tent over the plague, a chief of Simeon brings a Midianite woman into the camp. Phinehas takes a spear, follows them, and runs them both through, and the plague stops. He is given “the covenant of the priesthood for ever.” He goes with the army against Midian, carrying the holy vessels and the trumpets. Later generations make him the pattern of zeal: Psalm 106:30–31, Sirach 45:23, and [[m:zeal|Mattathias at Modein]].',refs:'Exod 6:25; Num 25:6–13; 31:6; Josh 22; Judg 20:28',ch:{Exod:[6],Num:[25,31]}},
+// ---- Israel in the camp (c:0)
+{id:'joshua',name:'Joshua',c:0,role:'Son of Nun, of Ephraim; Moses’s servant and successor',aka:'Hoshea, his name until Moses changes it (Num 13:16)',nn:'Hoshea means salvation; Joshua means the Lord is salvation. In Greek the name is Jesus',dy:'Josue; Osee for Hoshea',sum:'He first appears without introduction, leading the fight against Amalek. He goes partway up Sinai with Moses, stays at the tent of meeting when Moses leaves it, and tries to silence Eldad and Medad. He is one of the twelve spies and one of the two who say the land can be taken. Of the generation that left Egypt, only he and Caleb enter it. Moses lays hands on him before Eleazar and the people, and the last chapter says he “was filled with the spirit of wisdom.” His own book follows.',refs:'Exod 17:8–14; 24:13; 32:17; 33:11; Num 11:28; 13–14; 27:15–23; Deut 31; 34:9',ch:{Exod:[17,24,32,33],Num:[11,13,14,26,27,32,34],Deut:[1,3,31,32,34]}},
+{id:'caleb',name:'Caleb',c:0,role:'Son of Jephunneh; the spy from the tribe of Judah',sum:'When ten spies say the land cannot be taken, Caleb quiets the people and says it can: “Let us go up and possess the land.” The Lord says he is “full of another spirit” and promises him the ground he walked on. He and Joshua are the only two of their generation to cross the Jordan. He is called a Kenizzite (Num 32:12), which may mean his family joined Judah from outside. He takes Hebron at eighty-five (Josh 14:6–15).',refs:'Num 13:6, 30; 14:6–9, 24, 30, 38; 26:65; 32:12; Deut 1:36',ch:{Num:[13,14,26,32,34],Deut:[1]}},
+{id:'hur',name:'Hur',c:0,role:'A leading man of Judah; Moses’s deputy with Aaron',sum:'He and Aaron hold up Moses’s hands on the hill while Joshua fights Amalek, and the two of them are left in charge when Moses goes up the mountain. He is not mentioned at the calf or ever again. Jewish tradition says he was killed for opposing it; Scripture does not say. Bezalel, who builds the tabernacle, is his grandson.',refs:'Exod 17:10–12; 24:14; 31:2',ch:{Exod:[17,24]}},
+{id:'bezalel',name:'Bezalel and Oholiab',short:'Bezalel',c:0,role:'The craftsmen who make the tabernacle',dy:'Beseleel and Ooliab',sum:'Bezalel, of Judah and grandson of Hur, is the first person in Scripture said to be filled with the spirit of God, and what it gives him is skill: “wisdom and understanding, and knowledge in all manner of work.” Oholiab of Dan works with him. They make the ark, the table, the lampstand, the altars and the vestments to the pattern Moses was shown, and the people bring so much material that Moses has to tell them to stop (Exod 36:5–7).',refs:'Exod 31:1–11; 35:30–36:7; 37–39',ch:{Exod:[31,35,36,37,38,39]}},
+{id:'midwives',name:'Shiphrah and Puah',short:'The midwives',c:0,role:'Midwives to the Hebrew women',dy:'Sephora and Phua. The Douay spells Shiphrah and Zipporah the same way',sum:'Ordered to kill the Hebrew boys at birth, they “feared God, and did not do as the king of Egypt had commanded.” Asked why, they tell Pharaoh that the Hebrew women give birth too quickly for them. God “built them houses,” that is, gave them families. They are the first people in the book to refuse an order, and they are named where Pharaoh is not. Aquinas says they were rewarded for their fear of God and their good will, and not for the lie (Summa Theologiae II-II, q. 110, a. 3, ad 2).',refs:'Exod 1:15–21',ch:{Exod:[1]}},
+{id:'elders',name:'The seventy elders',short:'The seventy',c:0,role:'Elders of Israel',dy:'the “ancients”',sum:'Seventy elders go up Sinai with Moses and Aaron, see the God of Israel, and eat and drink. In the wilderness, when Moses says the people are too heavy for him to carry alone, seventy are gathered at the tent, the Lord takes of the spirit that is on Moses and puts it on them, and they prophesy. Whether the two seventies are the same men is not said. The number comes back in the seventy disciples the Lord sends out (Lk 10:1).',refs:'Exod 24:1, 9–11; Num 11:16–17, 24–25',ch:{Exod:[24],Num:[11]}},
+{id:'eldad',name:'Eldad and Medad',short:'Eldad and Medad',c:0,role:'Two of the seventy, who prophesy inside the camp',sum:'They are on the list but do not go out to the tent, and the spirit rests on them where they are. A young man runs to report it and Joshua says, “My lord Moses forbid them.” Moses answers, “O that all the people might prophesy, and that the Lord would give them his spirit!” The Lord’s reply to a similar complaint is at Mark 9:38–40.',refs:'Num 11:26–29',ch:{Num:[11]}},
+{id:'spies',name:'The ten spies',short:'The ten spies',c:0,role:'Ten of the twelve men sent to view Canaan',sum:'One man from each tribe goes through the land for forty days and comes back with a cluster of grapes carried on a pole between two. Ten of them report that the land is as good as promised and cannot be taken: its people are giants, “in comparison of whom, we seemed like locusts.” The people believe them, weep all night, and talk of choosing a captain to go back to Egypt. The ten die by plague. Their forty days become Israel’s forty years.',refs:'Num 13:1–33; 14:36–37; Deut 1:22–28',ch:{Num:[13,14],Deut:[1]}},
+{id:'korah',name:'Korah',c:0,role:'A Levite of the clan of Kohath; first cousin to Moses and Aaron',dy:'Core',sum:'His clan carries the holiest things but may not touch or see them, and may not offer incense. With two hundred and fifty leading men he tells Moses and Aaron that the whole congregation is holy, “Why lift you up yourselves above the people of the Lord?” Moses hears the real claim: “that you should challenge to yourselves the priesthood also.” The test is censers at the tent door. Fire from the Lord consumes the two hundred and fifty. Korah’s sons do not die with him (Num 26:11), and their descendants are Temple singers with eleven psalms to their name. Jude lists “the contradiction of Core” with the sins of Cain and Balaam (Jude 11).',refs:'Exod 6:21, 24; Num 16; 26:9–11',ch:{Exod:[6],Num:[16,26,27]}},
+{id:'dathan',name:'Dathan and Abiram',short:'Dathan and Abiram',c:0,role:'Chiefs of the tribe of Reuben; rebels alongside Korah',dy:'Dathan and Abiron',sum:'Reuben was Jacob’s firstborn, and his tribe has lost the first place. Their complaint is against Moses and not the priests: he has brought them out of “a land that flowed with milk and honey,” by which they mean Egypt, to kill them in the desert, and now makes himself a prince over them. Summoned, they answer twice, “We will not come.” The ground opens under their tents and they go down alive with their households.',refs:'Num 16:1, 12–15, 23–34; 26:9; Deut 11:6; Ps 106:17',ch:{Num:[16,26],Deut:[11]}},
+{id:'blasphemer',name:'The son of Shelomith',short:'The blasphemer',c:0,role:'Son of an Israelite woman of Dan and an Egyptian father',dy:'his mother is Salumith',sum:'In a fight in the camp he blasphemes the Name and curses. No one knows what the penalty is, so he is held “till they might know what the Lord would command.” The answer is death by stoning, with those who heard him laying their hands on his head, and one law for native and stranger alike. It is one of four cases in these books where Moses has no ruling and has to ask.',refs:'Lev 24:10–16, 23',ch:{Lev:[24]}},
+{id:'gatherer',name:'The man gathering sticks',short:'The stick-gatherer',c:0,role:'A man found gathering wood on the sabbath',sum:'The sabbath law already carries the death penalty (Exod 31:14–15), but he is put in custody, “not knowing what they should do with him,” perhaps because the manner of death had not been given. He is stoned outside the camp. The story is placed directly after the law on sins done “through pride” (Num 15:30–31), as a case of one.',refs:'Num 15:32–36',ch:{Num:[15]}},
+{id:'daughters',name:'The daughters of Zelophehad',short:'Zelophehad’s daughters',c:0,role:'Mahlah, Noah, Hoglah, Milcah and Tirzah, of the tribe of Manasseh',dy:'the daughters of Salphaad: Maala, Noa, Hegla, Melcha and Thersa',sum:'Their father died in the wilderness with no son, and land passes through sons. They stand before Moses, Eleazar and the whole assembly and ask, “Why is his name taken away out of his family, because he had no son?” Moses takes the case to the Lord, who says they “demand a just thing,” and a law of inheritance for daughters follows. The last chapter of Numbers adds a condition, that they marry inside their tribe, and reports that they did.',refs:'Num 26:33; 27:1–11; 36; Josh 17:3–6',ch:{Num:[26,27,36]}},
+{id:'zimri',name:'Zimri',c:0,role:'Son of Salu; a chief of the tribe of Simeon',dy:'Zambri',sum:'He brings the Midianite Cozbi to his tent in the sight of Moses and the weeping assembly, and Phinehas kills them both. Simeon’s count falls from 59,300 at the first census to 22,200 at the second, the largest loss of any tribe.',refs:'Num 25:6–8, 14',ch:{Num:[25]}},
+{id:'reubengad',name:'The tribes of Reuben and Gad',short:'Reuben and Gad',c:0,role:'Two tribes rich in cattle, who ask for land east of the Jordan',sum:'The land taken from Sihon and Og is good pasture, and they ask to stay in it: “make us not pass over the Jordan.” Moses hears the spies’ refusal over again: “shall your brethren go to fight, and will you sit here?” They offer to cross armed in front of the others and come home only when the land is won, and he agrees, with a warning: “your sin shall overtake you.” Half of Manasseh settles there with them. They are the first tribes carried off by Assyria (1 Chr 5:26).',refs:'Num 32; Deut 3:12–20; Josh 22',ch:{Num:[32,34],Deut:[3]}},
+// ---- Egypt (c:1)
+{id:'pharaoh1',name:'The Pharaoh of the oppression',short:'Pharaoh (the oppressor)',c:1,role:'The “new king over Egypt, that knew not Joseph”',dy:'Pharao',sum:'He sees the Israelites as a danger inside his borders and tries three things in turn: forced labor on the store-cities of Pithom and Raamses, an order to the midwives to kill the boys at birth, and an order to all his people to throw them into the river. His own daughter raises one of them in his house. He dies while Moses is in Midian (Exod 2:23). Exodus never gives him a name; “Pharaoh” is a title. Which king he was depends on when the exodus is dated; see the Notes.',refs:'Exod 1:8–2:23',ch:{Exod:[1,2]}},
+{id:'pharaoh2',name:'The Pharaoh of the exodus',short:'Pharaoh',c:1,role:'King of Egypt when Moses returns',dy:'Pharao',sum:'His first words set the terms of the contest: “Who is the Lord, that I should hear his voice?” Ten plagues answer him. He bargains by stages, offering worship inside Egypt, then a short journey, then the men only, then everyone without the herds, and takes each offer back when the plague lifts. The hardening of his heart is mentioned about twenty times. Through the first five plagues he hardens it himself, or it simply is hard; only from the sixth does the story say that the Lord hardens it (9:12), as he had said he would. He loses his firstborn, sends Israel out in the night, changes his mind, and loses his army in the sea. Paul takes him as the example of a will God uses without excusing (Rom 9:17).',refs:'Exod 5–14',ch:{Exod:R(5,14)}},
+{id:'princess',name:'Pharaoh’s daughter',short:'Pharaoh’s daughter',c:1,role:'The princess who draws Moses from the river',sum:'She knows at once what she has found: “This is one of the babes of the Hebrews.” She keeps him anyway, against her father’s decree, pays his mother to nurse him, adopts him, and gives him his name. Exodus does not name her. Stephen says Moses was taught all the wisdom of the Egyptians (Acts 7:22), and Hebrews that he later refused to be called her son (Heb 11:24).',refs:'Exod 2:5–10',ch:{Exod:[2]}},
+{id:'magicians',name:'The magicians of Egypt',short:'The magicians',c:1,role:'Pharaoh’s wise men and enchanters',aka:'Jannes and Jambres, in Jewish tradition and in 2 Timothy 3:8',sum:'They match the first signs: their rods become serpents (and Aaron’s swallows them), they turn water to blood and bring up frogs, which in each case makes matters worse. At the third plague they fail and tell Pharaoh, “This is the finger of God.” At the sixth they cannot stand before Moses for the boils. After that they are not mentioned.',refs:'Exod 7:11–12, 22; 8:7, 18–19; 9:11',ch:{Exod:[7,8,9]}},
+// ---- The nations on the road (c:3)
+{id:'amalekites',name:'Amalek',c:3,role:'A desert people descended from Esau',dy:'Amalec',sum:'The first enemy after the sea. They attack at Rephidim, striking the stragglers at the rear, “and he feared not God” (Deut 25:18). Joshua fights them in the valley while Moses holds up the rod on the hill. The Lord swears war with Amalek “from generation to generation.” A year later they help rout the Israelites who try to enter the land without the ark. Saul’s failure to finish them costs him the kingdom; see [[s:agag|Amalek and Agag]]. Their ancestor is on the [[gp:amalek|Genesis page]].',refs:'Exod 17:8–16; Num 13:29; 14:43–45; 24:20; Deut 25:17–19',ch:{Exod:[17],Num:[13,14,24],Deut:[25]}},
+{id:'edomking',name:'The king of Edom',short:'Edom',c:3,role:'Ruler of Esau’s descendants in Seir',sum:'Moses writes to him from Kadesh as “thy brother Israel,” asking only to pass through on the king’s highway and offering to pay for water. The answer is, “Thou shalt not pass,” backed by an army. Israel does not fight; it goes the long way round, because the Lord has given Seir to Esau (Deut 2:4–5). The refusal is remembered against Edom for a thousand years; see [[e:esau|What became of Esau]] and the [[g:edom|Genesis dive]].',refs:'Num 20:14–21; Deut 2:1–8',ch:{Num:[20],Deut:[2]}},
+{id:'arad',name:'The king of Arad',short:'Arad',c:3,role:'A Canaanite king in the Negeb',sum:'He attacks Israel on the road and takes prisoners. Israel vows to put his cities under the ban, wins, and names the place Hormah, destruction. It is the first victory over Canaanites, at the place where the previous generation was routed (Num 14:45).',refs:'Num 21:1–3; 33:40',ch:{Num:[21,33]}},
+{id:'sihon',name:'Sihon',c:3,role:'King of the Amorites, at Heshbon',dy:'Sehon',sum:'Israel sends him the same request it sent Edom: passage on the king’s highway. He comes out to fight at Jahaz and loses his life and all his land between the Arnon and the Jabbok. It is the first territory Israel holds. Moab had lost that land to Sihon earlier, which is why Israel can take it without touching what belongs to Lot’s children. He and Og are named together in the Psalms as the pattern of victories given (Ps 135:11; 136:19–20).',refs:'Num 21:21–31; Deut 2:24–37',ch:{Num:[21,32],Deut:[1,2,3,4,29,31]}},
+{id:'og',name:'Og',c:3,role:'King of Bashan',sum:'He meets Israel at Edrei and is defeated with all his people; sixty walled cities fall. Deuteronomy adds that he was the last “of the race of the giants” and that his iron bed, nine cubits by four, could still be seen at Rabbah of the Ammonites. The Hebrew word there is Rephaim. His land goes to the half-tribe of Manasseh. For the giants before and after the flood, see the [[g:giants|Genesis dive]].',refs:'Num 21:33–35; Deut 3:1–11',ch:{Num:[21,32],Deut:[1,3,4,29,31]}},
+{id:'balak',name:'Balak',c:3,role:'Son of Zippor; king of Moab',dy:'Balac',sum:'He has seen what Israel did to Sihon and does not know that Israel has been forbidden to touch Moab (Deut 2:9). He sends twice for a foreign seer to curse them, builds twenty-one altars on three hilltops, and gets three blessings on Israel, a fourth oracle he did not ask for, and a prophecy against Moab. “I called thee to curse my enemies, and thou on the contrary hast blessed them three times” (Num 24:10).',refs:'Num 22–24; Josh 24:9; Mic 6:5',ch:{Num:[22,23,24]}},
+{id:'balaam',name:'Balaam',c:3,role:'Son of Beor; a seer from the Euphrates, hired to curse Israel',sum:'He knows the Lord by name and says he can speak only what God puts in his mouth, and that proves true four times over. He is also for hire. His donkey sees the angel before he does. Having blessed Israel against his employer’s wishes, he finds another way to earn his fee: it is “by the counsel of Balaam” that the women of Moab and Midian draw Israel to Baal-peor (Num 31:16). He dies by the sword with the kings of Midian. The New Testament remembers the second half of his story (2 Pet 2:15; Jude 11; Rev 2:14), and the Church the first: his star out of Jacob is read as a prophecy of Christ.',refs:'Num 22–24; 31:8, 16; Deut 23:4–5; Josh 13:22',ch:{Num:[22,23,24,31]}},
+{id:'cozbi',name:'Cozbi',c:3,role:'Daughter of Zur, a chief of Midian',sum:'She goes with Zimri into the camp at Shittim, and Phinehas kills them together. Her father is one of the five kings of Midian killed in the war that follows, and her death is named among its causes (Num 25:18).',refs:'Num 25:6–8, 15, 18; 31:8',ch:{Num:[25,31]}}
+];
+const FP=[
+{id:'gershon',name:'Gershon',c:9,role:'Eldest son of Levi',dy:'Gerson',sum:'Father of Libni and Shimei. His clan camps on the west side of the tabernacle and carries its curtains, coverings and hangings, on two wagons (Num 3:21–26; 7:7).',refs:'Exod 6:16–17; Num 3:21–26; 4:21–28',ch:{Exod:[6],Num:[3,4]}},
+{id:'kohath',name:'Kohath',c:9,dates:'lived 133 years',role:'Second son of Levi',dy:'Caath',sum:'Father of Amram, Izhar, Hebron and Uzziel, and so grandfather of Moses, Aaron and Korah. His clan camps on the south side and carries the holiest things, the ark, table, lampstand and altars, on their shoulders and never on wagons, after the priests have covered them (Num 4:1–20; 7:9). That rule is what goes wrong in [[s:uzzah|Uzzah and the ark]].',refs:'Exod 6:16, 18; Num 3:27–32; 4:1–20',ch:{Exod:[6],Num:[3,4]}},
+{id:'merari',name:'Merari',c:9,role:'Third son of Levi',sum:'Father of Mahli and Mushi. His clan camps on the north side and carries the frames, bars, pillars and bases, on four wagons (Num 3:33–37; 7:8).',refs:'Exod 6:16, 19; Num 3:33–37; 4:29–33',ch:{Exod:[6],Num:[3,4]}},
+{id:'amram',name:'Amram',c:9,dates:'lived 137 years',role:'Eldest son of Kohath; father of Aaron, Miriam and Moses',sum:'He marries Jochebed, his father’s sister, and their three children lead Israel out of Egypt. He is the unnamed “man of the house of Levi” of Exodus 2:1. Nothing else is told of him.',refs:'Exod 2:1; 6:18, 20; Num 26:58–59',ch:{Exod:[2,6]}},
+{id:'izhar',name:'Izhar',c:9,role:'Son of Kohath; father of Korah',dy:'Isaar',sum:'Amram’s younger brother. His son Korah is therefore first cousin to Moses and Aaron.',refs:'Exod 6:18, 21; Num 16:1',ch:{Exod:[6],Num:[16]}},
+{id:'uzziel',name:'Uzziel',c:9,role:'Youngest son of Kohath',dy:'Oziel',sum:'Father of Mishael and Elzaphan. Elzaphan is made chief of the whole Kohathite clan (Num 3:30), over the heads of his older cousins, which may be part of Korah’s grievance.',refs:'Exod 6:18, 22; Num 3:30',ch:{Exod:[6],Num:[3]}},
+{id:'mishael',name:'Mishael and Elzaphan',short:'Mishael and Elzaphan',c:9,role:'Sons of Uzziel; cousins of Aaron',dy:'Misael and Elisaphan',sum:'Moses calls them to carry the bodies of Nadab and Abihu out of the camp, since the priests may not leave the tent or touch the dead.',refs:'Exod 6:22; Lev 10:4–5',ch:{Exod:[6],Lev:[10]}},
+{id:'elisheba',name:'Elisheba',c:9,role:'Wife of Aaron; daughter of Amminadab and sister of Nahshon, of Judah',dy:'Elizabeth',sum:'Mother of Nadab, Abihu, Eleazar and Ithamar. Her brother Nahshon is the chief of Judah in the wilderness and an ancestor of David (Ruth 4:20), so the priestly line and the royal tribe are related by marriage from the start. Her name in Greek is Elizabeth; the mother of John the Baptist is “of the daughters of Aaron” (Lk 1:5).',refs:'Exod 6:23',ch:{Exod:[6]}}
+];
+const FAM=[
+{id:'levi',t:'The house of Levi',n:'Exodus stops in the middle of the story to give this family (6:14–25), and most of the people who matter in these four books are in it. Moses, Aaron and Korah are first cousins. The three clans are also the three crews that carry the tabernacle. [[gp:levi|Levi]] himself is on the Genesis page.',tree:[
+{p:'gershon',n:'Eldest son of Levi. His clan carries the curtains and coverings.'},
+{p:'kohath',o:1,n:'Second son of Levi. His clan carries the ark and the holy vessels.',k:[
+  {p:'amram',o:1,n:'Kohath’s eldest. Marries [[jochebed]], his father’s sister.',k:[
+    {p:'miriam',n:'The eldest of the three.'},
+    {p:'aaron',o:1,n:'Three years older than Moses. Marries Elisheba of Judah.',k:[{p:'elisheba'},{p:'nadab',n:'The two eldest. Killed by fire; no sons.'},{p:'eleazar',n:'High priest after Aaron.',k:[{p:'phinehas',n:'High priest in the time of Joshua and the judges.'}]},{p:'ithamar',n:'The youngest. Ancestor of Eli’s house.'}]},
+    {p:'moses',n:'The youngest.',k:[{p:'gershom',n:'His sons by Zipporah. They inherit no office.'}]}
+  ]},
+  {p:'izhar',n:'Kohath’s second son.',k:[{p:'korah',n:'Leads the revolt of Numbers 16. His sons survive him.'}]},
+  {p:'uzziel',n:'Kohath’s youngest son.',k:[{p:'mishael',n:'Elzaphan is chief of the Kohathites.'}]}
+]},
+{p:'merari',n:'Third son of Levi. His clan carries the frames and pillars.'}
+]}
+];
+const ACTS=[
+{t:'Egypt, and the way out',n:'Exodus 1–18. A family of seventy has become a people, and the people slaves. One of them is drawn out of the river, sent back from the desert, and set against Pharaoh. Ten plagues, one night, the sea, and then three months of road to the mountain.'},
+{t:'Sinai',n:'Exodus 19–40, Leviticus, Numbers 1:1–10:10. Eleven months camped at one mountain. The story here is short: a covenant made, broken within weeks and renewed, a tent built, priests ordained. Nearly all the law is given in this camp, and this page steps over it; each block is marked where it falls.'},
+{t:'The wilderness',n:'Numbers 10:11–21:35. Eleven days’ journey takes thirty-eight years. The generation that left Egypt refuses the land and dies outside it, and almost nothing is told of the years between. Their children come up the east side of the Dead Sea and win the first ground.'},
+{t:'The plains of Moab',n:'Numbers 22–36 and Deuteronomy. The last camp, across the Jordan from Jericho. A hired prophet blesses Israel, Israel falls at Baal-peor, the new generation is counted, and Moses spends his last weeks telling them what happened and what it meant. He dies on Nebo with the land in view.'}
+];
+const SCENES=[
+// ---- Act 0: Egypt and the way out
+{id:'bondage',act:0,t:'A king who knew not Joseph',r:'Exodus 1',d:'Egypt',ch:{Exod:[1]},who:['pharaoh1','midwives'],n:'Exodus opens with the last list in Genesis and then skips some four centuries in one verse. The family has done what God told Adam and Noah to do, been fruitful and filled the land, and to a new king that is a threat. He tries forced labor, then murder in secret by the midwives, then murder in the open. Each measure fails the same way: “the more they oppressed them, the more they were multiplied” (1:12). The first people in the book to refuse an order are two women.'},
+{id:'drawn',act:0,t:'Drawn out of the water',r:'Exodus 2',d:'the Nile; Midian',ch:{Exod:[2]},who:['moses','jochebed','miriam','princess','pharaoh1','jethro','zipporah','gershom'],n:'A Levite couple hide their son and then float him on the river that was meant to drown him. The word for his basket is the word for Noah’s ark, and it is used nowhere else in the Bible. He grows up in Pharaoh’s house, kills an Egyptian he sees beating a Hebrew, finds that his own people do not want him as their judge, and runs. At a well in Midian he drives off some shepherds, marries a priest’s daughter, and keeps sheep. Forty years pass in a few verses. Then: God heard, God remembered, God looked, God knew.'},
+{id:'bush',act:0,t:'The burning bush',r:'Exodus 3:1–4:17',d:'Horeb, the mountain of God',ch:{Exod:[3,4]},who:['moses','aaron'],n:'At the mountain where the Law will be given, a bush burns and is not consumed. God names himself first by the fathers, the God of Abraham, Isaac and Jacob, and then, when Moses asks what to tell the people, by a name that is a verb: “I AM WHO AM.” Moses raises five objections, from “Who am I?” to “send whom thou wilt send,” and each gets an answer: a promise, the Name, three signs, a rebuke, and at last his brother to speak for him. The Lord quotes the passage against the Sadducees to prove the resurrection (Mk 12:26–27).'},
+{id:'return',act:0,t:'Back to Egypt',r:'Exodus 4:18–6:27',d:'the road; Egypt',ch:{Exod:[4,5,6]},who:['moses','aaron','zipporah','gershom','jethro','pharaoh2'],n:'Three things happen on the way and none goes smoothly. On the road the Lord meets Moses “and would have killed him,” until Zipporah circumcises their son: the man sent to announce the death of Egypt’s firstborn has left the covenant sign off his own. In Egypt the elders believe, but Pharaoh answers the first demand by taking away the straw, and the Israelite foremen curse Moses for it. Moses turns on God: “thou hast not delivered them.” The answer is the fullest statement of the promise in the book, and the people are too crushed to listen. The family tree of Levi is placed here, before the contest begins.'},
+{id:'plagues',act:0,t:'The plagues',r:'Exodus 6:28–11:10',d:'Egypt',ch:{Exod:[6,7,8,9,10,11]},who:['moses','aaron','pharaoh2','magicians'],n:'Nine blows in three sets of three: blood, frogs, gnats; flies, pestilence, boils; hail, locusts, darkness. In each set the first is announced to Pharaoh at the river in the morning, the second in his palace, and the third comes with no warning. From the fourth on, Goshen is spared. The stated purpose is knowledge: that Egypt, Israel and Pharaoh himself “may know that I am the Lord.” Later the Lord says he executed judgment on “all the gods of Egypt” (12:12): the river, the sun and the king’s own house were divine there. Pharaoh gives ground a little at a time and takes it back whenever a plague lifts. The tenth plague is announced and then held back for a chapter.'},
+{id:'passover',act:0,t:'The Passover',r:'Exodus 12:1–13:16',d:'Egypt, the fourteenth night of the first month',ch:{Exod:[12,13]},who:['moses','aaron','pharaoh2'],n:'Before the last plague falls, Israel is told how it will be remembered. The story stops for the rite: a lamb without blemish for each house, its blood on the doorposts, eaten roasted and in haste with unleavened bread and bitter herbs, dressed for the road. The calendar is reset to begin from this month. At midnight every firstborn in Egypt dies, and Pharaoh sends them out before morning. Six hundred thousand men on foot leave Rameses, and “a mixed multitude” with them. This is the chapter the Church reads on Holy Thursday, and the Easter Vigil reads the one that follows. “Christ our pasch is sacrificed” (1 Cor 5:7); “You shall not break a bone of him” (Jn 19:36).'},
+{id:'sea',act:0,t:'Through the sea',r:'Exodus 13:17–15:21',d:'the Red Sea',ch:{Exod:[13,14,15]},who:['moses','pharaoh2','miriam'],n:'They are led the long way, by a pillar of cloud and fire, carrying Joseph’s bones as he made them swear (see [[g:testament|the Genesis dive]]). Pharaoh comes after them with six hundred chariots, and the people say for the first time what they will say for forty years: it was better in Egypt. “The Lord will fight for you, and you shall hold your peace.” A wind blows all night, they cross on dry ground, and the water returns on the army at dawn. The song that follows is the first in the Bible. Paul calls the crossing a baptism (1 Cor 10:1–2), and the Easter Vigil never omits this reading.'},
+{id:'bread',act:0,t:'Bread, water and Amalek',r:'Exodus 15:22–17:16',d:'Marah, Elim, the wilderness of Sin, Rephidim',ch:{Exod:[15,16,17]},who:['moses','aaron','joshua','hur','amalekites'],n:'Three days after the song, the complaining starts. Bitter water at Marah is made sweet; a month out, the food is gone and they remember the flesh pots; at Rephidim there is no water at all and they are ready to stone Moses. Each time they are given what they need: manna every morning for forty years, with a double portion on the sixth day, so that they keep the sabbath before it is commanded at Sinai; quails; water from the rock. Then Amalek attacks, and Joshua appears for the first time. The Lord takes the manna as the figure of himself: “I am the living bread which came down from heaven” (Jn 6:51). For Paul the rock is Christ (1 Cor 10:4).'},
+{id:'jethro',act:0,t:'Jethro’s visit',r:'Exodus 18',d:'the mountain of God',ch:{Exod:[18]},who:['jethro','moses','zipporah','gershom','aaron'],n:'A quiet chapter between Amalek and Sinai, and a deliberate pairing: one nation of Abraham’s kin meets Israel with the sword, and another with a blessing and a sacrifice. The priest of Midian confesses the Lord, eats with the elders before God, and then gives Moses the most practical advice in the Pentateuch. Israel has judges before it has the Law.'},
+// ---- Act 1: Sinai
+{id:'sinai',act:1,t:'The mountain and the ten words',r:'Exodus 19:1–20:21',d:'Sinai, the third month',ch:{Exod:[19,20]},who:['moses','aaron'],n:'The offer comes before the terms: “you shall be to me a priestly kingdom, and a holy nation.” The people accept before they have heard a single law. After three days of preparation the mountain is covered in fire, smoke and trumpet-blast, and God speaks the ten commandments aloud to the whole people. It is the only law they hear from him directly. They cannot bear it and ask Moses to stand between: “let not the Lord speak to us, lest we die.” Everything else comes through him. Peter applies the offer to the Church (1 Pet 2:9), and Hebrews sets this mountain against Mount Zion (Heb 12:18–24).',dt:'Deut 4:9–14 and 5:1–33. Moses stresses what they did not see: “You heard the voice of his words, but you saw not any form at all,” which he makes the ground of the ban on images. He tells the new generation the covenant was made “with us, who are now present and living,” though most were children or unborn. The commandments are repeated with small changes, the largest in the sabbath, which rests here on the rescue from Egypt and not on the seventh day of creation.'},
+{id:'covenant',act:1,t:'The blood of the covenant',r:'Exodus 24',d:'the foot of Sinai',ch:{Exod:[24]},who:['moses','aaron','nadab','elders','joshua','hur'],n:'The covenant is sealed. Moses writes the words down, builds an altar with twelve pillars, and reads the book aloud; the people answer a second time, “we will do.” Half the blood goes on the altar and half on the people. Then seventy-four men go up, see the God of Israel, and eat and drink in his presence unharmed. Moses goes on into the cloud for forty days. The words he speaks over the blood are the words the Lord takes up at the Last Supper: “This is my blood of the new testament” (Mt 26:28; and see Heb 9:18–22).'},
+{id:'calf',act:1,t:'The golden calf',r:'Exodus 32',d:'the foot of Sinai',ch:{Exod:[32]},who:['moses','aaron','joshua'],n:'Forty days after saying “we will do,” and while the plans for the tent are still being given on the mountain, the people have Aaron make a god they can see. He calls its feast “the solemnity of the Lord” (32:5): it is the second commandment they break, an image of the true God, at least to begin with. The Lord offers to destroy them and start again from Moses, and Moses turns it down, arguing from God’s name among the nations and his oath to the fathers. Then he goes down, breaks the tables, grinds the calf to powder, and calls for whoever is on the Lord’s side. The Levites answer. The covenant is one chapter old in the telling. [[k:jeroboam1|Jeroboam]] will set up two calves with the same words (1 Kgs 12:28).',dt:'Deut 9:7–10:11. Told as the chief proof that Israel is not being given the land for its own goodness. Moses adds that the Lord would have destroyed Aaron and that he prayed for him too, and that he fasted a second forty days on his face. He says nothing of the Levites’ swords.'},
+{id:'glory',act:1,t:'Show me thy glory',r:'Exodus 33–34',d:'Sinai',ch:{Exod:[33,34]},who:['moses','joshua','aaron'],n:'The question after the calf is whether God will still go with them, or send an angel in his place. Moses will not move without him: “If thou thyself dost not go before, bring us not out of this place.” Having won that, he asks for more, to see God’s glory, and is hidden in a cleft of the rock while the Lord passes and proclaims his own name: “merciful and gracious, patient and of much compassion, and true.” It is the Bible’s own summary of who God is, quoted back to him by Moses, Jonah, Joel and the Psalms. New tables are cut, the covenant is renewed, and Moses comes down with his face shining. Paul sets that fading glory beside the glory of Christ (2 Cor 3:7–18).'},
+{id:'tent',act:1,t:'The glory fills the tent',r:'Exodus 40',d:'Sinai, the first day of the second year',ch:{Exod:[40]},who:['moses','aaron','bezalel'],n:'The end of Exodus. Thirteen chapters of plans and building are stepped over on this page (they belong with the tabernacle), but the last scene is story. On New Year’s Day, two weeks short of a year after leaving Egypt, Moses sets up the tent piece by piece, and the cloud that sat on the mountain comes down and fills it, so that even Moses cannot go in. The God who was on the mountain now lives in the middle of the camp. Exodus began with a people building for Pharaoh and ends with them having built for God. John uses the word for it of the Incarnation: the Word “dwelt among us,” literally pitched his tent (Jn 1:14).'},
+{id:'ordination',act:1,t:'The priests ordained, and strange fire',r:'Leviticus 8–10',d:'Sinai, at the door of the tent',ch:{Lev:[8,9,10]},who:['moses','aaron','nadab','eleazar','ithamar','mishael'],n:'The one long stretch of story in Leviticus. Aaron and his sons are washed, vested and anointed, and kept seven days at the tent. On the eighth day Aaron offers his first sacrifices, blesses the people, and fire comes out from the Lord and consumes the offering; the people shout and fall on their faces. In the next verse the same fire comes out and consumes his two eldest sons, who have brought incense in a way “which was not commanded.” The explanation given is one sentence: “I will be sanctified in them that approach to me.” Aaron says nothing. The chapter ends with Moses angry over a detail of the ritual, and yielding when Aaron answers that he could not have eaten the sacrifice on such a day.'},
+{id:'blasphemer',act:1,t:'The man who cursed the Name',r:'Leviticus 24:10–23',d:'the camp at Sinai',ch:{Lev:[24]},who:['blasphemer','moses'],n:'A few verses of story in the middle of the holiness laws. A fight breaks out, a man of mixed parentage blasphemes the Name, and nobody knows the penalty. He is held while Moses asks. The ruling is given with a short code attached, the law of an eye for an eye, and applies to stranger and native alike. It is the first of four cases where the Law as given does not cover what has happened, and Moses has to go back and ask; see the Threads.'},
+// ---- Act 2: The wilderness
+{id:'march',act:2,t:'The camp sets out',r:'Numbers 10:11–36',d:'from Sinai, the twentieth day of the second month, year two',ch:{Num:[10]},who:['moses','hobab'],n:'After eleven months the cloud lifts and the camp moves in the order laid down: Judah in front, the tent carried in the middle, Dan at the rear. Moses asks his Midianite kinsman to guide them, and the ark goes ahead to find the resting places. The two sayings for the lifting and setting down of the ark, “Arise, O Lord, and let thy enemies be scattered,” open Psalm 68. It is the high point of Numbers, and it lasts three days.',dt:'Deut 1:6–8. Deuteronomy begins its retelling here, with the order to leave: “You have stayed long enough in this mountain.” It says nothing of the year at Sinai until chapter 4.'},
+{id:'craving',act:2,t:'The graves of craving',r:'Numbers 11',d:'Taberah; Kibroth-hattaavah',ch:{Num:[11]},who:['moses','joshua','elders','eldad'],n:'The complaints of Exodus come back, and now they are punished: before Sinai the people were given what they asked, after it they are held to what they swore. Fire burns the edge of the camp. Then the mixed crowd starts a craving for meat, and the menu of Egypt is recited, fish, cucumbers, melons, leeks, onions and garlic. Moses breaks: “I am not able alone to bear all this people,” and asks to die. He gets two answers. Seventy elders receive a share of his spirit, and quails fall a day’s journey deep around the camp, followed by plague while “the flesh was between their teeth.”',dt:'Deut 1:9–18 remembers the sharing of the burden, but as the appointing of judges, which Exodus 18 credits to Jethro’s advice; Moses does not mention Jethro. Deut 9:22 lists Taberah and Kibroth-hattaavah among the places Israel provoked the Lord.'},
+{id:'miriam',act:2,t:'Miriam and Aaron against Moses',r:'Numbers 12',d:'Hazeroth',ch:{Num:[12]},who:['miriam','aaron','moses'],n:'The revolt reaches his own family. The stated complaint is his Cushite wife; the real one is rank: “Hath the Lord spoken by Moses only?” The Lord answers it himself, at the tent. With a prophet he speaks in visions and dreams, but with Moses “mouth to mouth,” and Moses sees his form. Miriam is left white with leprosy. Aaron, the high priest, has to beg his younger brother, and Moses prays for her in five Hebrew words. The whole camp waits a week for her. Hebrews builds on the Lord’s words here: Moses was faithful in all God’s house as a servant, Christ as a son (Heb 3:1–6).',dt:'Deut 24:9, in the law on leprosy: “Remember what the Lord your God did to Mary, in the way when you came out of Egypt.”'},
+{id:'spies',act:2,t:'The spies, and the forty years',r:'Numbers 13–14',d:'Kadesh, in the wilderness of Paran',ch:{Num:[13,14]},who:['spies','caleb','joshua','moses','aaron','amalekites'],n:'The hinge of the four books. Twelve men walk the land for forty days and agree on the facts: it flows with milk and honey, and the cities are walled. Ten conclude it cannot be done. The people weep all night and propose to elect a captain and go back to Egypt, and they talk of stoning Caleb and Joshua. The Lord again offers to begin again with Moses, and Moses again refuses, this time quoting God’s own name back to him from Exodus 34. They are forgiven and sentenced in the same breath: a year for each day, until every adult who refused has died in the desert. Next morning they decide to go up after all, without the ark, and are cut to pieces. Psalm 95, which opens the Church’s daily prayer, is about this day, and Hebrews 3–4 is a sermon on it.',dt:'Deut 1:19–46. Moses says the people asked for the spies and that the idea pleased him; Numbers has the Lord command it. He does not mention the ten by name or quote their report, only the people’s reading of it: “The Lord hateth us.” And he ties his own exclusion to this day: the Lord “was angry with me also on your account.” Numbers gives a different occasion, the rock at Kadesh, thirty-eight years later.'},
+{id:'sticks',act:2,t:'The man gathering sticks',r:'Numbers 15:32–36',d:'the wilderness',ch:{Num:[15]},who:['gatherer','moses','aaron'],n:'The second case Moses cannot rule on. A man is found gathering wood on the sabbath and held until the Lord gives sentence. It sits in a chapter of laws that begins, pointedly, “When you shall be come into the land”: the sentence on the fathers has not cancelled the promise to the children. The chapter ends with the tassels on the corners of the garment, to be looked at and remembered. The Lord wore them (Mt 9:20).'},
+{id:'korah',act:2,t:'Korah’s revolt and Aaron’s rod',r:'Numbers 16–17',d:'the wilderness',ch:{Num:[16,17]},who:['korah','dathan','moses','aaron','eleazar'],n:'Two revolts wound together. Korah the Levite wants the priesthood and argues from a truth, that all the congregation is holy. Dathan and Abiram of Reuben want Moses out and argue from a lie, that Egypt was the land of milk and honey. The earth swallows the Reubenites, fire takes the two hundred and fifty with censers, and the next morning the whole people blame Moses for the deaths. Plague breaks out, and Aaron runs into it with a censer and stands “between the dead and the living.” The question of who may come near is then settled without killing anyone: twelve rods are left overnight before the ark, and Aaron’s has budded, blossomed and borne almonds. The rod is kept in the ark with the manna and the tables (Heb 9:4).',dt:'Deut 11:6 recalls only Dathan and Abiram and the earth opening. Korah is not named anywhere in Deuteronomy.'},
+{id:'meribah',act:2,t:'The water of Meribah',r:'Numbers 20',d:'Kadesh; Mount Hor; the fortieth year',ch:{Num:[20]},who:['moses','aaron','miriam','eleazar','edomking'],n:'Between chapters 19 and 20 thirty-eight years pass unrecorded. The chapter opens with Miriam’s death and closes with Aaron’s, and in between Moses loses the land. The people, a new generation now, complain for water in their fathers’ words. Moses is told to take the rod and speak to the rock. He says, “Hear, ye rebellious and incredulous: Can we bring you forth water out of this rock?” and strikes it twice. Water comes. The sentence follows at once: “Because you have not believed me, to sanctify me before the children of Israel, you shall not bring these people into the land.” What exactly the sin was has been argued ever since: the striking, the anger, or the “we.” Edom then refuses passage, and on Mount Hor Aaron’s vestments are put on his son, and he dies there.',dt:'Deut 32:48–52 gives the reason as Numbers does, the water at Kadesh. But three times Moses tells the people it was on their account (1:37; 3:26; 4:21), and Deut 3:23–27 adds something Numbers leaves out: he begged to cross, and was told, “It is enough: speak no more to me of this matter.” Deut 2:1–8 says Israel was forbidden to fight Edom because Seir was given to Esau, and has them buying food and water from Edom on the way round; Numbers tells only of the refusal. Deut 10:6 places Aaron’s death at Moserah.'},
+{id:'serpent',act:2,t:'The bronze serpent, Sihon and Og',r:'Numbers 21',d:'around Edom to the Arnon; Heshbon; Bashan',ch:{Num:[21]},who:['moses','arad','sihon','og'],n:'The last complaint and the first conquests. On the long detour around Edom the people call the manna “this very light food,” and serpents come among them. For the first time they say without being told, “We have sinned.” The cure is odd: a bronze image of the thing that is killing them, lifted on a pole, and whoever looks at it lives. The Lord applies it to himself: “as Moses lifted up the serpent in the desert, so must the Son of man be lifted up” (Jn 3:14). After that the mood of the book changes. They sing at a well, defeat Sihon and then Og, and hold everything east of the Jordan from the Arnon to Hermon. [[k:hezekiah|Hezekiah]] will break the bronze serpent up, because people were burning incense to it (2 Kgs 18:4).',dt:'Deut 2:24–3:11. Much fuller on the two wars and silent about the serpent. Moses says the Lord “had hardened his spirit,” as with Pharaoh, and it is here that Og’s iron bed is described. Deut 2:9–23 explains why Moab and Ammon were left alone, with notes on the giant peoples who lived in those lands before; see the [[g:lotline|Genesis dive on Lot’s line]].'},
+// ---- Act 3: The plains of Moab
+{id:'balaam',act:3,t:'Balaam',r:'Numbers 22–24',d:'the heights above the plains of Moab',ch:{Num:[22,23,24]},who:['balak','balaam'],n:'The only episode in these books that Israel does not witness. While the camp sits below, the king of Moab hires a seer from the Euphrates to curse it. God tells Balaam not to go, then lets him go, then stands in his road with a sword, and a donkey sees what the seer cannot. From three hilltops and twenty-one altars, Balaam opens his mouth to curse and blesses. “God is not a man, that he should lie.” The fourth oracle, which nobody paid for, looks far ahead: “A STAR SHALL RISE out of Jacob and a sceptre shall spring up from Israel.” David is the nearer fulfilment. Origen says the Magi had this prophecy and knew the star by it (Homilies on Numbers 13). The promise to Abraham, I will bless them that bless thee, is repeated here by a pagan.',dt:'Deut 23:3–6. The hiring of Balaam is why no Ammonite or Moabite may enter the assembly. Moses says the Lord “would not hear Balaam” and turned the curse into a blessing “because he loved thee.”'},
+{id:'peor',act:3,t:'Baal-peor',r:'Numbers 25',d:'Shittim',ch:{Num:[25]},who:['phinehas','zimri','cozbi','moses','balaam'],n:'What Balaam could not do from the hilltops is done in the camp. The men of Israel go with the women of Moab and Midian to their sacrifices and are yoked to the Baal of Peor. It is the new generation’s golden calf, and it happens within sight of the land. Twenty-four thousand die of plague. It stops when Phinehas, Aaron’s grandson, kills a chief of Simeon and a Midianite princess who have walked past the weeping assembly together. He is given a covenant of perpetual priesthood. Only later (31:16) does the reader learn that the whole thing was Balaam’s advice. Paul uses this day as a warning to Corinth (1 Cor 10:8), and Revelation remembers whose idea it was (Rev 2:14).',dt:'Deut 4:3–4. Moses opens his appeal with it: “Your eyes have seen all that the Lord hath done against Beelphegor.” Everyone listening had lived through it, a few weeks before.'},
+{id:'census',act:3,t:'The new generation counted',r:'Numbers 26–27',d:'the plains of Moab',ch:{Num:[26,27]},who:['moses','eleazar','daughters','joshua','caleb','korah'],n:'A second census, tribe by tribe, and the total is almost what it was at Sinai: 601,730 against 603,550. The point is in the last verse: not one man on this list was on the first, “but Caleb the son of Jephone, and Josue the son of Nun.” The sentence has been carried out and the promise has not shrunk. The land is to be divided by these numbers, which raises the third hard case: five sisters whose father left no son. Then Moses is told to climb the mountain and die. He does not argue here; he asks only that the people not be left “as sheep without a shepherd,” and lays his hands on Joshua. The Lord looks on the crowds with the same phrase (Mt 9:36).',dt:'Deut 3:21–28 and 31:1–8, 14–23. Joshua is charged twice more, by Moses before all Israel and by the Lord at the tent: “Take courage, and be valiant.”'},
+{id:'midian',act:3,t:'The war on Midian',r:'Numbers 31',d:'the plains of Moab',ch:{Num:[31]},who:['moses','phinehas','eleazar','balaam','cozbi'],n:'Moses’s last act as commander, ordered as the reckoning for Peor: “so thou shalt be gathered to thy people.” Twelve thousand go out, a thousand from each tribe, with Phinehas and the trumpets. The five kings of Midian are killed, and Balaam with them. Moses is angry that the women were spared, since they were the means of the fall, and orders all but the unmarried girls put to death. It is one of the hardest chapters in the Pentateuch, and the text gives it without comment; most of the chapter is about purifying the soldiers and dividing the spoil. Midian is not finished: see Gideon (Judg 6–8), and the [[g:eastward|Genesis dive on Abraham’s other sons]]. Moses’s own wife and father-in-law were Midianites.'},
+{id:'eastbank',act:3,t:'The east bank, and the road behind',r:'Numbers 32–33',d:'the plains of Moab',ch:{Num:[32,33]},who:['reubengad','moses','eleazar','joshua','caleb'],n:'Two tribes with large herds ask to settle the land already won and not to cross the Jordan. Moses takes it for the spies’ refusal come round again and says so at length. They answer with an offer: they will build pens and towns for their families, cross armed in front of the other tribes, and not come home until every tribe has its ground. He holds them to it. Chapter 33 then looks back: a list of the camps from Rameses to the Jordan, forty-two by the usual count, written down by Moses “by the commandment of the Lord.” Most of the names from the thirty-eight silent years are found only here.',dt:'Deut 3:12–20. The grant east of the Jordan, told as Moses’s own decision, with no account of the argument.'},
+{id:'lookback',act:3,t:'Moses looks back',r:'Deuteronomy 1–4',d:'beyond the Jordan; the first day of the eleventh month, year forty',ch:{Deut:[1,2,3,4]},who:['moses','joshua','caleb','sihon','og','reubengad'],n:'Deuteronomy is three speeches given in the last weeks of Moses’s life to people who were children or unborn at Sinai. The first tells the journey over again from Horeb to where they stand, and he chooses what to tell: the refusal at Kadesh, the long turn through the desert, the kin they were forbidden to fight, the two kings they beat. Then he turns from the story to its lesson. No other nation has a god so near or a law so just; no other people heard God speak out of fire and lived. They saw no form, so they are to make no image. Where he tells an event differently from Exodus or Numbers, the scene for that event has an “In Deuteronomy” note.'},
+{id:'shema',act:3,t:'Hear, O Israel',r:'Deuteronomy 5–11',d:'the plains of Moab',ch:{Deut:[5,6,7,8,9,10,11]},who:['moses','aaron','dathan'],n:'The second speech begins by repeating the ten commandments and then, before any other law, spends six chapters on the one thing behind all of them. “Hear, O Israel, the Lord our God is one Lord. Thou shalt love the Lord thy God with thy whole heart.” Asked for the greatest commandment, the Lord quotes this (Mk 12:29–30). The chapters that follow are the heart of the book: you were not chosen for your size, and you are not being given the land for your justice; remember the desert, where you learned that man does not live by bread alone; do not forget when you are full. All three of the Lord’s answers to the devil in the desert come from these chapters (Deut 8:3; 6:16; 6:13). The laws themselves (12–26) are stepped over on this page.'},
+{id:'choose',act:3,t:'Blessing and curse',r:'Deuteronomy 27–30',d:'the plains of Moab',ch:{Deut:[27,28,29,30]},who:['moses'],n:'The covenant is renewed with the new generation, “beside that covenant which he made with them in Horeb.” Orders are left for a ceremony once they cross: the Law written on plastered stones on Mount Ebal, six tribes on Gerizim to bless and six on Ebal to curse. Then the terms. The blessings take fourteen verses and the curses fifty-four, ending with siege, exile and a return to Egypt in ships. Moses does not present this as a risk; he says it will happen, and that afterward, from the far end of the exile, the Lord will bring them back and “circumcise thy heart.” The commandment is not in heaven or beyond the sea. “I have set before you life and death, blessing and cursing. Choose therefore life.” The books of [[k:josiah|Kings]] are written to show these chapters coming true.'},
+{id:'song',act:3,t:'Joshua, the book and the Song',r:'Deuteronomy 31–32',d:'the plains of Moab',ch:{Deut:[31,32]},who:['moses','joshua'],n:'Moses is a hundred and twenty and puts his affairs in order. He hands the people to Joshua, writes the Law in a book and gives it to the Levites to keep beside the ark, and orders it read aloud to everyone every seventh year. Then the Lord tells him plainly that it will not work: after his death the people will go after other gods. So he is given a song to teach them, to stand as a witness when it happens. The Song of Moses tells Israel’s whole history in advance: found in a desert, carried like an eagle’s young, grown fat, turned to idols, handed over, and at the last avenged and restored. On the same day he is told to climb Nebo.'},
+{id:'nebo',act:3,t:'The blessing and the death of Moses',r:'Deuteronomy 33–34',d:'Mount Nebo',ch:{Deut:[33,34]},who:['moses','joshua'],n:'Like Jacob, Moses blesses the tribes one by one before he dies (compare Genesis 49; Simeon is missing here). Then he goes up alone. The Lord shows him the whole land from Dan to the southern desert and says, “Thou hast seen it with thy eyes, and shalt not pass over to it.” He dies there “by the commandment of the Lord,” and the Lord buries him; nobody knows where. His eye was not dim. The people mourn thirty days and then follow Joshua. The last three verses are the book’s epitaph: “there arose no more a prophet in Israel like unto Moses, whom the Lord knew face to face.” Peter and Stephen preach that the prophet like him has come (Acts 3:22; 7:37). Moses does enter the land in the end, on the mountain of the Transfiguration.'}
+];
+// Blocks of law and tabernacle material that the story steps over. Each sits after the scene named in `after`.
+const BLOCKS=[
+{id:'covcode',after:'sinai',k:'l',t:'The book of the covenant',r:'Exodus 20:22–23:33',ch:{Exod:[20,21,22,23]},n:'The first collection of laws, given to Moses right after the ten commandments and read aloud to the people in the next scene. Slaves, injuries, theft, the stranger, the three feasts.'},
+{id:'pattern',after:'covenant',k:'t',t:'The pattern of the tent',r:'Exodus 25–31',ch:{Exod:[25,26,27,28,29,30,31]},n:'What Moses is shown during the forty days: ark, table, lampstand, tent, altar, vestments, the ordination rite. It ends with the sabbath and the two tables. The calf is being made below while this is being given above.'},
+{id:'built',after:'glory',k:'t',t:'The tent built',r:'Exodus 35–39',ch:{Exod:[35,36,37,38,39]},n:'The same list again, now carried out, nearly word for word. The people give more than is needed.'},
+{id:'offerings',after:'tent',k:'l',t:'The sacrifices',r:'Leviticus 1–7',ch:{Lev:[1,2,3,4,5,6,7]},n:'Spoken from the tent that has just been filled. The five kinds of offering, first for the one who brings them and then for the priests.'},
+{id:'clean',after:'ordination',k:'l',t:'Clean and unclean',r:'Leviticus 11–15',ch:{Lev:[11,12,13,14,15]},n:'Animals, childbirth, skin disease, bodily discharges. The priests have just been told their work is to “discern between holy and unholy” (10:10); this is the manual.'},
+{id:'atonement',after:'ordination',k:'t',t:'The Day of Atonement',r:'Leviticus 16',ch:{Lev:[16]},n:'Dated “after the death of the two sons of Aaron.” How the high priest may enter the holy of holies and live, once a year. The center of Leviticus and of the whole Pentateuch.'},
+{id:'holiness',after:'ordination',k:'l',t:'The holiness laws',r:'Leviticus 17–27',ch:{Lev:[17,18,19,20,21,22,23,24,25,26,27]},n:'“Be ye holy, because I the Lord your God am holy.” Blood, marriage, neighbor, priests, feasts, jubilee, and the blessings and curses. The scene of the blasphemer falls inside it, at 24:10.'},
+{id:'camp',after:'blasphemer',k:'t',t:'The camp counted and ordered',r:'Numbers 1–4',ch:{Num:[1,2,3,4]},n:'A month after the tent goes up. The first census (603,550 fighting men), the tribes arranged in a square around the tent, the Levites counted separately and given their loads.'},
+{id:'camplaws',after:'blasphemer',k:'l',t:'Laws for the camp',r:'Numbers 5–6',ch:{Num:[5,6]},n:'Keeping the camp clean, the test for a suspected wife, the Nazirite vow, and the priestly blessing.'},
+{id:'dedication',after:'blasphemer',k:'t',t:'The tent dedicated; the cloud and the trumpets',r:'Numbers 7:1–10:10',ch:{Num:[7,8,9,10]},n:'The chiefs’ offerings over twelve days, the Levites set apart, the second Passover, and the rule of the cloud: when it lifts they march, when it rests they camp. Chapter 9 holds the second of the four hard cases: men unclean from a burial who ask not to be shut out of the Passover.'},
+{id:'landlaws',after:'spies',k:'l',t:'Laws for the land',r:'Numbers 15',ch:{Num:[15]},n:'Offerings to be made “when you shall be come into the land,” sins of ignorance and sins of pride, and the tassels. The scene of the stick-gatherer falls inside it.'},
+{id:'dues',after:'korah',k:'l',t:'The priests’ dues and the red heifer',r:'Numbers 18–19',ch:{Num:[18,19]},n:'The answer to the people’s cry at the end of the revolt, “Are we all to a man to be utterly destroyed?” Priests and Levites bear the danger of the sanctuary and are paid in tithes; and a rite for cleansing anyone who has touched the dead, of whom there are now many.'},
+{id:'calendar',after:'census',k:'l',t:'The calendar of offerings, and vows',r:'Numbers 28–30',ch:{Num:[28,29,30]},n:'What is to be offered daily, weekly, monthly and at each feast, once they are in the land; and when a woman’s vow binds.'},
+{id:'borders',after:'eastbank',k:'l',t:'Borders, Levite towns and cities of refuge',r:'Numbers 33:50–36:13',ch:{Num:[33,34,35,36]},n:'How the land is to be cleared and divided, the forty-eight towns for the Levites, and the six cities where a man who has killed by accident is safe. Chapter 36 returns to Zelophehad’s daughters.'},
+{id:'deutlaw',after:'shema',k:'l',t:'The laws of Deuteronomy',r:'Deuteronomy 12–26',ch:{Deut:[12,13,14,15,16,17,18,19,20,21,22,23,24,25,26]},n:'The second speech continues with the laws themselves, many of them given before and adjusted for life in the land: one sanctuary, judges and kings, the prophet like Moses, war, marriage, the poor. It ends with the firstfruits and the creed said over them, “The Syrian pursued my father” (26:5).'}
+];
+const EVS=[
+// bondage
+{s:'bondage',a:'pharaoh1',y:'betray',v:'enslaves',b:'#the children of Israel',r:'Exod 1:8–14',n:'“Come, let us wisely oppress them, lest they multiply.” They build the store-cities Pithom and Raamses, and their life is made bitter with clay and brick. The bitter herbs of the Passover meal are for this.'},
+{s:'bondage',a:'pharaoh1',y:'kill',v:'orders the death of',b:'#the Hebrew boys',r:'Exod 1:15–16, 22',n:'First through the midwives, at the birthstool; then, when that fails, by a general order to throw every newborn boy into the river. Matthew tells of Herod and the children of Bethlehem with this in view (Mt 2:13–18).'},
+{s:'bondage',a:'midwives',y:'save',v:'spare',b:'#the children',r:'Exod 1:17–21',n:'They “feared God,” which is the reason given, twice. Their excuse to the king is not true as far as the story shows. God rewards them with families of their own.'},
+// drawn
+{s:'drawn',a:'jochebed',y:'save',v:'hides, and sets on the river,',b:'moses',r:'Exod 2:1–4',n:'She sees that he is “a goodly child”: the Hebrew is the word God uses of creation, that it was good. The basket is sealed with pitch like Noah’s ark, and his sister watches from a distance.',also:['miriam']},
+{s:'drawn',a:'princess',y:'save',v:'draws out and adopts',b:'moses',r:'Exod 2:5–10',n:'His sister offers a Hebrew nurse and fetches his mother, who is paid from Pharaoh’s treasury to raise her own son. The princess names him: “Because I took him out of the water.”',also:['miriam','jochebed']},
+{s:'drawn',a:'moses',y:'kill',v:'kills',b:'#an Egyptian',r:'Exod 2:11–15',n:'He goes out to “his brethren,” sees one beaten, and strikes the Egyptian down. Next day a Hebrew throws it in his face: “Who hath appointed thee prince and judge over us?” Stephen reads the taunt as Israel’s first rejection of its deliverer (Acts 7:23–29, 35). Pharaoh seeks his life and he runs.',also:['pharaoh1']},
+{s:'drawn',a:'moses',y:'save',v:'defends at the well',b:'#the daughters of the priest of Midian',r:'Exod 2:16–20',n:'The third rescue in one chapter: an Israelite from an Egyptian, a Hebrew from a Hebrew, foreign women from shepherds. He is taken in. Isaac’s wife and Jacob’s were also met at a well.',also:['jethro','zipporah']},
+{s:'drawn',a:'jethro',y:'anoint',v:'gives in marriage to',v2:'his daughter Zipporah',b:'moses',r:'Exod 2:21–22',n:'A son is born and named Gershom, “a stranger in a foreign country.” The Douay, following the Latin, adds the birth of Eliezer here; the Hebrew first names him at 18:4.',also:['zipporah','gershom']},
+{s:'drawn',a:'#God',y:'save',v:'hears, and remembers his covenant with,',b:'#Israel',r:'Exod 2:23–25',n:'The king dies and nothing changes for the slaves. Their groaning “went up unto God,” and the covenant with Abraham, Isaac and Jacob is named for the first time in Exodus. The next verse is the bush.'},
+// bush
+{s:'bush',a:'#The Lord',y:'anoint',v:'appears in the bush to, and sends,',b:'moses',r:'Exod 3:1–10',n:'“Put off the shoes from thy feet: for the place whereon thou standest is holy ground.” The Church’s liturgy on the first of January takes the bush that burns and is not consumed as a figure of Mary’s virginity.'},
+{s:'bush',a:'#God',y:'anoint',v:'reveals his name to',b:'moses',r:'Exod 3:13–15',n:'“I AM WHO AM.” The Hebrew can also be read “I will be who I will be.” From it comes the four-letter name the Douay does not print, giving “the Lord” in its place, as the Greek and Latin Bibles did before it. The Lord uses the name of himself: “before Abraham was made, I am” (Jn 8:58).'},
+{s:'bush',a:'#The Lord',y:'anoint',v:'gives three signs to',b:'moses',r:'Exod 4:1–9',n:'The rod that becomes a serpent, the hand made leprous and clean, water turned to blood. The rod is from now on “the rod of God.”'},
+{s:'bush',a:'#The Lord',y:'rebuke',v:'is angry with',b:'moses',r:'Exod 4:10–17',n:'After the fifth objection, which is no objection, only “send whom thou wilt send.” The concession is Aaron: “he shall speak in thy stead to the people.” The arrangement lasts the rest of their lives.',also:['aaron']},
+// return
+{s:'return',a:'jethro',y:'anoint',v:'sends off in peace',b:'moses',r:'Exod 4:18–23',n:'Moses asks leave without saying why. On the way he is given the message that frames everything to come: “Israel is my son, my firstborn,” and if Pharaoh will not release him, “I will kill thy son, thy firstborn.”'},
+{s:'return',a:'zipporah',y:'save',v:'circumcises her son, and so saves,',b:'moses',r:'Exod 4:24–26',n:'“The Lord met him, and would have killed him.” Who is threatened, Moses or the boy, and why, the text does not say. What it does say is that the blood of circumcision turns the danger away, a few chapters before the blood of the lamb does the same.',also:['gershom']},
+{s:'return',a:'aaron',y:'anoint',v:'meets and kisses',b:'moses',r:'Exod 4:27–31',n:'At the mountain of God. Aaron speaks the words and works the signs, “and the people believed.” It is the last time for a long while.'},
+{s:'return',a:'pharaoh2',y:'betray',v:'takes the straw from',b:'#the brickmakers',r:'Exod 5',n:'“Who is the Lord, that I should hear his voice?” The same number of bricks, and now they must gather their own stubble. The Israelite foremen are beaten and blame Moses and Aaron: you have put a sword in their hand to kill us.'},
+{s:'return',a:'#The Lord',y:'anoint',v:'renews his promise to',b:'moses',r:'Exod 6:1–13',n:'Seven verbs: I will bring you out, deliver, redeem, take you for my people, be your God, bring you into the land, give it to you. The Douay has “my name ADONAI I did not shew them” where the Hebrew has the four-letter name. The people do not listen, “for anguish of spirit.”'},
+// plagues
+{s:'plagues',a:'aaron',y:'rebuke',v:'casts down his rod before',b:'pharaoh2',r:'Exod 7:8–13',n:'It becomes a serpent; the magicians do the same, “but Aaron’s rod devoured their rods.” Moses is eighty and Aaron eighty-three.',also:['moses','magicians']},
+{s:'plagues',a:'#The Lord',y:'rebuke',v:'strikes Egypt with blood, frogs and gnats, before',b:'pharaoh2',r:'Exod 7:14–8:19',n:'The first three fall on Egypt and Israel alike. The magicians copy the first two and cannot undo them. At the third they give up: “This is the finger of God.” The Lord uses their phrase of his own works (Lk 11:20).',also:['moses','aaron','magicians']},
+{s:'plagues',a:'#The Lord',y:'rebuke',v:'sends flies, pestilence and boils on',b:'#Egypt',r:'Exod 8:20–9:12',n:'Now a line is drawn: no flies in Goshen, and none of Israel’s cattle die. Pharaoh sends to check, and it is so. The magicians cannot stand for the boils. Here for the first time the text says the Lord hardened Pharaoh’s heart (9:12).',also:['pharaoh2','magicians']},
+{s:'plagues',a:'#The Lord',y:'rebuke',v:'sends hail, locusts and darkness on',b:'#Egypt',r:'Exod 9:13–10:29',n:'Egyptians who fear the word of the Lord bring their servants indoors before the hail, and Pharaoh’s own court begs him to give way: “dost thou not see that Egypt is undone?” (10:7). He says, “I have sinned this time,” and then, “see not my face any more.”',also:['pharaoh2','moses']},
+{s:'plagues',a:'pharaoh2',y:'betray',v:'bargains with, and goes back on his word to,',b:'moses',r:'Exod 8:8, 25–28; 10:8–11, 24',n:'Four offers: sacrifice inside Egypt; go, but not far; the men only; everyone, but leave the herds. Moses takes none: “there shall not a hoof remain.”'},
+{s:'plagues',a:'moses',y:'rebuke',v:'announces the death of the firstborn to',b:'pharaoh2',r:'Exod 11',n:'“At midnight I will enter into Egypt.” From the firstborn of Pharaoh on his throne to the firstborn of the slave girl at the mill. Moses leaves in anger, the only time he does in the whole contest.'},
+// passover
+{s:'passover',a:'#The Lord',y:'anoint',v:'institutes the Passover for',b:'#Israel',r:'Exod 12:1–28',n:'“It is the Phase (that is the Passage) of the Lord.” The Douay keeps the Latin word and explains it. The lamb is chosen on the tenth day and killed on the fourteenth “in the evening”; the child’s question, “What is the meaning of this service?” is still asked at the Jewish table.',also:['moses','aaron']},
+{s:'passover',a:'#The Lord',y:'kill',v:'strikes',b:'#the firstborn of Egypt',r:'Exod 12:29–30',n:'“There was not a house wherein there lay not one dead.” What Pharaoh did to Israel’s sons, and what he was warned of at 4:22–23.',also:['pharaoh2']},
+{s:'passover',a:'pharaoh2',y:'save',v:'sends out',b:'#Israel',r:'Exod 12:31–42',n:'In the night, with their herds, and asking a blessing for himself. The Egyptians give them silver, gold and clothing, as Abraham was told (Gen 15:14); the gold will be heard of again. The stay in Egypt is put at four hundred and thirty years.',also:['moses','aaron']},
+{s:'passover',a:'#The Lord',y:'anoint',v:'claims for himself',b:'#every firstborn of Israel',r:'Exod 13:1–16',n:'Because he spared them. Each firstborn son is to be bought back, and the Levites will later stand in their place (Num 3:12). This is the law Mary and Joseph keep at the Presentation (Lk 2:22–23).'},
+// sea
+{s:'sea',a:'moses',y:'anoint',v:'carries out of Egypt',b:'#the bones of Joseph',r:'Exod 13:17–22',n:'As Joseph made the family swear (Gen 50:24–25). The pillar of cloud by day and of fire by night goes before them and does not leave.'},
+{s:'sea',a:'pharaoh2',y:'kill',v:'pursues',b:'#Israel',r:'Exod 14:1–14',n:'The Lord has them turn back and camp against the sea, so that Pharaoh will think them trapped. “Perhaps there were no graves in Egypt?” Moses answers, “Fear not: stand and see.”',also:['moses']},
+{s:'sea',a:'#The Lord',y:'save',v:'divides the sea for',b:'#Israel',r:'Exod 14:15–22',n:'“Why criest thou to me? Speak to the children of Israel to go forward.” The cloud moves behind them and stands between the camps all night, dark on one side and light on the other.',also:['moses']},
+{s:'sea',a:'#The Lord',y:'kill',v:'drowns the army of',b:'pharaoh2',r:'Exod 14:23–31',n:'At the morning watch. The Egyptians say what Moses said: “the Lord fighteth for them.” Israel sees the dead on the shore, “and they believed the Lord, and Moses his servant.”'},
+{s:'sea',a:'miriam',y:'anoint',v:'leads the women in the song of',b:'moses',r:'Exod 15:1–21',n:'“Let us sing to the Lord: for he is gloriously magnified, the horse and the rider he hath thrown into the sea.” The song looks past the sea to the mountain of God’s inheritance. In Revelation those who have overcome the beast sing “the canticle of Moses, the servant of God, and the canticle of the Lamb” (Rev 15:3).'},
+// bread
+{s:'bread',a:'#The Lord',y:'save',v:'sweetens the water for',b:'#Israel',r:'Exod 15:22–27',n:'At Marah, bitterness, with a piece of wood. “I am the Lord thy healer.” Justin Martyr lists the wood among the figures of Christ (Dialogue with Trypho 86). Then Elim, with twelve springs and seventy palms.',also:['moses']},
+{s:'bread',a:'#The Lord',y:'save',v:'rains bread from heaven on',b:'#Israel',r:'Exod 16',n:'“Manhu! which signifieth: What is this!” A measure a head each morning, none to be kept overnight, twice as much on the sixth day and none on the seventh. A jar of it is kept before the ark. It stops the day they eat the produce of Canaan (Josh 5:12).',also:['moses','aaron']},
+{s:'bread',a:'moses',y:'save',v:'strikes the rock for',b:'#the people',r:'Exod 17:1–7',n:'“Yet a little more and they will stone me.” The place is named Massah and Meribah, testing and quarrel; the Douay translates the first as “Temptation.” Their question was, “Is the Lord amongst us or not?”'},
+{s:'bread',a:'joshua',y:'kill',v:'defeats',b:'amalekites',r:'Exod 17:8–13',n:'While Moses’s hands are up Israel wins, and when they drop Amalek wins. Aaron and Hur seat him on a stone and hold them up until sunset. Justin Martyr took the outstretched arms for the cross, with a Joshua, in Greek Jesus, leading the fight below (Dialogue with Trypho 90).',also:['moses','aaron','hur']},
+{s:'bread',a:'#The Lord',y:'rebuke',v:'swears war for ever on',b:'amalekites',r:'Exod 17:14–16',n:'“Write this for a memorial in a book.” It is the first mention of writing in the Bible. Deuteronomy turns the oath into a command (Deut 25:17–19).',also:['moses','joshua']},
+// jethro
+{s:'jethro',a:'jethro',y:'anoint',v:'brings his wife and sons to, and blesses God with,',b:'moses',r:'Exod 18:1–12',n:'“Now I know that the Lord is great above all gods.” A Midianite priest offers the first sacrifice at the mountain of God, and Aaron eats at it.',also:['zipporah','gershom','aaron']},
+{s:'jethro',a:'jethro',y:'rebuke',v:'corrects',b:'moses',r:'Exod 18:13–27',n:'Moses is “spent with foolish labour.” Rulers over thousands, hundreds, fifties and tens are to take the ordinary cases. Moses does all of it.'},
+// sinai
+{s:'sinai',a:'#The Lord',y:'anoint',v:'offers a covenant to',b:'#Israel',r:'Exod 19:1–8',n:'“I have carried you upon the wings of eagles, and have taken you to myself.” The rescue comes first and the law second. The people answer, “All that the Lord hath spoken, we will do.”',also:['moses']},
+{s:'sinai',a:'#The Lord',y:'rebuke',v:'comes down in fire before',b:'#the people',r:'Exod 19:9–25',n:'Bounds are set around the mountain, and man or beast that touches it dies. On the third day there is thunder, a thick cloud and a trumpet that grows louder and louder. Jewish tradition keeps the giving of the Law at Pentecost, fifty days after Passover; the fire of Acts 2 falls on that feast.',also:['moses','aaron']},
+{s:'sinai',a:'#God',y:'anoint',v:'speaks the ten commandments to',b:'#all Israel',r:'Exod 20:1–17',n:'“I am the Lord thy God, who brought thee out of the land of Egypt.” They are called the ten words (34:28), and the text does not number them. Catholics follow Augustine’s division, which takes the ban on images with the first and splits the coveting at the end; the commandments themselves belong to the law page.'},
+{s:'sinai',a:'#The people',y:'anoint',v:'ask to stand between them and God',b:'moses',r:'Exod 20:18–21',n:'“Speak thou to us, and we will hear.” Moses goes into “the dark cloud wherein God was.” Deuteronomy says the Lord approved the request and answered it with the promise of a prophet like Moses (Deut 18:15–18).'},
+// covenant
+{s:'covenant',a:'moses',y:'anoint',v:'sprinkles the blood of the covenant on',b:'#the people',r:'Exod 24:1–8',n:'“This is the blood of the covenant which the Lord hath made with you.” Young men offer the sacrifices; there are no priests yet.'},
+{s:'covenant',a:'#The God of Israel',y:'save',v:'lets himself be seen by, and does not harm,',b:'elders',r:'Exod 24:9–11',n:'“Under his feet as it were a work of sapphire stone.” Only what is under his feet is described. “They saw God, and they did eat and drink”: a covenant meal on the mountain.',also:['moses','aaron','nadab']},
+{s:'covenant',a:'#The Lord',y:'anoint',v:'calls into the cloud',b:'moses',r:'Exod 24:12–18',n:'Aaron and Hur are left in charge, and Joshua goes partway. The glory rests on the mountain six days, and on the seventh Moses is called in. He is gone forty days and forty nights.',also:['joshua','aaron','hur']},
+// calf
+{s:'calf',a:'aaron',y:'betray',v:'makes the calf for',b:'#the people',r:'Exod 32:1–6',n:'From the gold earrings of Egypt. “These are thy gods, O Israel, that have brought thee out of the land of Egypt.” They eat and drink before it, as the elders did before God, “and they rose up to play.”'},
+{s:'calf',a:'moses',y:'save',v:'pleads with the Lord for',b:'#Israel',r:'Exod 32:7–14',n:'The Lord calls them “thy people, which thou hast brought out”; Moses hands them back: “thy people, whom thou hast brought out.” He gives two reasons, what Egypt will say and what was sworn to Abraham. “And the Lord was appeased.” The Catechism calls Moses’s prayer the most striking example of intercession before Christ, and this the moment he “stands in the breach” (CCC 2574, 2577).'},
+{s:'calf',a:'moses',y:'rebuke',v:'breaks the tables before, and burns the calf of,',b:'#the people',r:'Exod 32:15–24',n:'The tables were “the work of God.” He makes the people drink the powdered gold. Aaron’s account: “I cast it into the fire, and this calf came out.”',also:['aaron','joshua']},
+{s:'calf',a:'#The sons of Levi',y:'kill',v:'put to the sword',b:'#the idolaters',r:'Exod 32:25–29',n:'“If any man be on the Lord’s side let him join with me.” The Douay, after the Latin, counts about twenty-three thousand dead; the Hebrew has three thousand. Levi’s violence, cursed by Jacob (Gen 49:5–7), is here turned to the Lord’s service, and the tribe is set apart for it.',also:['moses']},
+{s:'calf',a:'moses',y:'save',v:'offers his own life for',b:'#the people',r:'Exod 32:30–35',n:'“Either forgive them this trespass, or if thou do not, strike me out of the book that thou hast written.” The offer is refused. Paul says something like it of his own people (Rom 9:3).'},
+// glory
+{s:'glory',a:'#The Lord',y:'rebuke',v:'refuses to go up among',b:'#the people',r:'Exod 33:1–11',n:'An angel will lead them, “for I will not go up with thee, because thou art a stiffnecked people.” The people strip off their ornaments. Moses pitches a tent outside the camp where the Lord speaks to him “face to face, as a man is wont to speak to his friend,” and Joshua stays in it.',also:['moses','joshua']},
+{s:'glory',a:'moses',y:'save',v:'wins back the Lord’s presence for',b:'#Israel',r:'Exod 33:12–17',n:'“My face shall go before thee, and I will give thee rest.”'},
+{s:'glory',a:'#The Lord',y:'anoint',v:'passes by, and proclaims his name to,',b:'moses',r:'Exod 33:18–34:9',n:'“Thou canst not see my face: for man shall not see me and live.” Moses is set in a cleft of the rock and covered. Elijah will stand at the same mountain, in a cave, when the Lord passes by (1 Kgs 19:9–13); see [[k:elijah|Elijah]].'},
+{s:'glory',a:'#The Lord',y:'anoint',v:'renews the covenant with',b:'#Israel',r:'Exod 34:10–28',n:'With a short code of its own, mostly on worship: no treaties with the peoples of the land, no molten gods, the three feasts. Moses is on the mountain a second forty days, fasting.',also:['moses']},
+{s:'glory',a:'moses',y:'anoint',v:'comes down with shining face to',b:'#the people',r:'Exod 34:29–35',n:'The Douay says his face was “horned,” from the Latin. The Hebrew verb, to send out rays, is formed from the word for horn. That is why Michelangelo’s Moses has horns. He veils his face when he has finished speaking.',also:['aaron']},
+// tent
+{s:'tent',a:'moses',y:'anoint',v:'sets up the tent, and anoints,',b:'aaron',r:'Exod 40:1–33',n:'Seven times the chapter says he did “as the Lord had commanded,” and then that he finished the work: the wording recalls the seventh day of creation (Gen 2:1–3).',also:['bezalel']},
+{s:'tent',a:'#The glory of the Lord',y:'anoint',v:'fills',b:'#the tabernacle',r:'Exod 40:34–38',n:'The Douay numbers these verses 40:32–36. “Neither could Moses go into the tabernacle.” The same thing happens at the [[s:dedication|dedication of Solomon’s Temple]] (1 Kgs 8:10–11). From here the cloud is the signal to march or to stay.'},
+// ordination
+{s:'ordination',a:'moses',y:'anoint',v:'ordains',b:'aaron',r:'Lev 8',n:'Washed, vested, anointed, and marked with blood on the right ear, thumb and great toe. Moses acts as priest this once. They stay seven days at the door of the tent.',also:['nadab','eleazar','ithamar']},
+{s:'ordination',a:'aaron',y:'anoint',v:'offers his first sacrifices, and blesses,',b:'#the people',r:'Lev 9',n:'His first offering is a calf, for his own sin. “And the glory of the Lord appeared to all the multitude: and behold a fire, coming forth from the Lord, devoured the holocaust.”'},
+{s:'ordination',a:'#Fire from the Lord',y:'kill',v:'consumes',b:'nadab',r:'Lev 10:1–7',n:'“Strange fire: which was not commanded them.” What exactly was wrong is not said: the fire, the time, the place, or (from the warning about wine that follows at 10:9) their state. Aaron and his remaining sons are forbidden to mourn.',also:['aaron','mishael','eleazar','ithamar']},
+{s:'ordination',a:'moses',y:'rebuke',v:'is angry with',b:'eleazar',r:'Lev 10:12–20',n:'The priests have burned the sin offering they were supposed to eat. Aaron answers for his sons: with what has happened to him today, would it have pleased the Lord? “Which when Moses had heard he was satisfied.” It is the only time Aaron corrects him.',also:['ithamar','aaron']},
+// blasphemer
+{s:'blasphemer',a:'blasphemer',y:'betray',v:'curses',b:'#the Name',r:'Lev 24:10–12',n:'His father was Egyptian and his mother of Dan. He is put in custody “till they might know what the Lord would command.”',also:['moses']},
+{s:'blasphemer',a:'#The whole congregation',y:'kill',v:'stones',b:'blasphemer',r:'Lev 24:13–23',n:'Outside the camp, after the witnesses lay their hands on his head. The charge on which the Lord is condemned by the council is this one (Mt 26:65–66), and Stephen is stoned for it (Acts 6:11; 7:58).'},
+// march
+{s:'march',a:'moses',y:'anoint',v:'invites to come as guide',b:'hobab',r:'Num 10:29–32',n:'“Come with us, that we may do thee good.” The cloud leads, and Moses still wants a man who knows the ground.'},
+{s:'march',a:'#The ark of the covenant',y:'anoint',v:'goes before',b:'#the camp',r:'Num 10:33–36',n:'Three days’ journey. “Return, O Lord, to the multitude of the host of Israel.”'},
+// craving
+{s:'craving',a:'#The Lord',y:'rebuke',v:'burns the edge of the camp of',b:'#the people',r:'Num 11:1–3',n:'For murmuring; the place is called Taberah, burning. Moses prays and it stops.',also:['moses']},
+{s:'craving',a:'moses',y:'rebuke',v:'complains of the people to',b:'#the Lord',r:'Num 11:4–15',n:'“Have I conceived all this multitude, or begotten them?” He asks to be killed sooner than go on alone. He is not rebuked for it.'},
+{s:'craving',a:'#The Lord',y:'anoint',v:'shares the spirit of Moses with',b:'elders',r:'Num 11:16–17, 24–30',n:'They prophesy. Two who stayed in the camp prophesy there, and Moses refuses to stop them: “Why hast thou emulation for me?”',also:['moses','eldad','joshua']},
+{s:'craving',a:'#The Lord',y:'kill',v:'sends quails, and then plague, on',b:'#the people',r:'Num 11:18–23, 31–34',n:'Meat for a month, “till it come out at your nostrils.” The place is named Kibroth-hattaavah, the graves of craving; the Douay has “The graves of lust.” Psalm 78:26–31 retells it.'},
+// miriam
+{s:'miriam',a:'miriam',y:'betray',v:'speaks against',b:'moses',r:'Num 12:1–3',n:'With Aaron, but the Hebrew verb is feminine singular and she is named first. The Douay calls the wife “the Ethiopian”; the Hebrew is Cushite.',also:['aaron']},
+{s:'miriam',a:'#The Lord',y:'rebuke',v:'answers for Moses, and strikes with leprosy,',b:'miriam',r:'Num 12:4–10',n:'“Why then were you not afraid to speak ill of my servant Moses?” The cloud lifts and she is “white as snow.”',also:['aaron','moses']},
+{s:'miriam',a:'moses',y:'save',v:'prays for',b:'miriam',r:'Num 12:11–15',n:'“O God, I beseech thee heal her.” She is shut out seven days, and the people do not march until she is brought back.',also:['aaron']},
+// spies
+{s:'spies',a:'moses',y:'anoint',v:'sends into Canaan',b:'spies',r:'Num 13:1–24',n:'One chief from each tribe. He renames Hoshea of Ephraim Joshua. They go as far north as Hamath and bring back grapes, pomegranates and figs from the valley of Eshcol.',also:['joshua','caleb']},
+{s:'spies',a:'spies',y:'betray',v:'frighten',b:'#the people',r:'Num 13:25–33',n:'The Douay’s verse numbers run one ahead through chapter 13. The land “devoureth its inhabitants,” and they saw the sons of Anak there, whom the Douay calls “of the giant kind”; the Hebrew says they come of the Nephilim, the only use of that word after Genesis 6:4 (see the [[g:giants|Genesis dive]]).',also:['caleb']},
+{s:'spies',a:'#The congregation',y:'kill',v:'talk of stoning',b:'caleb',r:'Num 14:1–10',n:'And Joshua with him, for saying, “the Lord is with us, fear ye not.” The glory appears at the tent and stops it.',also:['joshua','moses','aaron']},
+{s:'spies',a:'moses',y:'save',v:'pleads with the Lord for',b:'#Israel',r:'Num 14:11–25',n:'The second offer to make a nation of Moses alone, and the second refusal. He prays God’s own words back: “The Lord is patient and full of mercy.” The answer: “I have forgiven according to thy word,” and none of them will see the land.'},
+{s:'spies',a:'#The Lord',y:'rebuke',v:'sentences to forty years in the desert',b:'#the generation of the exodus',r:'Num 14:26–38',n:'They had said, would God we had died in this wilderness, and that their children would be taken captive. They get the first, and the children get the land. The ten spies die at once.',also:['spies','caleb','joshua']},
+{s:'spies',a:'amalekites',y:'kill',v:'rout',b:'#the Israelites who go up anyway',r:'Num 14:39–45',n:'“We are ready to go up.” Moses tells them the Lord is not with them. Neither he nor the ark leaves the camp, and they are chased as far as Hormah.',also:['moses']},
+// sticks
+{s:'sticks',a:'#The congregation',y:'kill',v:'stones',b:'gatherer',r:'Num 15:32–36',n:'Outside the camp, on the Lord’s word. The Lord defends his disciples from a sabbath charge with the words, “The sabbath was made for man” (Mk 2:27).',also:['moses','aaron']},
+// korah
+{s:'korah',a:'korah',y:'betray',v:'rises against',b:'aaron',r:'Num 16:1–11',n:'With two hundred and fifty chiefs. “All the multitude consisteth of holy ones.” Moses falls on his face, then sets the test for the morning: “for what is Aaron that you murmur against him?”',also:['moses']},
+{s:'korah',a:'dathan',y:'betray',v:'defy',b:'moses',r:'Num 16:12–15',n:'“We will not come.” They call Egypt a land flowing with milk and honey. It is the one time Moses asks God not to accept someone’s offering.'},
+{s:'korah',a:'moses',y:'save',v:'pleads with the Lord for',b:'#the congregation',r:'Num 16:19–24',n:'The Lord tells Moses and Aaron to stand clear so that he may consume them all. “For one man’s sin shall thy wrath rage against all?” The people are told to move away from the rebels’ tents.',also:['aaron','korah']},
+{s:'korah',a:'#The earth',y:'kill',v:'swallows',b:'dathan',r:'Num 16:25–34',n:'“They went down alive into hell,” that is, into Sheol. Moses names the sign beforehand so that it cannot be taken for chance.',also:['korah','moses']},
+{s:'korah',a:'#Fire from the Lord',y:'kill',v:'consumes',b:'#the two hundred and fifty',r:'Num 16:35–40',n:'As it did Nadab and Abihu. Eleazar beats their censers into plates for the altar, a warning that no one outside Aaron’s line is to offer incense.',also:['eleazar','korah']},
+{s:'korah',a:'aaron',y:'save',v:'stands with the censer between the plague and',b:'#the people',r:'Num 16:41–50',n:'“You have killed the people of the Lord.” Fourteen thousand seven hundred die before he reaches them. The priest they wanted removed is the one who saves them.',also:['moses']},
+{s:'korah',a:'#The Lord',y:'anoint',v:'makes the rod blossom for',b:'aaron',r:'Num 17',n:'Twelve rods, one for each tribe, left overnight before the ark. Aaron’s has buds, blossoms and ripe almonds, and is put back before the ark as a sign.'},
+// meribah
+{s:'meribah',a:'#The people',y:'betray',v:'quarrel for water with',b:'moses',r:'Num 20:1–8',n:'Miriam has just died. Moses and Aaron fall on their faces at the tent, and the glory appears. The instruction is to take the rod and “speak to the rock.”',also:['aaron','miriam']},
+{s:'meribah',a:'moses',y:'betray',v:'strikes the rock twice, and so fails to honor',b:'#the Lord',r:'Num 20:9–13',n:'Psalm 106:32–33 says the people embittered his spirit “and he distinguished with his lips.” The Douay calls the place “the Water of contradiction.” Paul’s remark that the rock followed them (1 Cor 10:4) joins this rock to the one at Rephidim.',also:['aaron']},
+{s:'meribah',a:'edomking',y:'betray',v:'refuses passage to',b:'#Israel',r:'Num 20:14–21',n:'“Thus saith thy brother Israel.” The message recalls the whole story from Egypt. “Thou shalt not pass.”',also:['moses']},
+{s:'meribah',a:'moses',y:'anoint',v:'clothes in Aaron’s vestments',b:'eleazar',r:'Num 20:22–29',n:'On Mount Hor, in sight of the people; the Douay numbers the last verse 20:30. Aaron dies there on the first day of the fifth month of the fortieth year, aged 123 (Num 33:38–39). Israel mourns thirty days.',also:['aaron']},
+// serpent
+{s:'serpent',a:'#Israel',y:'kill',v:'destroys the cities of',b:'arad',r:'Num 21:1–3',n:'After a vow. The place is called Hormah; the Douay explains, “that is to say, Anathema.”'},
+{s:'serpent',a:'#The Lord',y:'rebuke',v:'sends fiery serpents among',b:'#the people',r:'Num 21:4–6',n:'For speaking “against God and Moses.” The Hebrew for fiery is seraph, the word Isaiah uses for the burning ones around the throne (Isa 6:2).'},
+{s:'serpent',a:'moses',y:'save',v:'lifts up the bronze serpent for',b:'#the bitten',r:'Num 21:7–9',n:'“Whosoever being struck shall look on it, shall live.” The book of Wisdom is careful about it: the one who turned to it “was not healed by that which he saw, but by thee the Saviour of all” (Wis 16:7).'},
+{s:'serpent',a:'#Israel',y:'kill',v:'defeats',b:'sihon',r:'Num 21:21–32',n:'At Jahaz, after asking for passage and being attacked. A taunt-song over Heshbon is quoted, and before it a line from a lost “book of the wars of the Lord.”',also:['moses']},
+{s:'serpent',a:'#Israel',y:'kill',v:'defeats',b:'og',r:'Num 21:33–35',n:'At Edrei. “Fear him not.” The camp then comes down to the plains of Moab, across from Jericho.',also:['moses']},
+// balaam
+{s:'balaam',a:'balak',y:'betray',v:'hires to curse Israel',b:'balaam',r:'Num 22:1–21',n:'“He whom thou shalt bless is blessed, and he whom thou shalt curse is cursed.” God says no, the envoys return with a higher offer, Balaam asks again, and is told to go but say only what he is given. The Douay puts his home “by the river of the land of the children of Ammon”; the river is the Euphrates.'},
+{s:'balaam',a:'#The angel of the Lord',y:'rebuke',v:'bars the way of',b:'balaam',r:'Num 22:22–35',n:'Three times the donkey turns aside and is beaten. “The Lord opened the mouth of the ass”; then he opens the eyes of the seer. Peter’s comment: “the dumb beast used to the yoke … forbade the folly of the prophet” (2 Pet 2:16).'},
+{s:'balaam',a:'balaam',y:'anoint',v:'blesses, three times,',b:'#Israel',r:'Num 23:1–24:9',n:'“How shall I curse him, whom God hath not cursed?” “This people shall dwell alone.” “How beautiful are thy tabernacles, O Jacob.” The third ends with the promise to Abraham: “He that blesseth thee, shall also himself be blessed.”',also:['balak']},
+{s:'balaam',a:'balak',y:'rebuke',v:'dismisses without pay',b:'balaam',r:'Num 24:10–14',n:'He claps his hands in anger. Balaam repeats that a house full of silver and gold could not change the word, and offers one more oracle unasked.'},
+{s:'balaam',a:'balaam',y:'anoint',v:'foretells a star and a sceptre out of',b:'#Jacob',r:'Num 24:15–25',n:'“I shall see him, but not now: I shall behold him, but not near.” Moab and Edom are to fall to him, which David accomplishes (2 Sam 8). Short oracles follow on Amalek, the Kenites and ships from the west.',also:['balak','amalekites']},
+// peor
+{s:'peor',a:'#The daughters of Moab',y:'betray',v:'draw into the worship of Baal-peor',b:'#Israel',r:'Num 25:1–5',n:'“By the counsel of Balaam” (31:16). The judges are ordered to put to death every man who joined himself to the Baal. The Douay spells the god Beelphegor.',also:['balaam','moses']},
+{s:'peor',a:'phinehas',y:'kill',v:'runs through',b:'zimri',r:'Num 25:6–9',n:'And Cozbi with him, in the tent. “And the scourge ceased.” Twenty-four thousand have died; Paul gives twenty-three thousand for one day (1 Cor 10:8).',also:['cozbi']},
+{s:'peor',a:'#The Lord',y:'anoint',v:'gives a covenant of priesthood for ever to',b:'phinehas',r:'Num 25:10–18',n:'“Because he hath been zealous for his God, and hath made atonement.” Psalm 106:31 says it was counted to him as justice, the phrase used of Abraham’s faith. Israel is told to treat Midian as an enemy.'},
+// census
+{s:'census',a:'moses',y:'anoint',v:'numbers, with Eleazar,',b:'#the new generation',r:'Num 26',n:'601,730. Simeon has lost more than half; Manasseh has grown by twenty thousand. The Levites are counted apart, since they get no land. “Among whom there was not one of them that were numbered before.”',also:['eleazar','caleb','joshua','korah']},
+{s:'census',a:'daughters',y:'anoint',v:'bring their case to',b:'moses',r:'Num 27:1–11',n:'Their father “was not in the sedition” of Korah, they say, but died for his own sin like the rest of his generation. “The daughters of Salphaad demand a just thing.”',also:['eleazar']},
+{s:'census',a:'#The Lord',y:'rebuke',v:'tells to go up the mountain and die',b:'moses',r:'Num 27:12–14',n:'“Because you offended me in the desert of Sin.” The order is given here and carried out at the end of Deuteronomy.'},
+{s:'census',a:'moses',y:'anoint',v:'lays his hands on',b:'joshua',r:'Num 27:15–23',n:'“A man in whom is the Spirit.” He receives part of Moses’s authority, not all of it: Moses heard God directly, and Joshua is to ask through Eleazar the priest.',also:['eleazar']},
+// midian
+{s:'midian',a:'#Israel',y:'kill',v:'kills, with the five kings of Midian,',b:'balaam',r:'Num 31:1–12',n:'A thousand from each tribe, with Phinehas carrying the holy vessels and the trumpets. Cozbi’s father Zur is one of the five.',also:['phinehas','moses','cozbi']},
+{s:'midian',a:'moses',y:'rebuke',v:'is angry with',b:'#the officers',r:'Num 31:13–24',n:'“Why have you saved the women?” They were the ones who, on Balaam’s advice, led Israel into the sin of Peor. The soldiers and the plunder must be purified seven days outside the camp.',also:['eleazar','balaam']},
+{s:'midian',a:'eleazar',y:'anoint',v:'divides the spoil with',b:'moses',r:'Num 31:25–54',n:'Half to those who fought and half to the rest, with a levy for the priests and Levites. Not one Israelite soldier is missing, and the officers bring their gold as an offering.'},
+// eastbank
+{s:'eastbank',a:'moses',y:'rebuke',v:'rebukes',b:'reubengad',r:'Num 32:1–15',n:'“Shall your brethren go to fight, and will you sit here?” He tells the story of Kadesh over again and calls them the “offspring of sinful men.”'},
+{s:'eastbank',a:'moses',y:'anoint',v:'grants the land east of the Jordan to',b:'reubengad',r:'Num 32:16–42',n:'On their oath to cross armed before the rest. Eleazar and Joshua are told to enforce it, since Moses will not be there. Half of Manasseh takes Gilead and Bashan.',also:['eleazar','joshua','sihon','og']},
+{s:'eastbank',a:'moses',y:'anoint',v:'writes down the stages of',b:'#the journey',r:'Num 33:1–49',n:'Starting from Rameses on the fifteenth of the first month, “the day after the phase,” while the Egyptians were burying their firstborn.',also:['aaron','arad']},
+// lookback
+{s:'lookback',a:'moses',y:'rebuke',v:'recalls the refusal at Kadesh to',b:'#all Israel',r:'Deut 1',n:'Spoken “beyond the Jordan in the land of Moab,” eleven days’ journey from Horeb and forty years after it. Only Caleb and Joshua are excepted.',also:['caleb','joshua']},
+{s:'lookback',a:'moses',y:'anoint',v:'recalls the victories over',v2:'and Og',b:'sihon',r:'Deut 2:1–3:22',n:'After thirty-eight years, “until all the generation of the men that were fit for war was consumed.” Esau, Moab and Ammon are not to be touched: each has its land from the Lord, as Israel will.',also:['og','reubengad','joshua']},
+{s:'lookback',a:'#The Lord',y:'rebuke',v:'refuses the prayer of',b:'moses',r:'Deut 3:23–29',n:'“I will pass over therefore, and will see this excellent land.” He is told to go up Pisgah and look, and to strengthen Joshua.',also:['joshua']},
+{s:'lookback',a:'moses',y:'anoint',v:'charges to keep the Law',b:'#Israel',r:'Deut 4:1–40',n:'“You shall not add to the word that I speak to you, neither shall you take away from it.” He foresees exile and return already here (4:25–31). “The Lord he is God, and there is no other besides him.”'},
+// shema
+{s:'shema',a:'moses',y:'anoint',v:'repeats the ten commandments to',b:'#Israel',r:'Deut 5',n:'“I was the mediator and stood between the Lord and you.”'},
+{s:'shema',a:'moses',y:'anoint',v:'gives the great commandment to',b:'#Israel',r:'Deut 6',n:'To be taught to children, spoken of at home and on the road, bound on hand and forehead, written on the doorposts. Jews recite it morning and evening. The child’s question at 6:20 is answered with the story: “We were bondmen of Pharao in Egypt.”'},
+{s:'shema',a:'moses',y:'rebuke',v:'warns against pride',b:'#Israel',r:'Deut 7–9',n:'Three things they might say in their hearts: these nations are too many for me (7:17); “My own might” has got me this wealth (8:17); it is “for my justice” that I have the land (9:4). He answers each.'},
+{s:'shema',a:'moses',y:'save',v:'recalls how he prayed for',b:'aaron',r:'Deut 9:7–10:11',n:'The calf, told in his own voice. He made the ark for the second tables himself, he says, and they are in it still.'},
+{s:'shema',a:'moses',y:'anoint',v:'sets a blessing and a curse before',b:'#Israel',r:'Deut 10:12–11:32',n:'“What doth the Lord thy God require of thee?” Fear, walk, love, serve, keep. “Circumcise therefore the foreskin of your heart.”',also:['dathan']},
+// choose
+{s:'choose',a:'moses',y:'anoint',v:'orders the Law written on Mount Ebal by',b:'#the tribes',r:'Deut 27',n:'Twelve curses on sins done in secret, each answered “Amen.” Joshua carries it out (Josh 8:30–35). Paul quotes the last of them: “Cursed is every one, that abideth not in all things, which are written in the book of the law” (Gal 3:10).'},
+{s:'choose',a:'moses',y:'rebuke',v:'sets out the blessings and the curses for',b:'#Israel',r:'Deut 28',n:'“The Lord shall scatter thee among all people.” The siege described in 28:52–57 is fulfilled to the letter at Samaria and Jerusalem (2 Kgs 6:28–29; Lam 4:10).'},
+{s:'choose',a:'moses',y:'anoint',v:'makes the covenant of Moab with',b:'#Israel',r:'Deut 29',n:'With everyone present, down to the woodcutters and water-carriers, and with those not yet born. “Secret things to the Lord our God: things that are manifest, to us and to our children.”'},
+{s:'choose',a:'moses',y:'anoint',v:'promises return, and a circumcised heart, to',b:'#Israel',r:'Deut 30',n:'“The word is very nigh unto thee, in thy mouth and in thy heart.” Paul takes the passage as spoken of the word of faith (Rom 10:6–8).'},
+// song
+{s:'song',a:'moses',y:'anoint',v:'hands the people to',b:'joshua',r:'Deut 31:1–8, 14–15, 23',n:'“Do manfully and be of good heart.” The Lord appears in the pillar of cloud at the tent and commissions Joshua himself.'},
+{s:'song',a:'moses',y:'anoint',v:'writes the Law and gives it to',b:'#the Levites',r:'Deut 31:9–13, 24–29',n:'To be kept “in the side of the ark,” and read to all Israel at the feast of Tabernacles every seventh year. It is found there in the days of [[k:josiah|Josiah]] (2 Kgs 22:8).'},
+{s:'song',a:'#The Lord',y:'rebuke',v:'foretells the apostasy of',b:'#Israel',r:'Deut 31:16–22',n:'“This people rising up will go a fornicating after strange gods.” The song is to be a witness against them, known by heart.',also:['moses']},
+{s:'song',a:'moses',y:'rebuke',v:'teaches his Song to',b:'#Israel',r:'Deut 32:1–47',n:'“Hear, O ye heavens, the things I speak.” “He kept him as the apple of his eye.” “The beloved grew fat, and kicked.” “Revenge is mine, and I will repay.” The Church sings it at Lauds on Saturday in the second week.',also:['joshua']},
+// nebo
+{s:'nebo',a:'moses',y:'anoint',v:'blesses',b:'#the tribes of Israel',r:'Deut 33',n:'“The Lord came from Sinai.” Levi is blessed for the day of the calf, Joseph at greatest length. “Underneath are the everlasting arms.”'},
+{s:'nebo',a:'#The Lord',y:'anoint',v:'shows the land to',b:'moses',r:'Deut 34:1–4',n:'From Nebo, the top of Pisgah, across from Jericho. “This is the land, for which I swore to Abraham, Isaac, and Jacob.”'},
+{s:'nebo',a:'#The Lord',y:'anoint',v:'buries',b:'moses',r:'Deut 34:5–8',n:'“No man hath known of his sepulchre until this present day.” Jude mentions a tradition that Michael the archangel disputed with the devil over his body (Jude 9). He is a hundred and twenty.'},
+{s:'nebo',a:'#Israel',y:'anoint',v:'obeys',b:'joshua',r:'Deut 34:9–12',n:'“Filled with the spirit of wisdom, because Moses had laid his hands upon him.”',also:['moses']}
+];
+const DIVES=[];
+// Strand of every chapter: s story, l law, t tabernacle. Two letters = mixed, the main strand first.
+const ST={
+Exod:{1:'s',2:'s',3:'s',4:'s',5:'s',6:'s',7:'s',8:'s',9:'s',10:'s',11:'s',12:'sl',13:'sl',14:'s',15:'s',16:'s',17:'s',18:'s',19:'s',20:'sl',21:'l',22:'l',23:'l',24:'s',25:'t',26:'t',27:'t',28:'t',29:'t',30:'t',31:'tl',32:'s',33:'s',34:'sl',35:'t',36:'t',37:'t',38:'t',39:'t',40:'st'},
+Lev:{1:'l',2:'l',3:'l',4:'l',5:'l',6:'l',7:'l',8:'s',9:'s',10:'s',11:'l',12:'l',13:'l',14:'l',15:'l',16:'t',17:'l',18:'l',19:'l',20:'l',21:'l',22:'l',23:'l',24:'ls',25:'l',26:'l',27:'l'},
+Num:{1:'t',2:'t',3:'t',4:'t',5:'l',6:'l',7:'t',8:'t',9:'tl',10:'st',11:'s',12:'s',13:'s',14:'s',15:'ls',16:'s',17:'s',18:'l',19:'l',20:'s',21:'s',22:'s',23:'s',24:'s',25:'s',26:'s',27:'sl',28:'l',29:'l',30:'l',31:'s',32:'s',33:'sl',34:'l',35:'l',36:'ls'},
+Deut:{1:'s',2:'s',3:'s',4:'s',5:'sl',6:'s',7:'s',8:'s',9:'s',10:'s',11:'s',12:'l',13:'l',14:'l',15:'l',16:'l',17:'l',18:'l',19:'l',20:'l',21:'l',22:'l',23:'l',24:'l',25:'l',26:'l',27:'s',28:'s',29:'s',30:'s',31:'s',32:'s',33:'s',34:'s'}
+};
+const CHL={
+Exod:{
+1:'The seventy have become a multitude. A new king enslaves them to build Pithom and Raamses, orders the midwives to kill the boys, and then orders them thrown in the river.',
+2:'Moses born, hidden, set on the river, and adopted by Pharaoh’s daughter. Grown, he kills an Egyptian and flees to Midian; the well; marriage to Zipporah. God hears Israel’s groaning.',
+3:'The burning bush at Horeb. Moses sent to bring Israel out; the name I AM; what to say to the elders and to Pharaoh.',
+4:'Three signs; Moses’s objections; Aaron appointed to speak. The road back; “Israel is my son, my firstborn”; the night at the inn and the circumcision; Aaron meets him; the people believe.',
+5:'The first audience. Pharaoh: “Who is the Lord?” Bricks without straw; the foremen beaten; Moses complains to God.',
+6:'The promise renewed in seven verbs; the people too broken to listen. The family of Levi, down to Aaron’s grandson Phinehas.',
+7:'Moses eighty, Aaron eighty-three. The rod and the serpents. First plague: the Nile turned to blood.',
+8:'Frogs; gnats, at which the magicians say “This is the finger of God”; flies, with Goshen spared. Pharaoh promises and takes it back.',
+9:'Pestilence on the livestock; boils; hail and fire. “I have sinned this time.” The first statement that the Lord hardened his heart (9:12).',
+10:'Locusts; three days of darkness that can be felt. Pharaoh’s servants beg him to yield. “See not my face any more.”',
+11:'The last plague announced: every firstborn, at midnight. The Israelites to ask their neighbors for silver and gold.',
+12:'The Passover instituted: the lamb, the blood on the doorposts, unleavened bread, the meal eaten in haste. Midnight; the firstborn die; Israel leaves Rameses for Succoth after 430 years. Who may eat the Passover.',
+13:'Every firstborn consecrated; the feast of unleavened bread; what to tell your son. The roundabout road, Joseph’s bones, the pillar of cloud and fire.',
+14:'Camped by the sea. Pharaoh pursues with six hundred chariots. “Stand and see.” The sea divided; Israel crosses on dry ground; the Egyptians drowned at dawn.',
+15:'The Song of the Sea; Miriam and the women with timbrels. Three days without water; Marah made sweet; Elim.',
+16:'The wilderness of Sin: the people long for the flesh pots. Quails in the evening and manna in the morning; the sixth-day double portion and the first sabbath; a jar kept.',
+17:'Rephidim: no water; the rock struck at Horeb; Massah and Meribah. Amalek attacks; Joshua fights while Aaron and Hur hold up Moses’s hands.',
+18:'Jethro arrives with Zipporah and the two sons, blesses the Lord and offers sacrifice. He advises Moses to appoint judges, and goes home.',
+19:'Sinai, in the third month. “A priestly kingdom, and a holy nation.” Three days of preparation; bounds set; the Lord comes down in fire, cloud and trumpet.',
+20:'The ten commandments, spoken to all the people. They draw back and ask Moses to speak for God. The law of the altar.',
+21:'The book of the covenant begins: Hebrew slaves; killing and injury; an eye for an eye; the ox that gores.',
+22:'Theft and restitution; damage and deposits; seduction; sorcery; the stranger, the widow and the orphan; lending and pledges; firstfruits.',
+23:'Justice in court; the sabbath year and day; the three pilgrim feasts. The angel who will go before them, and the promise of the land.',
+24:'The covenant sealed with blood; the book read. Moses, Aaron, Nadab, Abihu and seventy elders see the God of Israel and eat. Moses enters the cloud for forty days.',
+25:'The offering for the sanctuary. The ark and its mercy seat; the table for the bread; the lampstand.',
+26:'The tent: curtains, frames and bars; the veil before the holy of holies; the screen at the door.',
+27:'The altar of burnt offering; the court and its hangings; oil for the lamp.',
+28:'The priests’ vestments: ephod, breastplate with twelve stones and the Urim and Thummim, robe, the gold plate on the turban.',
+29:'The rite for ordaining Aaron and his sons; the daily offering of two lambs. “I will dwell in the midst of the children of Israel.”',
+30:'The altar of incense; the half-shekel; the bronze laver; the anointing oil and the incense.',
+31:'Bezalel and Oholiab called by name. The sabbath as the sign of the covenant. The two tables, “written with the finger of God.”',
+32:'The golden calf. The Lord’s anger and Moses’s plea; the tables broken; Aaron’s excuse; the Levites’ swords; Moses offers himself for the people.',
+33:'“I will not go up with thee.” The tent outside the camp, where the Lord speaks to Moses face to face. Moses asks for God’s presence, and to see his glory.',
+34:'New tables. The Lord passes by and proclaims his name. The covenant renewed, with laws on worship and the feasts. Moses’s shining face and the veil.',
+35:'The sabbath again. The people bring gifts for the tent; Bezalel and Oholiab set to work.',
+36:'More than enough is given. The curtains, frames and veil are made.',
+37:'Bezalel makes the ark, the table, the lampstand and the altar of incense.',
+38:'The altar of burnt offering, the laver, the court. The count of the gold, silver and bronze.',
+39:'The vestments made. Everything is brought to Moses; he sees that it is as commanded, and blesses them.',
+40:'The tent set up on the first day of the first month, second year. The cloud covers it and the glory fills it. (From the middle of the chapter the Douay runs two verses behind the RSV-2CE, and ends at 40:36.)'
+},
+Lev:{
+1:'The burnt offering (holocaust): from the herd, the flock, or birds. All of it goes up on the altar.',
+2:'The grain offering: fine flour, oil and frankincense; no leaven or honey; always salt.',
+3:'The peace offering, shared between the altar, the priest and the one who brings it. The fat and the blood are never eaten.',
+4:'The sin offering for sins done in ignorance: by the high priest, the whole people, a ruler, or one person.',
+5:'Cases needing a sin offering; what the poor may bring. The guilt offering for trespass against holy things.',
+6:'Guilt offering for wrongs against a neighbor, with restitution and a fifth more. Instructions for the priests: the fire on the altar never goes out.',
+7:'More for the priests: guilt and peace offerings, and their shares. No fat, no blood. The summary of the sacrifices.',
+8:'Aaron and his sons washed, vested, anointed and ordained by Moses; seven days at the door of the tent.',
+9:'The eighth day. Aaron’s first sacrifices; he blesses the people; the glory appears and fire from the Lord consumes the offering.',
+10:'Nadab and Abihu offer strange fire and die. Aaron’s silence. No wine for priests on duty. The uneaten sin offering, and Aaron’s answer.',
+11:'Clean and unclean animals, fish, birds and insects. “Be holy, because I am holy.”',
+12:'Purification after childbirth; the offering of a lamb, or two doves for the poor (Lk 2:24).',
+13:'Diagnosing skin disease (“leprosy”) and mold in cloth: what the priest looks for, and the isolation of the unclean.',
+14:'The rite for a healed leper: two birds, cedar, scarlet and hyssop; the eighth-day sacrifices. Mold in houses.',
+15:'Bodily discharges, of men and of women, and washing after them.',
+16:'The Day of Atonement. The high priest enters behind the veil with blood; the two goats, one for the Lord and one sent into the desert; a fast for all, once a year.',
+17:'All slaughter to be brought to the tent. No eating of blood, “because the life of the flesh is in the blood.”',
+18:'Forbidden unions within the family; adultery; child sacrifice to Molech; “Do not any of these abominations.”',
+19:'“Be ye holy.” Parents and sabbaths; gleanings for the poor; honest dealing; “Thou shalt love thy friend as thyself”; mixed kinds; the stranger.',
+20:'The penalties for the offenses of chapter 18, and for Molech-worship and consulting spirits.',
+21:'Holiness of priests: mourning, marriage, bodily defects.',
+22:'Who may eat the holy things. Animals for sacrifice must be without blemish.',
+23:'The calendar of feasts: sabbath, Passover and unleavened bread, firstfruits, Weeks (Pentecost), Trumpets, the Day of Atonement, Tabernacles.',
+24:'Oil for the lamp and the twelve loaves. The man who blasphemed the Name; an eye for an eye; he is stoned.',
+25:'The sabbath year and the jubilee: land returns, slaves go free, because the land is the Lord’s. Redeeming land and kinsmen; no interest from a brother.',
+26:'Blessings for keeping the covenant and curses for breaking it, ending in exile; and yet “I will remember my covenant.” (The Douay joins the last two verses into one, 26:45.)',
+27:'Vows and their valuations; things devoted; tithes.'
+},
+Num:{
+1:'The first census, a month after the tent is raised: 603,550 men of twenty and over, tribe by tribe. The Levites are not counted with them.',
+2:'The order of the camp: three tribes on each side of the tent, Judah to the east, and the order of march.',
+3:'The Levites taken in place of the firstborn; the clans of Gershon, Kohath and Merari, their positions and their duties.',
+4:'What each Levite clan carries, and how the priests must cover the holy things first. Levites aged thirty to fifty: 8,580.',
+5:'The unclean sent outside the camp; restitution; the ordeal for a wife suspected of adultery.',
+6:'The Nazirite vow: no wine, no razor, no contact with the dead. The priestly blessing: “The Lord bless thee, and keep thee.”',
+7:'The twelve chiefs bring identical offerings on twelve days. Moses hears the voice from above the mercy seat.',
+8:'The seven lamps. The Levites cleansed and presented to the Lord; they serve from twenty-five to fifty.',
+9:'The second Passover, at Sinai; a later date allowed for those unclean or on a journey. The cloud over the tent, and how the camp moved by it.',
+10:'The two silver trumpets. The twentieth day of the second month: the camp leaves Sinai. Hobab asked to guide; the song of the ark.',
+11:'Taberah. The craving for meat; Moses asks to die; seventy elders share his spirit; Eldad and Medad; quails and plague at Kibroth-hattaavah. (The Douay joins the last two verses.)',
+12:'Miriam and Aaron speak against Moses; the Lord answers; Miriam leprous seven days. (The RSV-2CE’s 12:16 is the Douay’s 13:1.)',
+13:'Twelve spies sent from Paran; forty days in the land; the grapes of Eshcol; the report, Caleb’s dissent, the giants. (Douay verse numbers run one ahead in this chapter.)',
+14:'The people weep and want to return to Egypt. Joshua and Caleb. Moses intercedes. Forty years; the ten spies die; the defeat at Hormah.',
+15:'Offerings for when they enter the land; sins of ignorance and of pride; the man gathering sticks on the sabbath; tassels on the garments.',
+16:'Korah, Dathan and Abiram. The earth opens; fire consumes the two hundred and fifty; the censers hammered onto the altar; plague, and Aaron between the dead and the living.',
+17:'Twelve rods before the ark; Aaron’s buds, blossoms and bears almonds. “Behold we are consumed, we all perish.”',
+18:'The duties of priests and Levites, who bear the guilt of the sanctuary; their portions and the tithe. “I am thy portion and inheritance.”',
+19:'The red heifer and the water of purification for those who have touched the dead.',
+20:'Kadesh, in the fortieth year. Miriam dies. Water from the rock; Moses and Aaron barred from the land. Edom refuses passage. Aaron dies on Mount Hor. (The Douay’s last verse is 20:30.)',
+21:'Arad destroyed. The fiery serpents and the bronze serpent. The road north; the song of the well. Sihon and Og defeated.',
+22:'Balak sends for Balaam. God forbids, then permits. The donkey and the angel. Balaam meets Balak.',
+23:'Seven altars, twice. The first two oracles: “How shall I curse him, whom God hath not cursed?” “God is not a man, that he should lie.”',
+24:'The third oracle; Balak’s anger; the fourth: a star out of Jacob. Oracles on Amalek, the Kenites and Asshur. Balaam goes home.',
+25:'Israel joins itself to Baal of Peor at Shittim. Phinehas kills Zimri and Cozbi; the plague stops at 24,000; the covenant of priesthood.',
+26:'The second census, on the plains of Moab: 601,730. No one from the first count is left but Caleb and Joshua.',
+27:'The daughters of Zelophehad win the right to inherit. Moses told he will die; Joshua commissioned before Eleazar.',
+28:'The offerings: daily, sabbath, new moon, Passover and unleavened bread, the feast of Weeks.',
+29:'The offerings of the seventh month: Trumpets, the Day of Atonement, and the eight days of Tabernacles. (The RSV-2CE’s 29:40 is the Douay’s 30:1.)',
+30:'Vows: a man’s vow binds; a woman’s may be annulled by her father or husband on the day he hears it. (Douay verse numbers run one ahead.)',
+31:'War on Midian. The five kings and Balaam killed; Moses’s anger over the captives; purification; the spoil divided.',
+32:'Reuben and Gad ask for the land east of the Jordan; Moses’s rebuke; their pledge to fight in front. Half of Manasseh settles Gilead.',
+33:'The list of camps from Rameses to the plains of Moab. The order to drive out the Canaanites and destroy their idols.',
+34:'The borders of the land; the men who will divide it, under Eleazar and Joshua.',
+35:'Forty-eight towns for the Levites. Six cities of refuge; murder distinguished from manslaughter; no ransom for a murderer.',
+36:'The daughters of Zelophehad must marry within their tribe, so that the land does not pass out of it; they do.'
+},
+Deut:{
+1:'East of the Jordan, the fortieth year. From Horeb to Kadesh; the judges appointed; the spies and the refusal; the sentence; the defeat at Hormah.',
+2:'The years of wandering. Edom, Moab and Ammon not to be touched. The old generation gone after thirty-eight years. Sihon defeated.',
+3:'Og of Bashan and his iron bed. The land east of the Jordan given to Reuben, Gad and half Manasseh. Moses begs to cross and is refused.',
+4:'“What other nation is there so renowned?” Remember Horeb: a voice, and no form. Warning of exile, and of mercy after it. Three cities of refuge in the east.',
+5:'The covenant at Horeb recalled; the ten commandments repeated; the people’s fear, and Moses as go-between.',
+6:'“Hear, O Israel.” Love the Lord with heart, soul and strength; teach your children; do not forget when you are full; do not tempt the Lord.',
+7:'No covenant with the nations of the land. Chosen not for numbers but because the Lord loved you. Do not fear them.',
+8:'Remember the forty years, the manna, the discipline. “Not in bread alone doth man live.” Beware of saying, my own hand did this.',
+9:'Not for your justice. The calf at Horeb retold; Moses’s forty days of prayer.',
+10:'The second tables and the ark. Aaron’s death. The Levites set apart. “What doth the Lord thy God require of thee?” He loves the stranger.',
+11:'What your own eyes have seen. The land that drinks rain from heaven. Blessing and curse; Gerizim and Ebal.',
+12:'One place of worship, “the place which the Lord your God shall choose.” Meat may be eaten anywhere, but not the blood.',
+13:'The prophet, the kinsman or the town that says, let us serve other gods.',
+14:'No cutting for the dead. Clean and unclean food. The tithe.',
+15:'Debts released every seventh year. Open your hand to the poor. Hebrew slaves freed in the seventh year, and not empty-handed.',
+16:'Passover, Weeks and Tabernacles, at the one sanctuary. Judges in every town: “Thou shalt follow justly after that which is just.”',
+17:'The high court. The law of the king: not many horses, wives or much gold, and his own copy of the Law.',
+18:'The Levites’ portion. No divination or consulting the dead. The prophet like Moses, and the test of a false one.',
+19:'Cities of refuge. Landmarks. Two or three witnesses; the false witness.',
+20:'War: who is sent home; terms of peace for distant cities; the ban on the cities of Canaan; fruit trees spared.',
+21:'The unsolved murder. Captive wives; the firstborn’s right; the rebellious son; a hanged man is not left overnight (Gal 3:13).',
+22:'Lost property; the parapet; mixtures; marriage offenses.',
+23:'Who may enter the assembly; the camp kept clean; runaway slaves; no interest from a brother; vows.',
+24:'Divorce. Pledges, wages paid daily, justice for the stranger; gleanings. Remember Miriam.',
+25:'Forty stripes and no more. The ox not muzzled. The brother’s widow. Just weights. Remember Amalek.',
+26:'The firstfruits, and the creed said over them. The third-year tithe. “Thou hast chosen the Lord this day to be thy God.”',
+27:'Once across: the Law on plastered stones and an altar on Ebal; six tribes on each mountain; twelve curses, each with its Amen.',
+28:'Blessings for obedience (1–14) and curses for disobedience (15–68): disease, drought, defeat, siege, exile.',
+29:'The covenant made in Moab, with those present and those not yet born. The secret things belong to the Lord.',
+30:'Return and restoration after exile; the heart circumcised. The word is very near. “Choose therefore life.”',
+31:'Moses, 120, hands over to Joshua. The Law written, given to the Levites and to be read every seventh year. The Lord foretells Israel’s unfaithfulness and orders the Song.',
+32:'The Song of Moses. Moses told to go up Mount Nebo and die.',
+33:'Moses blesses the tribes, one by one.',
+34:'Moses sees the land from Nebo, dies, and is buried by the Lord. Joshua succeeds him. No prophet since like Moses.'
+}
+};
+const GUIDE={};
+const MOM={};
+const DEEP={};
+const THREADS=[
+['Story, law and tent','Three kinds of material are woven through these four books, and this page follows only the first. The story is the scenes above. The law comes in blocks, nearly all of it given at Sinai or on the plains of Moab. The tabernacle is planned in Exodus 25–31, built in 35–40, and staffed and set in the middle of the camp in Numbers 1–10. Each block is marked in the story at the point where it falls, and every chapter in the chapter list carries a tag. The placing is not random: the laws on who may approach God follow the deaths of [[nadab]], and the priests’ dues follow [[korah]]’s revolt. The law page and the tabernacle pages will take the blocks one by one.'],
+['The murmuring','Israel complains from the shore of the sea to the edge of the land, usually in the same words: why did you bring us out of Egypt to die here. Before Sinai there are four complaints, at the sea, Marah, the wilderness of Sin and Rephidim, and each is answered with a gift and no punishment. After Sinai the same complaints bring fire, plague and serpents: Taberah, the quails, the spies, [[korah]], Meribah, the road around Edom. The difference is the covenant. They have sworn, twice, “we will do.” The Lord counts ten testings (Num 14:22). Psalm 95 and Psalm 106 are built on the list, and Paul says of it, “all these things happened to them in figure: and they are written for our correction” (1 Cor 10:11).'],
+['Moses in the breach','Again and again the people are about to be destroyed and [[moses]] stands in the way: at the calf (Exod 32:11–14, 30–32), at Taberah (Num 11:2), for [[miriam]] (12:13), after the spies (14:13–19), twice in [[korah]]’s revolt (16:22, 46–48), and at the serpents (21:7). Twice he is offered a nation of his own in their place and turns it down. His arguments are never that the people deserve mercy. He pleads God’s name among the nations, the oath to the fathers, and at Kadesh God’s own description of himself. Psalm 106:23 has the image: he “stood before him in the breach.” The Catechism treats him as the great figure of intercessory prayer before Christ (CCC 2574–2577).'],
+['Four cases Moses could not decide','Four times something happens that the Law as given does not cover, and Moses says, in effect, wait while I ask. The man who cursed the Name (Lev 24:10–23). The men unclean from a burial who do not want to miss the Passover, who are given a second date a month later (Num 9:6–14). The man gathering sticks on the sabbath (Num 15:32–36). The [[daughters]] of Zelophehad, who are given their father’s land (Num 27:1–11). Two end in death and two in a new allowance. In all four the Law shows itself able to grow by asking.'],
+['Forty','Forty days of rain in Genesis; here, forty days on the mountain, twice (Exod 24:18; 34:28); forty days in the land for the spies; forty years in the desert, a year for a day (Num 14:34); and Moses’s life in three forties. Elijah walks forty days to the same mountain (1 Kgs 19:8). The Lord fasts forty days in the desert, is tempted where Israel was tempted, and answers each time from Deuteronomy 6–8, the chapters in which Moses explains what the forty years were for.'],
+['The firstborn','The contest with Pharaoh is framed as one over sons: “Israel is my son, my firstborn,” and if you will not let him go, “I will kill thy son, thy firstborn” (Exod 4:22–23). Pharaoh began by killing Israel’s sons. The last plague takes Egypt’s firstborn and passes over Israel’s, who from then on belong to the Lord and must be bought back (13:2, 13). The Levites are then taken in their place, man for man (Num 3:12–13, 40–51). Deuteronomy says the Lord carried Israel through the desert “as a man is wont to carry his little son” (1:31).'],
+['Cloud, fire and glory','The presence of God moves through these books and can be followed. Fire in a bush at Horeb. A pillar of cloud and fire from Succoth, which stands between Israel and the Egyptians at the sea. Fire and thick cloud on Sinai, into which [[moses]] goes. Then the question, after the calf, of whether it will go any further. It does: the cloud comes down from the mountain and fills the tent (Exod 40:34), and from there it governs every march (Num 9:15–23). It appears at the tent door whenever the people turn on Moses. The books end with the Lord in the pillar of cloud at the tent, commissioning [[joshua]] (Deut 31:15).'],
+['The rod','A shepherd’s stick that [[moses]] is holding at the bush. It becomes a serpent; it is called “the rod of God” (Exod 4:20); in [[aaron]]’s hand it swallows the magicians’ rods and brings the first plagues; it is stretched over the sea; it strikes the rock at Horeb; it is held up over the battle with Amalek. Aaron’s own rod buds and is kept before the ark. At Kadesh Moses is told to take the rod and speak, and he strikes, and the same stick that brought Israel out keeps him from going in.'],
+['Who may come near','A question the whole Sinai section turns on, once God has come to live in the camp. Bounds are set around the mountain, and to touch it is death. Seventy-four go partway up; one goes in. When the tent stands, [[nadab]] come near in the wrong way and die. [[korah]] claims that anyone may. After his revolt the people cry out that whoever approaches the tabernacle dies, and are answered with the arrangement of priests and Levites as a guard around it (Num 18). The Day of Atonement is the one way through the veil. Hebrews says what all of it was waiting for: “Having therefore, brethren, a confidence in the entering into the holies by the blood of Christ” (Heb 10:19).'],
+['Abraham’s other children','Almost every people Israel meets on the road is family, and the Genesis page has where each came from. Midian, a son of Abraham by Keturah: [[jethro]] the friend, and the Midian of Peor ([[g:eastward|Ishmael and Midian]]). Amalek, a grandson of Esau. Edom, Esau himself, who refuses the road ([[g:edom|Esau and Edom]]; [[e:esau|what became of him]]). Moab and Ammon, the sons of Lot ([[g:lotline|Lot’s daughters]]). Israel is forbidden to take a foot of land from Edom, Moab or Ammon, because the Lord gave them theirs (Deut 2:5, 9, 19). The Amorite kings [[sihon]] and [[og]], who are not kin, are the ones dispossessed.'],
+['Two generations','Numbers is built on two censuses, and what happens to the first generation happens again to the second, with a different ending. Water at Rephidim, and water at Kadesh. Amalek at the start, Midian at the end. The golden calf at the foot of Sinai, Baal-peor at the edge of the land, each stopped by Levites with weapons. The spies’ refusal, and the request of [[reubengad]], which Moses takes for the same thing until they prove otherwise. The fathers said their children would be prey; the children are the ones who are counted on the plains of Moab.'],
+['Figures of Christ','These books are the Old Testament’s largest store of types, and the New Testament itself names most of them. Named in the New Testament: the Passover lamb (1 Cor 5:7; Jn 19:36); the crossing of the sea as baptism (1 Cor 10:1–2); the manna (Jn 6:31–35, 48–51); the rock (1 Cor 10:4); the blood of the covenant (Mt 26:28; Heb 9:18–22); the tabernacle and its priesthood (Jn 1:14; Heb 8–9); the bronze serpent (Jn 3:14–15); the veil on Moses’s face (2 Cor 3:13–16); the prophet like Moses (Acts 3:22); and Moses himself as mediator (Heb 3:1–6; Jn 1:17). Drawn from the Fathers and the liturgy: the bush that is not consumed, for Mary’s virginity (the antiphons of 1 January); Moses’s arms held out over the battle, for the cross, and the wood at Marah (Justin Martyr); [[joshua]], whose name in Greek is Jesus, leading the people in where Moses could not; Balaam’s star and the Magi (Origen). The Catechism gives the short list: the cloud and the crossing of the sea prefigure Baptism, the water from the rock the spiritual gifts of Christ, and the manna the Eucharist (CCC 1094).'],
+['Deuteronomy tells it again','Deuteronomy is [[moses]] retelling the story forty years on, to the children of those it happened to, and he tells it as a preacher. He says “you” of things done by their parents. He leaves out the plagues, the sea and most of the miracles, and dwells on Horeb, the calf and Kadesh. Some details differ from Exodus and Numbers: who proposed the spies, why he himself is barred from the land, whether Edom sold them food, where Aaron died. Each scene above that he retells has an “In Deuteronomy” note saying what he changes. The differences are those of a man drawing a lesson; many modern scholars also see in them a sign that Deuteronomy was written up later than the other books, which is a matter of scholarship and not of faith.']
+];
+const CLASH=[
+{t:'Reuel, Jethro and Hobab',ids:['jethro','hobab'],d:'Moses’s father-in-law is Reuel at Exodus 2:18, Jethro from 3:1 on, and Hobab at Judges 4:11, while Numbers 10:29 calls Hobab the son of Reuel. The usual solution is that Reuel and Jethro are one man with two names, or a name and a title, and that Hobab is his son, Moses’s brother-in-law; the Hebrew word for an in-law is loose enough to allow it. The Douay spells Reuel Raguel and often turns father-in-law into “kinsman.”'},
+{t:'Two Sephoras, and Mary',ids:['zipporah','midwives','miriam'],d:'In the Douay the midwife Shiphrah and Moses’s wife Zipporah are both spelled Sephora. They are different women with different Hebrew names. And Miriam is Mary throughout the Douay, since Maria is simply the Latin and Greek form of Miriam.'},
+{t:'Gershom and Gershon; Eliezer and Eleazar',ids:['gershom','gershon','eleazar'],d:'Gershom is Moses’s son; Gershon is Levi’s son, head of a Levite clan, and Chronicles sometimes spells him Gershom too. Eliezer is Moses’s other son; Eleazar is Aaron’s son, the high priest. The Douay has Gersam and Gerson.'},
+{t:'Hoshea, Joshua, Jesus',ids:['joshua'],d:'One name in three forms. Moses changes Hoshea’s name to Joshua (Num 13:16). The Douay calls him Josue and gives his earlier name as Osee, which is also how it spells the prophet Hosea. In the Greek Bible Joshua is Iesous, so that Acts 7:45 and Hebrews 4:8 in older English Bibles speak of “Jesus” bringing the people into the land.'},
+{t:'Two Hurs',ids:['hur'],d:'Hur of Judah holds up Moses’s hands and is Bezalel’s grandfather. Another Hur is one of the five kings of Midian killed in Numbers 31:8.'},
+{t:'Two Pharaohs, no names',ids:['pharaoh1','pharaoh2'],d:'Pharaoh is a title. The king who enslaves Israel dies at Exodus 2:23, and Moses returns to face his successor. Exodus names neither, though it names two midwives. Which kings they were depends on the date of the exodus; see the Notes.'},
+{t:'Horeb and Sinai',ids:[],d:'Two names for the same mountain, or for the range and its peak. Exodus and Numbers mostly say Sinai; Deuteronomy says Horeb, except once (33:2). The bush burns at Horeb (Exod 3:1), and Moses is told he will worship on “this mountain.”'},
+{t:'Massah and Meribah, twice',ids:['moses'],d:'Water comes from a rock at Rephidim in the first year (Exod 17:1–7), and the place is named Massah and Meribah, testing and quarrel. Water comes from a rock at Kadesh in the fortieth year (Num 20:2–13), and that is called the water of Meribah as well, or Meribah of Kadesh. Only the second costs Moses the land. The Douay has “Temptation” for Massah and “contradiction” for Meribah.'},
+{t:'The wilderness of Sin and the wilderness of Zin',ids:[],d:'Sin lies between Elim and Sinai, where the manna begins (Exod 16:1). Zin is far to the north-east, around Kadesh (Num 20:1). They are different words in Hebrew. The Douay spells both “Sin.” Neither has anything to do with the English word.'},
+{t:'Two tents',ids:['moses','joshua'],d:'After the calf Moses pitches a tent “without the camp afar off” where he meets the Lord (Exod 33:7–11). That is a plain tent, and not yet the tabernacle, which is still unbuilt. The tabernacle, when it stands, is in the middle of the camp and is also called the tent of meeting. The Douay calls both “the tabernacle of the covenant.”'},
+{t:'Hormah, twice',ids:['arad','amalekites'],d:'The Israelites who go up without the ark are chased to Hormah (Num 14:45). A generation later Israel defeats the king of Arad and names the place Hormah, destruction (Num 21:3). The first mention uses the later name.'},
+{t:'The Red Sea',ids:[],d:'The Hebrew is yam suph, which seems to mean sea of reeds; the Greek translators called it the Red Sea, and the Latin and the Douay follow. The same Hebrew name is used for the sea Israel crossed coming out of Egypt and, later, for the Gulf of Aqaba on the far side of Sinai (Num 21:4; 1 Kgs 9:26). Where the crossing took place is not known.'},
+{t:'Hor, Moserah; Nebo, Pisgah, Abarim',ids:['aaron','moses'],d:'Aaron dies on Mount Hor in Numbers (20:22–29; 33:38) and at Moserah in Deuteronomy 10:6; Moserah may be the district the mountain stands in. Moses dies on Mount Nebo, which is also called the top of Pisgah, in the mountains of Abarim (Deut 32:49; 34:1). Abarim is the range, Pisgah the ridge, Nebo the summit.'}
+];
+// The road, station by station. s = scene id.
+const ROAD=[
+{t:'Rameses',r:'Exod 12:37; Num 33:3',d:'15th day, 1st month, year 1',n:'The start, the morning after the Passover.',s:'passover'},
+{t:'Succoth and Etham',r:'Exod 12:37; 13:20',n:'The pillar of cloud and fire is first seen. The road turns away from the coast.',s:'sea'},
+{t:'The sea',r:'Exod 14',n:'Camped before Pi-hahiroth with Pharaoh behind. The crossing.',s:'sea'},
+{t:'Marah and Elim',r:'Exod 15:22–27',d:'three days on',n:'Bitter water made sweet; then twelve springs and seventy palms.',s:'bread'},
+{t:'The wilderness of Sin',r:'Exod 16',d:'15th day, 2nd month',n:'The manna begins, and the sabbath is kept for the first time.',s:'bread'},
+{t:'Rephidim',r:'Exod 17',n:'Water from the rock (Massah and Meribah). Amalek. Jethro visits near here.',s:'bread'},
+{t:'Sinai',r:'Exod 19:1–Num 10:10',d:'3rd month, year 1, to 20th day, 2nd month, year 2',n:'About eleven months. The covenant, the calf, the tent, the priests, and most of the law.',s:'sinai'},
+{t:'Taberah and Kibroth-hattaavah',r:'Num 11',d:'three days on',n:'Fire at the edge of the camp; the quails and the graves.',s:'craving'},
+{t:'Hazeroth',r:'Num 11:35–12:16',n:'Miriam’s leprosy. The camp waits seven days.',s:'miriam'},
+{t:'Kadesh, in the wilderness of Paran',r:'Num 13–14',d:'year 2',n:'The spies; the refusal; the sentence. Eleven days from Sinai (Deut 1:2).',s:'spies'},
+{t:'The thirty-eight years',r:'Num 15–19; 33:18–36',n:'Almost nothing is recorded but Korah’s revolt and a bare list of camps. The old generation dies.',s:'korah'},
+{t:'Kadesh again',r:'Num 20:1–21',d:'1st month, year 40',n:'Miriam dies. The water of Meribah. Edom refuses the road.',s:'meribah'},
+{t:'Mount Hor',r:'Num 20:22–29; 33:38',d:'1st day, 5th month, year 40',n:'Aaron dies; Eleazar is high priest.',s:'meribah'},
+{t:'Around Edom',r:'Num 21:4–9',n:'South toward the Gulf of Aqaba and round. The fiery serpents and the bronze serpent.',s:'serpent'},
+{t:'The Zered and the Arnon',r:'Num 21:10–20; Deut 2:13–14',n:'Crossing the Zered ends the thirty-eight years. The Arnon is the border of Moab. The song of the well.',s:'serpent'},
+{t:'Jahaz and Heshbon',r:'Num 21:21–31',n:'Sihon defeated. The first land Israel holds.',s:'serpent'},
+{t:'Edrei',r:'Num 21:33–35',n:'Og of Bashan defeated.',s:'serpent'},
+{t:'The plains of Moab',r:'Num 22:1–Deut 34',d:'Moses speaks on the 1st day, 11th month, year 40',n:'Camped at Shittim, across from Jericho. Balaam, Peor, the second census, Midian, and all of Deuteronomy.',s:'balaam'},
+{t:'Mount Nebo',r:'Deut 34',n:'Moses sees the land and dies. Thirty days of mourning. Joshua leads them over the Jordan on the tenth day of the first month (Josh 4:19), forty years, less five days, after they left Rameses.',s:'nebo'}
+];
+// The great texts. s = scene id, or b = block id.
+const TEXTS=[
+{t:'The Name',r:'Exod 3:13–15; 34:5–7',n:'“I AM WHO AM,” and the Lord’s own account of himself, merciful and gracious.',s:'bush',s2:'glory'},
+{t:'The Song of the Sea',r:'Exod 15:1–18',n:'The first song in the Bible.',s:'sea'},
+{t:'The Ten Commandments',r:'Exod 20:2–17; Deut 5:6–21',n:'Given twice, with differences.',s:'sinai',s2:'shema'},
+{t:'The priestly blessing',r:'Num 6:24–26',n:'“The Lord bless thee, and keep thee.”',b:'camplaws'},
+{t:'Balaam’s oracles',r:'Num 23:7–10, 18–24; 24:3–9, 15–24',n:'Four blessings from a hired enemy, with the star out of Jacob.',s:'balaam'},
+{t:'The Shema',r:'Deut 6:4–9',n:'“Hear, O Israel.” The greatest commandment.',s:'shema'},
+{t:'The prophet like Moses',r:'Deut 18:15–19',n:'“Him thou shalt hear.”',b:'deutlaw'},
+{t:'The Song of Moses',r:'Deut 32:1–43',n:'Israel’s history told in advance.',s:'song'},
+{t:'The blessing of the tribes',r:'Deut 33',n:'Moses’s last words.',s:'nebo'}
+];
+const KP=new Set(['elijah','elisha','ahijah','shemaiah','man_of_god','micaiah','jonah','amos','hosea','isaiah','micah','oded','nahum','zephaniah','huldah','jeremiah','uriah','habakkuk','baruch','daniel','ezekiel','joel','obadiah','zechariah_p','jehu_p','hanani','azariah_o','jahaziel']);
+
+const BOOKS={Exod:'Exodus',Lev:'Leviticus',Num:'Numbers',Deut:'Deuteronomy'};
+const CHAPS={Exod:R(1,40),Lev:R(1,27),Num:R(1,36),Deut:R(1,34)};
+const ADD={};
+const GROUPS=[['Moses and his house',2],['Israel in the camp',0],['Egypt',1],['The nations on the road',3]];
+const SN={s:'Story',l:'Law',t:'Tabernacle'};
+const bkById={}; BLOCKS.forEach(b=>bkById[b.id]=b);
+function tags(b,c){ const st=(ST[b]||{})[c]||''; return st.split('').map(k=>`<span class="tg tg-${k}">${SN[k]}</span>`).join(''); }
+
+const byId={}; SP.concat(FP).forEach(x=>byId[x.id]=x);
+const famIds=new Set(); (function walk(a){ a.forEach(n=>{ if(n.p) famIds.add(n.p); if(n.k) walk(n.k); if(n.tree) walk(n.tree); }); })(FAM);
+const scById={}; SCENES.forEach(s=>scById[s.id]=s);
+const PS=new Set(Object.keys(GUIDE));
+const $=s=>document.querySelector(s);
+const state={book:'Exod',chap:'',sel:null};
+const cv=v=>(v===''||isNaN(+v))?v:+v;
+function chLabel(b,c){ return typeof c==='string'?`${BOOKS[b]} ${ADD[c]}`:`${BOOKS[b]} ${c}`; }
+let lastFocus=null;
+const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function dates(x){ return x.dates||''; }
+function chipCls(x){ return PS.has(x.id)?'c-prop':x.c===1?'c-saul':x.c===2?'c-men':x.c===3?'c-dav':'c-neutral'; }
+function chip(id){ const x=byId[id]; return `<button type="button" class="chip ${chipCls(x)}" data-go="${id}">${x.short||x.name}</button>`; }
+function who(ref,cls){
+  if(ref.startsWith('#')) return `<span class="${cls} plain">${ref.slice(1)}</span>`;
+  if(ref.startsWith('k:')){ const [k,lab]=ref.slice(2).split('|'); return `<a class="xref" href="kings.html#${KP.has(k)?'guide-':'k-'}${k}">${lab||k}</a>`; }
+  const x=byId[ref]; return `<button type="button" class="pn" data-go="${ref}">${x.short||x.name}</button>`;
+}
+function cap(s){ return s.charAt(0).toUpperCase()+s.slice(1); }
+function evHTML(e,withScene){
+  let subj=who(e.a,'who'); if(e.a.startsWith('#')) subj=`<span class="who plain">${cap(e.a.slice(1))}</span>`;
+  const sc=withScene?` <button type="button" class="sc-link" data-scene="${e.s}">Scene: ${scById[e.s].t}</button>`:'';
+  return `<li class="ev t-${e.y}">${subj} <span class="vb">${e.v}</span> ${who(e.b,'who')}${e.v2?` <span class="vb">${e.v2}</span>`:''}<cite>${e.r}</cite><span class="nt">${xref(e.n)}${sc}</span></li>`;
+}
+
+function diveHTML(d){
+  const body=d.sec.map(([h,items])=>`<h5>${h}</h5>`+items.map(it=>Array.isArray(it)?`<p><b>${/[.?!]$/.test(it[0])?it[0]:it[0]+'.'}</b> ${xref(it[1])}</p>`:`<p>${xref(it)}</p>`).join('')).join('');
+  return `<details class="dive" id="dd-${d.id}"><summary><span class="dv-k">${d.k||'Deep dive'}</span><span class="dv-t">${d.t}</span><span class="dv-r">${d.r}</span><span class="dv-l">${d.lead}</span><span class="dv-more"><span class="o">${d.k?'Read the portrait':'Read the deep dive'}</span><span class="c">Close</span></span></summary><div class="dv-body">${body}<button type="button" class="dv-close" data-closedive="${d.id}">${d.k?'Close the portrait':'Close the deep dive'}</button></div></details>`;
+}
+function chsHTML(s){
+  const items=[]; Object.keys(s.ch).forEach(b=>s.ch[b].forEach(c=>{ const t=(CHL[b]||{})[c]; if(t) items.push(`<li data-ch="${b}:${c}"><b>${chLabel(b,c)}</b> ${((ST[b]||{})[c]||'').length>1?tags(b,c):''}${t}</li>`); }));
+  return items.length?`<details class="chs"><summary>Chapter by chapter</summary><ul>${items.join('')}</ul></details>`:'';
+}
+function blockHTML(b){
+  return `<li class="blk" id="bk-${b.id}"><p class="blk-k"><span class="tg tg-${b.k}">${SN[b.k]}</span>stepped over here</p><h4 tabindex="-1">${b.t}</h4><p class="sc-ref">${b.r}</p><p class="blk-n">${xref(b.n)}</p>${chsHTML(b)}<p class="blk-go">${b.k==='l'?'The law page':'The tabernacle page'} is not built yet.</p></li>`;
+}
+function renderStory(){
+  let h='';
+  ACTS.forEach((a,i)=>{
+    h+=`<div class="act a${i}"><h3>${a.t}</h3><p>${a.n}</p></div><ol class="scenes a${i}">`;
+    SCENES.filter(s=>s.act===i).forEach(s=>{
+      const evs=EVS.filter(e=>e.s===s.id);
+      h+=`<li class="scene" id="sc-${s.id}"><h4 tabindex="-1">${s.t}</h4><p class="sc-ref">${s.r}<span>${s.d}</span></p><p class="sc-n">${xref(s.n)}</p>${s.dt?`<p class="sc-dt"><b>In Deuteronomy</b>${xref(s.dt)}</p>`:''}<div class="sc-who">${s.who.map(chip).join('')}</div>${evs.length?`<ul class="evs">${evs.map(e=>evHTML(e,false)).join('')}</ul>`:''}${chsHTML(s)}${DIVES.filter(d=>d.s===s.id).map(diveHTML).join('')}</li>`;
+      BLOCKS.filter(b=>b.after===s.id).forEach(b=>{ h+=blockHTML(b); });
+    });
+    h+='</ol>';
+  });
+  $('#story').innerHTML=h;
+}
+function renderCast(){
+  $('#cast-list').innerHTML=GROUPS.map(([t,c])=>`<h3>${t}</h3><ul class="cast-list">${SP.filter(p=>p.c===c).map(p=>`<li><button type="button" class="cast-row" data-go="${p.id}"><b>${p.name}</b><span>${p.role}</span></button></li>`).join('')}</ul>`).join('');
+}
+
+function scenesFor(){
+  if(!state.chap) return [];
+  const c=cv(state.chap);
+  return SCENES.filter(s=>s.ch[state.book]&&s.ch[state.book].includes(c));
+}
+function blocksFor(){
+  if(!state.chap) return [];
+  const c=cv(state.chap);
+  return BLOCKS.filter(b=>b.ch[state.book]&&b.ch[state.book].includes(c));
+}
+function firstTarget(){
+  const scs=scenesFor(), bks=blocksFor(); if(!state.chap) return null;
+  const st=(ST[state.book]||{})[cv(state.chap)]||'s';
+  if(st[0]==='s'&&scs.length) return ['s',scs[0].id];
+  if(bks.length) return ['b',bks[0].id];
+  if(scs.length) return ['s',scs[0].id];
+  return null;
+}
+function goFirst(flash){ const t=firstTarget(); if(!t) return; if(t[0]==='s') goScene(t[1],flash); else goBlock(t[1],flash); }
+function goBlock(id,flash){
+  const a=document.getElementById('bk-'+id); if(!a) return;
+  if($('#sheet').classList.contains('open')) close();
+  const y=a.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-10;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  if(flash){ a.classList.add('here'); setTimeout(()=>apply(),1600); }
+  const hh=a.querySelector('h4'); if(hh) hh.focus({preventScroll:true});
+}
+function apply(){
+  const scs=scenesFor(), bks=blocksFor();
+  document.querySelectorAll('.scene').forEach(n=>n.classList.toggle('here',scs.some(s=>'sc-'+s.id===n.id)));
+  document.querySelectorAll('.blk').forEach(n=>n.classList.toggle('here',bks.some(b=>'bk-'+b.id===n.id)));
+  const f=$('#found');
+  if(!state.chap){ f.innerHTML='<span class="hint">Choose a chapter to see its strand and place.</span>'; }
+  else {
+    const c=cv(state.chap);
+    const people=SP.filter(x=>x.ch[state.book]&&x.ch[state.book].includes(c));
+    const sc=scs.map(s=>`<button type="button" class="sc-link" data-scene="${s.id}">${s.t}</button>`).concat(bks.map(b=>`<button type="button" class="sc-link" data-blk="${b.id}">${b.t}</button>`)).join(', ');
+    const dv=DIVES.filter(d=>d.ch[state.book]&&d.ch[state.book].includes(c));
+    f.innerHTML=`<span class="hint">${chLabel(state.book,c)} ${tags(state.book,c)}${sc}</span>`+dv.map(d=>`<button type="button" class="chip c-dive" data-dive="${d.id}">Deep dive: ${d.t}</button>`).join('')+people.map(x=>chip(x.id)).join('');
+  }
+  $('#clear').hidden=!state.chap;
+  const key=state.chap?`${state.book}:${state.chap}`:'';
+  document.querySelectorAll('.chs li').forEach(li=>{ const on=li.dataset.ch===key; li.classList.toggle('here',on); if(on) li.closest('details').open=true; });
+}
+function goScene(id,flash){
+  const a=document.getElementById('sc-'+id); if(!a) return;
+  if($('#sheet').classList.contains('open')) close();
+  const y=a.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-10;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  if(flash){ a.classList.add('here'); setTimeout(()=>apply(),1600); }
+  const hh=a.querySelector('h4'); if(hh) hh.focus({preventScroll:true});
+}
+
+function goDive(id){
+  const d=document.getElementById('dd-'+id); if(!d) return;
+  if($('#sheet').classList.contains('open')) close();
+  d.open=true;
+  const y=d.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-10;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  const t=d.querySelector('summary'); if(t) t.focus({preventScroll:true});
+}
+function xref(s){
+  return s.replace(/\[\[([\w:]+)(?:\|([^\]]+))?\]\]/g,(m,id,label)=>{
+    if(id.startsWith('dd:')){ const dd=DIVES.find(v=>v.id===id.slice(3)); return `<button type="button" class="xref" data-dive="${id.slice(3)}">${label||(dd?dd.t:id)}</button>`; }
+    if(id.startsWith('k:')){ const k=id.slice(2); return `<a class="xref" href="kings.html#${KP.has(k)?'guide-':'k-'}${k}">${label||k}</a>`; }
+    if(id.startsWith('gp:')){ const k=id.slice(3); return `<a class="xref" href="genesis.html#p-${k}">${label||k}</a>`; }
+    if(id.startsWith('g:')){ const k=id.slice(2); return `<a class="xref" href="genesis.html#dd-${k}">${label||k}</a>`; }
+    if(id.startsWith('s:')){ const k=id.slice(2); return `<a class="xref" href="samuel.html#dd-${k}">${label||k}</a>`; }
+    if(id.startsWith('m:')){ const k=id.slice(2); return `<a class="xref" href="maccabees.html#dd-${k}">${label||k}</a>`; }
+    if(id.startsWith('eg:')){ const k=id.slice(3); return `<a class="xref" href="exile.html#guide-${k}">${label||k}</a>`; }
+    if(id.startsWith('e:')){ const k=id.slice(2); return `<a class="xref" href="exile.html#dd-${k}">${label||k}</a>`; }
+    const x=byId[id]; if(!x) return label||id;
+    const lab=label||x.short||x.name;
+    return GUIDE[id]?`<button type="button" class="xref" data-guide="${id}">${lab}</button>`:`<button type="button" class="xref" data-go="${id}">${lab}</button>`;
+  });
+}
+function clashHTML(id){
+  const gs=CLASH.filter(g=>g.ids.includes(id));
+  if(!gs.length) return '';
+  return `<div class="clash"><h3>Watch the name</h3>${gs.map(g=>`<p><strong>${g.t}.</strong> ${xref(g.d)}</p>`).join('')}</div>`;
+}
+function personSheet(x){
+  let h=`<h2 id="sh-title" tabindex="-1">${x.name}</h2><p class="sh-sub">${x.role}${dates(x)?'; '+dates(x):''}</p>`;
+  let a=''; if(x.aka) a+=`Also called ${x.aka}. `; if(x.nn) a+=`${x.nn}. `; if(x.dy) a+=`<span>Douay-Rheims: ${x.dy}.</span>`;
+  if(a) h+=`<p class="sh-aka">${a}</p>`;
+  h+=`<p class="sum" style="margin-top:12px">${xref(x.sum)}</p>`;
+  if(famIds.has(x.id)) h+=`<button type="button" class="guide-link" data-fam="${x.id}">Find in the family lists</button>`;
+  if(GUIDE[x.id]) h+=`<button type="button" class="guide-link" data-guide="${x.id}">Open the reading guide</button>`;
+  const pts=DIVES.filter(d=>d.p===x.id);
+  if(pts.length) h+=`<h3>${pts.length>1?'Portraits':'Portrait'}</h3><p class="sc-chips">${pts.map(d=>`<button type="button" class="chip c-dive" data-dive="${d.id}">${d.t}</button>`).join('')}</p>`;
+  const evs=EVS.filter(e=>e.a===x.id||e.b===x.id||(e.by||[]).includes(x.id)||(e.also||[]).includes(x.id));
+  if(evs.length) h+=`<h3>What they did, and what was done to them</h3><ul class="evs">${evs.map(e=>{
+    const li=evHTML(e,true);
+    return (e.by||[]).includes(x.id)?li.replace('<span class="nt">',`<span class="nt">${x.short||x.name} gave the order. `):li;
+  }).join('')}</ul>`;
+  const dvs=DIVES.filter(d=>d.who.includes(x.id));
+  if(dvs.length) h+=`<h3>Deep dives</h3><p class="sc-chips">${dvs.map(d=>`<button type="button" class="chip c-dive" data-dive="${d.id}">${d.t}</button>`).join('')}</p>`;
+  const scs=SCENES.filter(s=>s.who.includes(x.id));
+  if(scs.length) h+=`<h3>Scenes</h3><p class="sc-chips">${scs.map(s=>`<button type="button" class="chip c-neutral" data-scene="${s.id}">${s.t}</button>`).join('')}</p>`;
+  h+=`<h3>Read</h3><p class="refs">${x.refs}</p>`;
+  return h+clashHTML(x.id);
+}
+function open(id){
+  const x=byId[id]; if(!x) return;
+  if(!$('#sheet').contains(document.activeElement)) lastFocus=document.activeElement;
+  state.sel=id;
+  $('#sheet-body').innerHTML=personSheet(x);
+  const sh=$('#sheet'); sh.inert=false; sh.classList.add('open'); sh.scrollTop=0;
+  requestAnimationFrame(()=>{ const t=$('#sh-title'); if(t) t.focus({preventScroll:true}); });
+}
+function close(){
+  const sh=$('#sheet'); sh.classList.remove('open'); sh.inert=true; state.sel=null;
+  if(lastFocus&&document.contains(lastFocus)) lastFocus.focus({preventScroll:true});
+}
+
+function guideCard(id){
+  const p=byId[id], g=GUIDE[id];
+  return `<article class="g" style="--pc:var(--prophet)" id="guide-${id}"><h4 tabindex="-1">${p.name}</h4><p class="g-meta">${dates(p)}. ${p.role}.</p><p>${p.sum}</p><h5>Confronted</h5><p>${g.c}</p>${DEEP[id]?`<h5>Beneath the surface</h5><div class="g-deep">${DEEP[id].map(d=>`<p><b>${/[.?!]$/.test(d[0])?d[0]:d[0]+'.'}</b> ${xref(d[1])}</p>`).join('')}</div>`:''}<details class="g-mom"><summary>Key moments (${MOM[id].length})</summary><ol class="g-m">${MOM[id].map(m=>`<li><b>${m[0]}</b> <cite>${m[1]}</cite><span class="g-d">${m[2]}</span></li>`).join('')}</ol></details><h5>Reading path</h5><p>${g.r}</p><h5>As you read</h5><p>${g.t}</p><button type="button" class="g-back" data-go="${id}">Details and scenes</button></article>`;
+}
+function goGuide(id){
+  const a=document.getElementById('guide-'+id); if(!a) return;
+  if($('#sheet').classList.contains('open')) close();
+  const y=a.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-12;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  a.classList.add('flash'); setTimeout(()=>a.classList.remove('flash'),1800);
+  const hh=a.querySelector('h4'); if(hh) hh.focus({preventScroll:true});
+}
+
+function famNode(nd){
+  if(nd.m) return `<li class="fm">${nd.m}</li>`;
+  const x=byId[nd.p]; const kids=nd.k&&nd.k.length; const op=!!nd.o; const nm=x.short||x.name;
+  return `<li class="fn${nd.pr?' fpr':''}" data-fn="${nd.p}"><div class="fr">${nd.g?`<span class="fgen">${nd.g}</span>`:''}${kids?`<button type="button" class="ftg" aria-expanded="${op}" aria-label="Show or hide what came of ${nm}">${op?'▾':'▸'}</button>`:'<span class="ftg" aria-hidden="true">·</span>'}<span class="fb">${nd.pr?'<span class="fmark" title="Line of promise">◆</span> ':''}<button type="button" class="pn" data-go="${nd.p}">${nm}</button>${nd.g&&x.dates?` <span class="fage">${x.dates}</span>`:''}<span class="fnote">${xref(nd.n||(x.role+'.'))}</span></span></div>${kids?`<ul class="ft"${op?'':' hidden'}>${nd.k.map(famNode).join('')}</ul>`:''}</li>`;
+}
+function renderFamily(){
+  $('#family-lists').innerHTML=FAM.map(f=>`<section class="fam-list" id="fam-${f.id}"><h3>${f.t}</h3><p class="fam-intro">${xref(f.n)}</p><button type="button" class="fam-ctl" data-famall="open" data-list="${f.id}">Open every branch</button><button type="button" class="fam-ctl" data-famall="close" data-list="${f.id}">Close them</button><ul class="ft">${f.tree.map(famNode).join('')}</ul></section>`).join('');
+}
+function setBranch(li,open){
+  const ul=li.querySelector(':scope > ul.ft'); if(!ul) return;
+  ul.hidden=!open;
+  const b=li.querySelector(':scope > .fr > button.ftg'); if(b){ b.setAttribute('aria-expanded',open?'true':'false'); b.textContent=open?'▾':'▸'; }
+}
+function goFam(id){
+  const li=document.querySelector('.fn[data-fn="'+id+'"]'); if(!li) return;
+  if($('#sheet').classList.contains('open')) close();
+  let p=li.parentElement.closest('.fn'); while(p){ setBranch(p,true); p=p.parentElement.closest('.fn'); }
+  const y=li.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-12;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  li.classList.add('flash'); setTimeout(()=>li.classList.remove('flash'),1800);
+  const b=li.querySelector('.pn'); if(b) b.focus({preventScroll:true});
+}
+function renderLower(){
+  $('#road-list').innerHTML=ROAD.map(x=>`<li><button type="button" class="xref" data-scene="${x.s}"><b>${x.t}</b></button><cite>${x.r}</cite>${x.d?`<span class="rd-d">${x.d}</span>`:''}<span class="rd-n">${xref(x.n)}</span></li>`).join('');
+  $('#texts-list').innerHTML=TEXTS.map(x=>{ const go=[]; if(x.s) go.push(`<button type="button" class="sc-link" data-scene="${x.s}">${scById[x.s].t}</button>`); if(x.s2) go.push(`<button type="button" class="sc-link" data-scene="${x.s2}">${scById[x.s2].t}</button>`); if(x.b) go.push(`<button type="button" class="sc-link" data-blk="${x.b}">${bkById[x.b].t}</button>`); return `<li><b>${x.t}</b><cite>${x.r}</cite><span class="tx-n">${x.n} Where it falls: ${go.join(', ')}.</span></li>`; }).join('');
+  $('#threads-list').innerHTML=THREADS.map(t=>`<div class="th"><h3>${t[0]}</h3><p>${xref(t[1])}</p></div>`).join('');
+  $('#clashes').innerHTML=CLASH.map(g=>`<article><h3>${g.t}</h3><p>${xref(g.d)}</p><div>${g.ids.map(chip).join('')}</div></article>`).join('');
+}
+
+function buildChaps(){
+  let h='<option value="">Chapter</option>';
+  CHAPS[state.book].forEach(c=>{ h+=`<option value="${c}">${typeof c==='string'?ADD[c]:c}</option>`; });
+  $('#chap').innerHTML=h; $('#chap').value=state.chap;
+}
+function save(){ try{ localStorage.setItem('ex-reading',JSON.stringify({b:state.book,c:state.chap})); }catch(e){} }
+function load(){
+  try{
+    const v=JSON.parse(localStorage.getItem('ex-reading')||'null');
+    if(v&&BOOKS[v.b]){ state.book=v.b; state.chap=(v.c&&CHAPS[v.b].map(String).includes(String(v.c)))?String(v.c):''; }
+  }catch(e){}
+}
+
+document.addEventListener('click',e=>{
+  const tg=e.target.closest('button.ftg');
+  if(tg){ const li=tg.closest('.fn'); setBranch(li,tg.getAttribute('aria-expanded')!=='true'); return; }
+  const fa=e.target.closest('[data-famall]');
+  if(fa){ const op=fa.dataset.famall==='open'; document.querySelectorAll('#fam-'+fa.dataset.list+' .fn').forEach(li=>setBranch(li,op)); return; }
+  const fm=e.target.closest('[data-fam]');
+  if(fm){ goFam(fm.dataset.fam); return; }
+  const cd=e.target.closest('[data-closedive]');
+  if(cd){ const d=document.getElementById('dd-'+cd.dataset.closedive); if(d){ d.open=false; const y=d.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-10; window.scrollTo({top:y,behavior:'auto'}); } return; }
+  const dvb=e.target.closest('[data-dive]');
+  if(dvb){ goDive(dvb.dataset.dive); return; }
+  const bk=e.target.closest('[data-blk]');
+  if(bk){ goBlock(bk.dataset.blk,true); return; }
+  const sc=e.target.closest('[data-scene]');
+  if(sc){ goScene(sc.dataset.scene,true); return; }
+  const gd=e.target.closest('[data-guide]');
+  if(gd){ goGuide(gd.dataset.guide); return; }
+  const g=e.target.closest('[data-go]');
+  if(g){ open(g.dataset.go); }
+});
+$('#close').addEventListener('click',close);
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&$('#sheet').classList.contains('open')) close(); });
+$('#book').addEventListener('change',e=>{ state.book=e.target.value; state.chap=''; buildChaps(); save(); apply(); });
+$('#chap').addEventListener('change',e=>{ state.chap=e.target.value; save(); apply(); requestAnimationFrame(()=>goFirst(false)); });
+$('#clear').addEventListener('click',()=>{ state.chap=''; $('#chap').value=''; save(); apply(); });
+
+load();
+$('#book').value=state.book;
+buildChaps();
+renderStory();
+renderCast();
+renderFamily();
+renderLower();
+apply();
+if(state.chap){ setTimeout(()=>goFirst(false),250); }
+const bm=location.hash.match(/^#bk-(\w+)$/);
+if(bm&&bkById[bm[1]]) setTimeout(()=>goBlock(bm[1],true),300);
+const hm=location.hash.match(/^#p-(\w+)$/);
+if(hm&&byId[hm[1]]) setTimeout(()=>open(hm[1]),300);
+const dm=location.hash.match(/^#dd-(\w+)$/);
+if(dm) setTimeout(()=>goDive(dm[1]),300);
+const fh=location.hash.match(/^#fam-(\w+)$/);
+if(fh&&famIds.has(fh[1])) setTimeout(()=>goFam(fh[1]),300);
+const gm=location.hash.match(/^#guide-(\w+)$/);
+if(gm&&GUIDE[gm[1]]) setTimeout(()=>goGuide(gm[1]),300);
+})();
+</script>
+<script>
+try{ if(/github\.io$/.test(location.hostname)) document.getElementById('home-link').hidden=false; }catch(e){}
+</script>
+</body>
+</html>
