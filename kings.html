@@ -965,7 +965,7 @@ jeremiah:[
 ['The weeping prophet','Tradition credits him with Lamentations, which follows Jeremiah in Catholic Bibles. Its verses were sung at Tenebrae in the last days of Holy Week. Michelangelo painted him on the Sistine ceiling with his head in his hand, and Rembrandt painted him mourning beside a burning Jerusalem.'],
 ['The Temple sermon and the trial','“The temple of the Lord, the temple of the Lord, it is the temple of the Lord” (7:4): the people repeat it like a charm. Remember Shiloh, he says, the sanctuary of Samuel’s boyhood, now a ruin. Is this house become a den of robbers? In chapter 26 the priests and prophets demand his death for speaking against the Temple. Jesus quotes the sermon when he drives out the money-changers (Mk 11:17), and is himself tried for words against the Temple (Mk 14:58).'],
 ['Nebuchadnezzar my servant','Jeremiah’s most dangerous message was political: Babylon is God’s instrument, so submit and live. God calls Nebuchadnezzar “my servant” (25:9; 27:6), the idea [[isaiah]] had applied to Assyria as the rod of God’s anger. In a besieged city it sounded like treason, which is why he was arrested as a deserter when he tried to visit his family land (37:11–15).'],
-['Seventy years','Judah will serve Babylon seventy years (25:11–12; 29:10). Chronicles connects the number to the sabbath years the land never got to keep (2 Chr 36:21; Lev 26:34–35), and [[daniel]] is reading this prophecy when he prays in Daniel 9. Counting from 605 to the first return in 538 gives nearly seventy; so does counting from the Temple’s destruction in 586 to its rebuilding in 515. See [[e:cyrus|Cyrus’s decree]] on the exile and return page.'],
+['Seventy years','Judah will serve Babylon seventy years (25:11–12; 29:10). Chronicles connects the number to the sabbath years the land never got to keep (2 Chr 36:21; Lev 26:34–35), and [[daniel]] is reading this prophecy when he prays in Daniel 9. Counting from 605 to the first return in 538 gives nearly seventy; so does counting from the Temple’s destruction in 586 to its rebuilding in 515. See [[e:cyrus|Cyrus’s decree]] on the Exile and Return page.'],
 ['True and false prophets','Hananiah breaks Jeremiah’s yoke and promises everyone home within two years. Jeremiah’s answer is the test of Deuteronomy 18: prophets of doom have the whole tradition behind them; a prophet of peace is proven only when it happens (28:8–9). Hananiah dies two months later. It is the same contest [[micaiah]] faced: four hundred voices saying what the king wanted, one saying what was true.'],
 ['Two kings and a book','When Josiah heard the Book of the Law read, he tore his clothes (2 Kgs 22:11). When his son Jehoiakim hears Jeremiah’s scroll, he cuts it up with a scribe’s knife and burns it in the brazier, and the writer notes that no one was afraid or tore their garments (36:24). The contrast is deliberate: the father tears his robes, the son tears the book.'],
 ['The Lachish letters','In 1935 excavators at Lachish found letters written on pottery shards by an officer in the last days before Babylon’s conquest. One says they are watching for the signal fires of Lachish because they can no longer see Azekah. Jeremiah 34:7 names Lachish and Azekah as the last fortified cities left in Judah. The letters even mention an unnamed “prophet” whose words were weakening the people’s hands, the very charge brought against Jeremiah (38:4).'],
@@ -1202,7 +1202,7 @@ const ERAS=[
 {t:'Jehu’s dynasty and Joash of Judah',n:'2 Kings 10–14 and 2 Chronicles 24.',ids:['zechariah_p','jonah']},
 {t:'The eighth-century prophets',n:'2 Kings 14–20. The first prophets whose books survive, preaching through Israel’s last good years, its collapse, and Assyria’s siege of Jerusalem.',ids:['amos','hosea','isaiah','micah','oded']},
 {t:'Judah alone',n:'2 Kings 21–25. From Manasseh to the fall of Jerusalem.',ids:['nahum','zephaniah','huldah','jeremiah','uriah','habakkuk','baruch']},
-{t:'In exile',n:'Where the story goes after 2 Kings ends. The return, with Haggai, Zechariah and Malachi, is on the exile and return page, starting with [[e:cyrus|Cyrus’s decree]].',ids:['daniel','ezekiel']},
+{t:'In exile',n:'Where the story goes after 2 Kings ends. The return, with Haggai, Zechariah and Malachi, is on the Exile and Return page, starting with [[e:cyrus|Cyrus’s decree]].',ids:['daniel','ezekiel']},
 {t:'No fixed date',n:'Neither book names a king, so neither sits on the chart.',ids:['joel','obadiah']}
 ];
 // One-line summary for every chapter the picker offers. 1 Kings 1–11 and 2 Chronicles 1–9 point to the Samuel page (SAMDIVE).
@@ -1302,7 +1302,7 @@ const EXDIVE={"2C":{36:['cyrus','Cyrus’s decree']}};
 function chlHTML(b,c){
   const t=CHL[b]&&CHL[b][c]; if(!t) return '';
   const sd=SAMDIVE[b]&&SAMDIVE[b][c], ed=EXDIVE[b]&&EXDIVE[b][c];
-  const more=sd?` <span class="chl-x">Deep dive on the united kingdom page: <a href="samuel.html#dd-${sd[0]}">${sd[1]}</a>.</span>`:ed?` <span class="chl-x">What follows, on the exile and return page: <a href="exile.html#dd-${ed[0]}">${ed[1]}</a>.</span>`:'';
+  const more=sd?` <span class="chl-x">Deep dive on the United Kingdom page: <a href="samuel.html#dd-${sd[0]}">${sd[1]}</a>.</span>`:ed?` <span class="chl-x">What follows, on the Exile and Return page: <a href="exile.html#dd-${ed[0]}">${ed[1]}</a>.</span>`:'';
   return `<b>${BOOKS[b]} ${c}.</b> ${t}${more}`;
 }
 
@@ -1523,14 +1523,14 @@ function kingSheet(x){
   const pro=P.filter(p=>p.kings.includes(x.id));
   if(pro.length) h+=section(x.id==="athaliah"?"Prophets in her day":"Prophets in his day",pro.map(p=>chip(p.id)).join(""));
   h+=`<h3>Read</h3><p class="refs">${x.refs}</p>`;
-  if(x.k==="united") h+=`<p><a class="guide-link" href="samuel.html#p-${x.id}">On the united kingdom page</a></p>`;
+  if(x.k==="united") h+=`<p><a class="guide-link" href="samuel.html#p-${x.id}">On the United Kingdom page</a></p>`;
   return h+clashHTML(x.id);
 }
 function prophetSheet(x){
   let h=`<h2 id="sh-title" tabindex="-1">${x.name}</h2><p class="sh-sub">${x.fem?"Prophetess":"Prophet"}, ${dates(x)}</p>${akaHTML(x)}<dl class="facts">`;
   h+=row("Sent to",TO[x.to])+row("Book",x.book||"None; known from the historical books")+"</dl>";
   h+=`<p class="sum">${x.sum}</p>`;
-  if(GUIDE[x.id]) h+= GUIDE[x.id].home ? `<a class="guide-link" href="${GUIDE[x.id].home}">Full guide on the united kingdom page</a>` : `<button type="button" class="guide-link" data-guide="${x.id}">Open the reading guide</button>`;
+  if(GUIDE[x.id]) h+= GUIDE[x.id].home ? `<a class="guide-link" href="${GUIDE[x.id].home}">Full guide on the United Kingdom page</a>` : `<button type="button" class="guide-link" data-guide="${x.id}">Open the reading guide</button>`;
   if(x.kings.length) h+=section(x.fem?"Kings in her day":"Kings in his day",x.kings.map(chip).join(""));
   h+=`<h3>Read</h3><p class="refs">${x.refs}</p>`;
   return h+clashHTML(x.id);
@@ -1574,7 +1574,7 @@ function load(){
 function xref(s){ return s.replace(/\[\[([\w:]+)(?:\|([^\]]+))?\]\]/g,(m,id,label)=>{ const pg={'s:':'samuel.html#dd-','e:':'exile.html#dd-','eg:':'exile.html#guide-'}; const pre=Object.keys(pg).find(k=>id.startsWith(k)); if(pre) return `<a class='xref' href='${pg[pre]}${id.slice(pre.length)}'>${label||id.slice(pre.length)}</a>`; const x=byId[id]; if(!x) return label||id; const lab=label||x.short||x.name; return GUIDE[id]?`<button type='button' class='xref' data-guide='${id}'>${lab}</button>`:`<button type='button' class='xref' data-go='${id}'>${lab}</button>`; }); }
 function guideCard(id){
   const p=byId[id], g=GUIDE[id];
-  if(g.home) return `<article class='g to-${p.to}' id='guide-${id}'><h4 tabindex='-1'>${p.name}</h4><p class='g-meta'>${dates(p)}. Sent to ${TO[p.to].replace(/^(Both|The) /,m=>m.toLowerCase())}.</p><p>${p.sum}</p><p><a class='guide-link' href='${g.home}'>Full guide on the united kingdom page</a></p></article>`;
+  if(g.home) return `<article class='g to-${p.to}' id='guide-${id}'><h4 tabindex='-1'>${p.name}</h4><p class='g-meta'>${dates(p)}. Sent to ${TO[p.to].replace(/^(Both|The) /,m=>m.toLowerCase())}.</p><p>${p.sum}</p><p><a class='guide-link' href='${g.home}'>Full guide on the United Kingdom page</a></p></article>`;
   const sent=TO[p.to].replace(/^(Both|The) /,m=>m.toLowerCase());
   const book=p.book?`Book: ${p.book}.`:`No book of ${p.fem?'her':'his'} own.`;
   const col=p._c!=null?` pc${p._c}`:'';
