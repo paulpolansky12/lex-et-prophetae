@@ -369,6 +369,7 @@ button.ftg{color:var(--ink);background:var(--paper-2);border:1px solid var(--rul
 .blk .sc-ref{margin:0 0 3px}
 .blk-n{margin:0 0 2px;font-size:16px;line-height:1.4;color:var(--ink-soft)}
 .blk-go{margin:5px 0 0;font-size:14.5px;font-style:italic;color:var(--ink-soft)}
+.blk-go a,.strand-key a{color:var(--prophet);text-underline-offset:3px}
 .sc-dt{margin:0 0 9px;padding:6px 10px 7px;border-left:3px solid var(--israel);background:var(--paper);font-size:16px;line-height:1.42}
 .sc-dt b{font-weight:600;display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--israel)}
 .road{list-style:none;margin:12px 0 0;padding:0}
@@ -423,7 +424,7 @@ button.ftg{color:var(--ink);background:var(--paper-2);border:1px solid var(--rul
     <p class="page-nav">Further down: <a href="#road">The road</a>, <a href="#texts">The great texts</a>, <a href="#family">The family</a>, <a href="#cast">The cast</a>, <a href="#threads">Threads</a>, <a href="#names">Same name, different person</a>.</p>
     <h2 id="scenes">The story in scenes</h2>
     <p class="lead-in"><b>When.</b> The books give their own calendar, counted from the night of the exodus, and this page uses it. The date of the exodus itself is disputed, in the fifteenth century BC or the thirteenth; see the Notes. What came before is on the <a href="genesis.html">Genesis page</a>.</p>
-    <p class="strand-key"><b>Three strands.</b> Every chapter of the four books is one of these, and a few are two: <span class="tg tg-s">Story</span> told in the scenes below. <span class="tg tg-l">Law</span> and <span class="tg tg-t">Tabernacle</span> are stepped over here and shown as boxes with a dashed edge at the point where they fall. They will have a page of their own, which is not built yet.</p>
+    <p class="strand-key"><b>Three strands.</b> Every chapter of the four books is one of these, and a few are two: <span class="tg tg-s">Story</span> told in the scenes below. <span class="tg tg-l">Law</span> and <span class="tg tg-t">Tabernacle</span> are stepped over here and shown as boxes with a dashed edge at the point where they fall. They have a page of their own, <a href="law.html">The Law and the Tabernacle</a>.</p>
     <p>Each scene lists who is in it and what passed between them. The verb’s color says what kind of thing it was:</p>
     <p class="verbs"><span class="t-anoint"><i>blesses, promises or sends</i></span> <span class="t-save"><i>spares or saves</i></span> <span class="t-betray"><i>deceives or wrongs</i></span> <span class="t-kill"><i>kills, or means to</i></span> <span class="t-rebuke"><i>judges, rebukes or curses</i></span></p>
     <div id="story"></div>
@@ -458,7 +459,7 @@ button.ftg{color:var(--ink);background:var(--paper-2);border:1px solid var(--rul
     <h2>Notes</h2>
     <div class="notes">
       <p>Four books, one story. Exodus through Deuteronomy cover about forty-one years after a gap of centuries, and all but a few chapters fall in the first two years and the last. Jewish and Christian tradition ascribe the books to Moses. Most modern scholars hold that they were put together over a long time from older sources; where that view explains something visible in the text, such as an event told twice with differences, these pages say so in a clause and mark it as scholarship.</p>
-      <p>What is on this page and what is not. The story is here: every chapter of narrative, in order, by place. The laws and the tabernacle are named where they fall and otherwise left for a page of their own, which is not built yet. A chapter that mixes story and law, such as Exodus 12 or Numbers 15, is tagged as both. Deuteronomy is handled the way Chronicles is on the United Kingdom page: where Moses retells an earlier event, the scene for that event has an “In Deuteronomy” note saying what he changes, and what remains of Deuteronomy’s own story is the last five scenes.</p>
+      <p>What is on this page and what is not. The story is here: every chapter of narrative, in order, by place. The laws and the tabernacle are named where they fall and otherwise left for a page of their own, <a href="law.html">The Law and the Tabernacle</a>. A chapter that mixes story and law, such as Exodus 12 or Numbers 15, is tagged as both. Deuteronomy is handled the way Chronicles is on the United Kingdom page: where Moses retells an earlier event, the scene for that event has an “In Deuteronomy” note saying what he changes, and what remains of Deuteronomy’s own story is the last five scenes.</p>
       <p>Dates. The books date events from the exodus, by month and day, and those dates are given as they stand. The year of the exodus is another matter. Counting back 480 years from Solomon’s Temple (1 Kgs 6:1) gives about 1446 BC. The store-city called Raamses (Exod 1:11) and the archaeology of Canaan have led many scholars to prefer the thirteenth century, under Ramesses II, about 1260 BC. The Church has no teaching on the question, and nothing on this page depends on it. The numbers in the censuses, about six hundred thousand fighting men, are given as the text gives them; how they are to be understood is also disputed.</p>
       <p>Names and numbers. The Douay-Rheims follows the Latin and spells many names differently: Pharao, Mary for Miriam, Sephora for Zipporah, Josue, Core, Phinees, Madian, Sehon, Balac. Those spellings are in each person’s details. It also translates names that other Bibles leave in Hebrew: Massah is “Temptation,” Meribah “contradiction,” Taberah “The burning,” Kibroth-hattaavah “The graves of lust,” the Passover “the Phase,” Sheol “hell,” and a father-in-law is often a “kinsman.” Verse numbers follow the RSV-2CE. The Douay differs in a few places, each noted in its chapter line: the end of Exodus 40, the last verse of Leviticus 26, Numbers 11–13, the end of Numbers 20, and Numbers 29:40–30:16.</p>
       <p>Quotations follow the Douay-Rheims, with its name forms left as printed inside quotation marks. Where the Douay, which follows the Latin, parts from the Hebrew in a way that matters, the note says what the Hebrew has. The main cases here: “ADONAI” for the divine name at Exodus 6:3; about twenty-three thousand dead after the calf, where the Hebrew has three thousand (Exod 32:28); Moses’s face “horned” (Exod 34:29); and the birth of Eliezer added at Exodus 2:22.</p>
@@ -1439,7 +1440,7 @@ function chsHTML(s){
   return items.length?`<details class="chs"><summary>Chapter by chapter</summary><ul>${items.join('')}</ul></details>`:'';
 }
 function blockHTML(b){
-  return `<li class="blk" id="bk-${b.id}"><p class="blk-k"><span class="tg tg-${b.k}">${SN[b.k]}</span>stepped over here</p><h4 tabindex="-1">${b.t}</h4><p class="sc-ref">${b.r}</p><p class="blk-n">${xref(b.n)}</p>${chsHTML(b)}${DIVES.filter(d=>d.b===b.id).map(diveHTML).join('')}<p class="blk-go">${b.k==='l'?'The law page':'The tabernacle page'} is not built yet.</p></li>`;
+  return `<li class="blk" id="bk-${b.id}"><p class="blk-k"><span class="tg tg-${b.k}">${SN[b.k]}</span>stepped over here</p><h4 tabindex="-1">${b.t}</h4><p class="sc-ref">${b.r}</p><p class="blk-n">${xref(b.n)}</p>${chsHTML(b)}${DIVES.filter(d=>d.b===b.id).map(diveHTML).join('')}<p class="blk-go"><a href="law.html#bk-${b.id}">Open this block on the Law and the Tabernacle page</a></p></li>`;
 }
 function renderStory(){
   let h='';
@@ -1664,6 +1665,8 @@ renderFamily();
 renderLower();
 apply();
 if(state.chap){ setTimeout(()=>goFirst(false),250); }
+const cm=location.hash.match(/^#ch-(\w+)-(\d+)$/);
+if(cm&&BOOKS[cm[1]]&&CHAPS[cm[1]].includes(+cm[2])){ state.book=cm[1]; state.chap=cm[2]; save(); $('#book').value=state.book; buildChaps(); apply(); setTimeout(()=>goFirst(false),300); }
 const bm=location.hash.match(/^#bk-(\w+)$/);
 if(bm&&bkById[bm[1]]) setTimeout(()=>goBlock(bm[1],true),300);
 const hm=location.hash.match(/^#p-(\w+)$/);
