@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Before the Kings</title>
+<meta name="claude:search" content="Before the Kings is a reading guide to Joshua, Judges and Ruth, part of a Catholic Old Testament companion site. Pick a book and chapter to jump to its scene, then open the cast of people, the strip of the twelve judges and the drawing of the tribes and their land. It is a long scrolling page built for a phone, set in a serif face. Also a Bible study guide to the conquest of Canaan and the time of the judges.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+:root{
+  --paper:#EDF0F2; --paper-2:#E1E6EB; --ink:#1A2130; --ink-soft:#4F596A; --rule:#C2CAD4;
+  --judah:#24408A; --judah-tint:rgba(36,64,138,.11); --judah-strong:rgba(36,64,138,.28);
+  --israel:#74601A; --israel-tint:rgba(116,96,26,.11); --israel-strong:rgba(116,96,26,.28);
+  --band-a:#8A7425; --band-b:#C4B06A; --band-a-ink:#F6F3E6; --band-b-ink:#2A2410; --judah-ink:#EEF1F8;
+  --prophet:#9A2334; --prophet-tint:rgba(154,35,52,.09); --prophet-strong:rgba(154,35,52,.26);
+  --sheet:#F8F9FA; --shadow:0 -10px 32px rgba(18,24,38,.16);
+  --pc0:#0E7C78; --pc1:#7A3E9C; --pc2:#C0561A; --pc3:#B0263F; --pc4:#3D7B2A; --pc5:#2D5BC0; --pc6:#B0397F; --pc7:#9C760C;
+  --axis:30px; --gap:6px; --band:14px;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#121620; --paper-2:#1B212D; --ink:#E4E7EC; --ink-soft:#A5ADBA; --rule:#2F3746;
+    --judah:#94AAE6; --judah-tint:rgba(148,170,230,.12); --judah-strong:rgba(148,170,230,.30);
+    --israel:#D4BE6C; --israel-tint:rgba(212,190,108,.11); --israel-strong:rgba(212,190,108,.28);
+    --band-a:#B19C4D; --band-b:#5F5329; --band-a-ink:#16130A; --band-b-ink:#EDE5C6; --judah-ink:#10162A;
+    --prophet:#EA8C9C; --prophet-tint:rgba(234,140,156,.11); --prophet-strong:rgba(234,140,156,.28);
+    --sheet:#1A202B; --shadow:0 -10px 32px rgba(0,0,0,.5);
+    --pc0:#4CC3BD; --pc1:#BB8BDD; --pc2:#F28C4E; --pc3:#EF7287; --pc4:#82C76C; --pc5:#86A7F2; --pc6:#E87EC1; --pc7:#DCB64C;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --pc0:#4CC3BD; --pc1:#BB8BDD; --pc2:#F28C4E; --pc3:#EF7287; --pc4:#82C76C; --pc5:#86A7F2; --pc6:#E87EC1; --pc7:#DCB64C;
+  --paper:#121620; --paper-2:#1B212D; --ink:#E4E7EC; --ink-soft:#A5ADBA; --rule:#2F3746;
+  --judah:#94AAE6; --judah-tint:rgba(148,170,230,.12); --judah-strong:rgba(148,170,230,.30);
+  --israel:#D4BE6C; --israel-tint:rgba(212,190,108,.11); --israel-strong:rgba(212,190,108,.28);
+  --band-a:#B19C4D; --band-b:#5F5329; --band-a-ink:#16130A; --band-b-ink:#EDE5C6; --judah-ink:#10162A;
+  --prophet:#EA8C9C; --prophet-tint:rgba(234,140,156,.11); --prophet-strong:rgba(234,140,156,.28);
+  --sheet:#1A202B; --shadow:0 -10px 32px rgba(0,0,0,.5);
+  color-scheme:dark;
+}
+@media (min-width:720px){ :root{ --axis:42px; --gap:14px; --band:16px; } }
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"EB Garamond",Garamond,"Iowan Old Style","Palatino Linotype",Georgia,serif;font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+button:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gap)}
+
+/* Header */
+header{padding:40px 0 18px}
+h1{font-weight:500;font-size:clamp(2.5rem,9vw,4.6rem);line-height:1;letter-spacing:-.015em;margin:0 0 14px}
+.lede{max-width:36em;color:var(--ink-soft);margin:0 0 26px;font-size:1.08rem}
+.ledger{font-size:14px;line-height:1.4;align-items:start}
+.ledger p{margin:0}
+.ledger .lj{grid-column:1;color:var(--ink)}
+.ledger .lp{grid-column:2;color:var(--ink-soft);font-style:italic}
+.ledger .li{grid-column:3;text-align:right}
+.ledger b{font-weight:600;display:block;font-size:1.15rem;margin-bottom:2px}
+.ledger .lj b{color:var(--judah)} .ledger .li b{color:var(--israel)} .ledger .lp b{color:var(--prophet);font-style:normal}
+
+/* Sticky reading bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--rule);margin-top:18px}
+.bar-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px}
+.bar label{font-style:italic;color:var(--ink-soft)}
+select{font:inherit;font-size:16px;color:var(--ink);background:var(--paper-2);border:1px solid var(--rule);border-radius:4px;padding:3px 6px}
+.clear{font-size:15px;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;padding:4px}
+.clear[hidden]{display:none}
+.found{white-space:nowrap;overflow-x:auto;scrollbar-width:none;font-size:15px;padding:6px 0 4px;min-height:34px}
+.found::-webkit-scrollbar{display:none}
+.hint{color:var(--ink-soft);font-style:italic;margin-right:4px}
+.cols-head{font-size:15px;font-weight:600;padding:2px 0 6px}
+.cols-head .hj{grid-column:1;color:var(--judah);padding-left:calc(var(--band) + 6px)}
+.cols-head .hp{grid-column:2;color:var(--prophet)}
+.cols-head .hi{grid-column:3;color:var(--israel);text-align:right;padding-right:calc(var(--band) + 6px)}
+
+/* Chips */
+.chip{display:inline-flex;align-items:baseline;gap:4px;border:1px solid var(--cc,var(--rule));color:var(--ink);background:transparent;border-radius:999px;padding:1px 10px 2px;margin:2px 4px 2px 0;font-size:15px;line-height:1.35;white-space:nowrap}
+.chip small{font-size:12px;color:var(--ink-soft);font-style:italic}
+.c-judah{--cc:var(--judah)} .c-israel{--cc:var(--israel)} .c-prop{--cc:var(--prophet)} .c-neutral{--cc:var(--ink-soft)}
+.chip:hover{background:var(--paper-2)}
+
+/* Trunk: David to the split */
+.trunk{padding-top:14px}
+.node{--kc:var(--ink-soft);--kc-strong:var(--paper-2);display:flex;flex-direction:column;align-items:center;justify-self:center;width:100%;max-width:150px;padding:5px 8px 4px;border:1px solid var(--rule);background:var(--paper-2);border-radius:2px;line-height:1.15}
+.node .k-name{font-size:17px;font-weight:500}
+.node .k-years{font-size:12px;color:var(--ink-soft);font-variant-numeric:lining-nums tabular-nums}
+.stem{width:2px;height:14px;background:var(--ink-soft);justify-self:center}
+.t-note{font-size:13px;font-style:italic;color:var(--ink-soft);line-height:1.3;align-self:center}
+.fork{position:relative;height:30px}
+.fork span{position:absolute;display:block}
+.f-stem{left:calc(50% - 1px);top:0;width:2px;height:50%;background:var(--ink-soft)}
+.f-bar{top:calc(50% - 1px);height:2px;left:calc((100% - 2 * var(--gap)) / 6 - 1px);right:calc((100% - 2 * var(--gap)) / 6 - 1px);background:linear-gradient(to right,var(--judah) 50%,var(--israel) 50%)}
+.f-l,.f-r{top:50%;width:2px;height:50%}
+.f-l{left:calc((100% - 2 * var(--gap)) / 6 - 1px);background:var(--judah)}
+.f-r{right:calc((100% - 2 * var(--gap)) / 6 - 1px);background:var(--israel)}
+
+/* Chart */
+.chart{position:relative;grid-template-rows:100%}
+.col{position:relative;z-index:1}
+.overlay{position:absolute;inset:0;z-index:0;pointer-events:none}
+.gl{position:absolute;left:var(--axis);right:0;height:1px;background:var(--rule);opacity:.55}
+.axis span{position:absolute;right:4px;font-size:11.5px;color:var(--ink-soft);transform:translateY(-50%);font-variant-numeric:lining-nums tabular-nums;background:var(--paper);padding:0 2px}
+
+.k{position:absolute;left:0;right:0;display:flex;flex-direction:column;justify-content:flex-start;gap:1px;padding:6px 7px;border:1px solid var(--rule);border-radius:2px;text-align:left;overflow:hidden;line-height:1.2}
+.k-judah{--kc:var(--judah);--kc-strong:var(--judah-strong);--tint:var(--judah-tint);padding-left:calc(var(--band) + 6px)}
+.k-israel{--kc:var(--israel);--kc-strong:var(--israel-strong);--tint:var(--israel-tint);padding-right:calc(var(--band) + 6px);align-items:flex-end;text-align:right}
+.k .k-name{font-size:15px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.k .k-years{font-size:12px;color:var(--ink-soft);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.glyph{font-weight:600;color:var(--kc);margin-left:2px}
+.v-right{background:var(--tint)}
+.v-mixed{background-image:repeating-linear-gradient(135deg,var(--tint) 0 4px,transparent 4px 8px)}
+.usurper{border-style:dashed;border-color:var(--prophet)}
+.k:hover{border-color:var(--kc)}
+@media (min-width:720px){ .k .k-name{font-size:17px} .k .k-years{font-size:13px} }
+
+.band{position:absolute;width:var(--band);z-index:2;pointer-events:none;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:1px}
+.band i{writing-mode:vertical-rl;font-style:normal;font-size:11px;letter-spacing:.03em;white-space:nowrap}
+.band-j{left:0;background:var(--judah);color:var(--judah-ink)}
+.band-break{left:0;background:repeating-linear-gradient(135deg,var(--judah) 0 2px,transparent 2px 6px)}
+.band-a{right:0;background:var(--band-a);color:var(--band-a-ink)}
+.band-b{right:0;background:var(--band-b);color:var(--band-b-ink)}
+
+.fall{position:absolute;left:0;right:0;padding:8px;border:1px solid var(--rule);border-radius:2px;font-size:13.5px;line-height:1.3;text-align:left;background:repeating-linear-gradient(135deg,var(--tint) 0 5px,transparent 5px 11px)}
+.fall b{display:block;font-size:15px;font-weight:600;color:var(--kc)}
+.fall span{color:var(--ink-soft);font-style:italic}
+.fall.k-israel{text-align:right}
+
+.p{--kc:var(--pc);--kc-strong:var(--prophet-strong);position:absolute;right:0;height:28px;display:flex;align-items:center;gap:3px;padding:0 6px;font-size:14px;line-height:1;background:var(--pbg,var(--prophet-tint));border-left:4px solid var(--pc);border-radius:0 3px 3px 0;white-space:nowrap;overflow:hidden}
+.p span{overflow:hidden;text-overflow:ellipsis}
+.p .bk{color:var(--pc);font-size:13px;flex:none}
+.p.static{position:relative;right:auto;justify-self:start;align-self:center}
+.to-israel{--pc:var(--israel);--pbg:var(--israel-tint)} .to-judah,.to-united{--pc:var(--judah);--pbg:var(--judah-tint)} .to-both,.to-exile,.to-nations{--pc:var(--prophet);--pbg:var(--prophet-tint)}
+.pc0{--pc:var(--pc0)} .pc1{--pc:var(--pc1)} .pc2{--pc:var(--pc2)} .pc3{--pc:var(--pc3)} .pc4{--pc:var(--pc4)} .pc5{--pc:var(--pc5)} .pc6{--pc:var(--pc6)} .pc7{--pc:var(--pc7)}
+.hl{position:absolute;width:3px;background:var(--pc);opacity:.8;border-radius:2px;pointer-events:none}
+.hl.on{opacity:1;width:4px}
+@media (min-width:720px){ .p{font-size:15px} }
+
+/* States */
+.is-sel{outline:2px solid var(--kc);outline-offset:-1px;z-index:3}
+.chart-wrap.filtering [data-id]:not(.hit){opacity:.28}
+.chart-wrap.filtering .hl:not(.on){opacity:.1}
+.chart-wrap [data-id].hit{background-color:var(--kc-strong);border-color:var(--kc)}
+@media (prefers-reduced-motion:no-preference){ .chart-wrap [data-id]{transition:opacity .18s ease} }
+
+/* Key & lower sections */
+.key{margin:22px auto 0;display:grid;grid-template-columns:1fr;gap:10px;font-size:15.5px;line-height:1.45}
+@media (min-width:720px){ .key{grid-template-columns:1fr 1fr;column-gap:32px} }
+.key p{margin:0;display:flex;gap:10px;align-items:flex-start}
+.sw{flex:none;width:18px;height:20px;margin-top:2px;border-radius:1px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px}
+.sw-david{background:var(--judah)}
+.sw-dyn{background:linear-gradient(var(--band-a) 0 30%,var(--band-b) 30% 55%,var(--band-a) 55% 75%,var(--band-b) 75%)}
+.sw-v{background:var(--judah-tint);color:var(--judah);border:1px solid var(--rule)}
+.sw-p{background:var(--prophet-tint);color:var(--prophet);border-left:3px solid var(--prophet)}
+
+.lower{max-width:700px;margin:0 auto;padding:56px 14px 30vh}
+.lower h2{font-weight:500;font-size:1.9rem;line-height:1.1;margin:44px 0 6px}
+.lower h2:first-child{margin-top:0}
+.lower > p{margin:0 0 14px}
+.clashes{display:grid;gap:18px;margin-top:14px}
+.clashes article h3{font-size:1.15rem;font-weight:600;margin:0 0 2px}
+.clashes article p{margin:0 0 4px}
+.notes p{font-size:16px;color:var(--ink-soft);margin:0 0 10px}
+
+/* Prophet guide */
+.g-nav{margin:6px 0;line-height:1.9}
+.g-nav span{font-style:italic;color:var(--ink-soft);margin-right:6px;font-size:15px}
+.g-era{font-size:1.3rem;font-weight:600;margin:44px 0 2px}
+.g-era-n{margin:0 0 6px;color:var(--ink-soft);font-style:italic;font-size:16px}
+.g{border-left:4px solid var(--pc);padding:4px 0 6px 16px;margin:22px 0 34px;border-radius:0 4px 4px 0}
+@media (prefers-reduced-motion:no-preference){ .g{transition:background-color .8s ease} }
+.g.flash{background:var(--prophet-tint)}
+.g h4{font-size:1.6rem;font-weight:500;line-height:1.1;margin:0;outline:none}
+.g .g-meta{margin:3px 0 10px;color:var(--ink-soft);font-style:italic;font-size:16px}
+.g h5{font-size:1rem;font-weight:600;font-style:italic;margin:16px 0 2px}
+.g p{margin:0 0 6px}
+.g-m{margin:4px 0 0;padding-left:1.3em}
+.g-m li{margin:0 0 13px;padding-left:2px}
+.g-m li b{font-weight:600}
+.g-d{display:block;margin-top:2px}
+.g-m cite{font-style:normal;color:var(--ink-soft);font-size:15px;font-variant-numeric:lining-nums}
+.g-back{margin-top:8px;font-size:15px;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+.guide-link{display:inline-block;margin:4px 0 4px;padding:5px 14px;border:1px solid var(--prophet);color:var(--prophet);border-radius:999px;font-size:16px}
+.guide-link:hover{background:var(--prophet-tint)}
+a.guide-link{text-decoration:none}
+.g-deep{margin:4px 0 0}
+.g-deep p{margin:0 0 13px}
+.g-deep b{font-weight:600}
+.xref{display:inline;padding:0;font:inherit;color:var(--prophet);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.g-mom summary{cursor:pointer;font-weight:600;font-style:italic;margin:16px 0 4px}
+.g-mom[open] summary{margin-bottom:8px}
+.th{margin:18px 0 24px}
+.th h3{font-size:1.15rem;font-weight:600;margin:0 0 2px}
+.th p{margin:0}
+.home-link{margin:0 0 10px;font-size:16px}
+.home-link a{color:var(--ink-soft);text-underline-offset:3px}
+.page-nav{font-size:16px;color:var(--ink-soft)}
+.page-nav a{color:var(--prophet);text-underline-offset:3px}
+.lower h2{scroll-margin-top:150px}
+.era-strip{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:14px 0 6px;font-size:16px;line-height:1.4}
+.era-strip dt{color:var(--ink-soft);white-space:nowrap;font-variant-numeric:lining-nums}
+.era-strip dd{margin:0}
+.nb{border-left:4px solid var(--ink-soft);padding:4px 0 6px 16px;margin:24px 0 32px}
+.nb h3{font-size:1.6rem;font-weight:500;line-height:1.1;margin:0}
+.nb h3 span{font-size:1.1rem;color:var(--ink-soft)}
+.nb .nb-meta{margin:3px 0 10px;color:var(--ink-soft);font-style:italic;font-size:16px}
+.nb p{margin:0 0 8px}
+.nb h5{font-size:1rem;font-weight:600;font-style:italic;margin:14px 0 4px}
+.nb-r{margin:0 0 8px;padding-left:1.2em}
+.nb-r li{margin:0 0 8px}
+.nb-r cite{font-style:normal;color:var(--ink-soft);font-size:15px}
+
+/* Detail sheet */
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--sheet);border-top:1px solid var(--rule);box-shadow:var(--shadow);max-height:min(66vh,680px);overflow-y:auto;overscroll-behavior:contain;transform:translateY(105%);padding:16px 20px calc(22px + env(safe-area-inset-bottom,0px))}
+.sheet.open{transform:none}
+@media (prefers-reduced-motion:no-preference){ .sheet{transition:transform .22s ease} }
+.sheet-inner{max-width:680px;margin:0 auto;position:relative}
+.close{position:absolute;top:-4px;right:-6px;width:40px;height:40px;font-size:28px;line-height:1;color:var(--ink-soft)}
+.sheet h2{font-weight:500;font-size:2rem;line-height:1.05;margin:0 44px 2px 0;outline:none}
+.sh-sub{font-style:italic;color:var(--ink-soft);margin:0}
+.sh-aka{margin:4px 0 0;font-size:16px}
+.sh-aka span{color:var(--ink-soft)}
+.facts{display:grid;grid-template-columns:6.4em 1fr;gap:4px 12px;margin:14px 0;font-size:16.5px;line-height:1.4}
+.facts dt{font-style:italic;color:var(--ink-soft)}
+.facts dd{margin:0}
+.facts .vn{display:block;color:var(--ink-soft);font-size:15px}
+.facts .glyph{--kc:var(--ink);margin:0 3px 0 0}
+.sum{margin:0 0 12px}
+.sheet h3{font-size:1rem;font-weight:600;font-style:italic;margin:14px 0 4px}
+.refs{margin:0;font-variant-numeric:lining-nums}
+.clash{margin-top:16px;padding-top:10px;border-top:1px solid var(--rule)}
+.clash p{margin:0 0 8px;font-size:16px}
+
+@media print{
+  .bar,.sheet{display:none}
+  body{background:#fff;color:#000}
+  .chart-wrap.filtering [data-id]{opacity:1}
+  .lower{padding-bottom:0}
+}
+
+/* Samuel page */
+.reigns{font-size:14px;line-height:1.4;gap:14px}
+.reigns p{margin:0}
+.reigns b{font-weight:600;display:block;font-size:1.15rem;margin-bottom:2px}
+.reigns .rs b{color:var(--israel)} .reigns .rd b,.reigns .ro b{color:var(--judah)}
+.reigns .ro{text-align:right}
+.story{max-width:700px;margin:0 auto;padding:26px 14px 0}
+.story > h2,.lower h2{font-weight:500;font-size:1.9rem;line-height:1.1;margin:0 0 6px;scroll-margin-top:110px}
+.story > p{margin:0 0 10px}
+.verbs{font-size:15.5px;line-height:1.7;color:var(--ink-soft);margin:0 0 6px}
+.verbs span{white-space:nowrap;margin-right:10px}
+.verbs i{font-style:normal;font-weight:600;color:var(--tc)}
+.act{position:relative;margin:34px 0 4px;padding-left:30px}
+.act h3{font-size:1.45rem;font-weight:500;line-height:1.1;margin:0}
+.act p{margin:2px 0 0;font-style:italic;color:var(--ink-soft);font-size:16px}
+.a0,.a1,.a2{--ac:var(--judah)} .a3,.a4,.a5{--ac:var(--israel)}
+.scenes{list-style:none;margin:0;padding:0;position:relative}
+.scenes::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;background:var(--rule)}
+.scene{position:relative;padding:14px 0 18px 30px;scroll-margin-top:110px;border-radius:4px}
+.scene::before{content:"";position:absolute;left:1px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:2px solid var(--ac)}
+.scene.here{background:var(--judah-tint)}
+.scene.here::before{background:var(--ac)}
+@media (prefers-reduced-motion:no-preference){ .scene{transition:background-color .4s ease} }
+.scene h4{font-size:1.3rem;font-weight:500;line-height:1.15;margin:0;outline:none}
+.sc-ref{margin:1px 0 6px;font-size:15px;color:var(--ink-soft);font-variant-numeric:lining-nums}
+.sc-ref span{font-style:italic;margin-left:6px}
+.sc-n{margin:0 0 8px}
+.sc-who{margin:0 0 8px;line-height:1.9}
+.evs{list-style:none;margin:0;padding:0}
+.ev{--tc:var(--ink-soft);border-left:3px solid var(--tc);padding:1px 0 1px 11px;margin:0 0 11px;font-size:16.5px;line-height:1.45}
+.ev .vb{color:var(--tc);font-weight:600;font-style:italic}
+.ev cite{font-style:normal;color:var(--ink-soft);font-size:14.5px;margin-left:5px;white-space:nowrap;font-variant-numeric:lining-nums}
+.ev .nt{display:block;color:var(--ink-soft);font-size:15.5px}
+.ev .who{font-weight:600}
+.ev .who.plain{font-weight:500}
+.t-anoint{--tc:var(--pc7)} .t-save{--tc:var(--pc4)} .t-betray{--tc:var(--pc2)} .t-kill{--tc:var(--pc3)} .t-rebuke{--tc:var(--pc1)}
+.pn{display:inline;padding:0;font:inherit;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1.5px;text-underline-offset:3px}
+.pn:hover{text-decoration-color:var(--ink)}
+.c-saul{--cc:var(--israel)} .c-men{--cc:var(--ink-soft)} .c-dav{--cc:var(--judah)}
+
+.cast h3{font-size:1.15rem;font-weight:600;margin:26px 0 4px}
+.cast-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.cast-row{display:grid;grid-template-columns:8.2em 1fr;gap:10px;width:100%;text-align:left;padding:8px 2px;border-bottom:1px solid var(--rule);line-height:1.3}
+.cast-row b{font-weight:600}
+.cast-row span{color:var(--ink-soft);font-size:16px}
+.cast-row:hover{background:var(--paper-2)}
+
+.sheet .evs{margin-top:4px}
+.sheet .ev{font-size:16px}
+.sc-link{display:inline;padding:0;font:inherit;font-size:14.5px;font-style:italic;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.sc-chips{line-height:1.9}
+/* Deep dives */
+.dive{margin:12px 0 4px;border:1px solid var(--rule);border-left:4px solid var(--ac);border-radius:0 4px 4px 0;background:var(--paper-2);scroll-margin-top:110px}
+.dive summary{list-style:none;cursor:pointer;padding:10px 12px 11px;display:block}
+.dive summary::-webkit-details-marker{display:none}
+.dv-k{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ac);font-weight:600}
+.dv-t{display:block;font-size:1.2rem;font-weight:600;line-height:1.2;margin:1px 0 1px}
+.dv-r{display:block;font-size:14.5px;color:var(--ink-soft);font-variant-numeric:lining-nums}
+.dv-l{display:block;margin-top:5px;font-size:16.5px;line-height:1.45}
+.dv-more{display:inline-block;margin-top:6px;font-size:14.5px;font-style:italic;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+.dv-more .c,.dive[open] .dv-more .o{display:none}
+.dive[open] .dv-more .c{display:inline}
+.dv-body{padding:0 12px 6px;border-top:1px solid var(--rule)}
+.dv-body h5{font-size:1rem;font-weight:600;font-style:italic;margin:14px 0 4px}
+.dv-body p{margin:0 0 11px;font-size:17px;line-height:1.55}
+.dv-body p b{font-weight:600}
+.chs{margin:6px 0 4px}
+.chs summary{cursor:pointer;font-size:15.5px;font-style:italic;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;padding:2px 0}
+.chs ul{list-style:none;margin:6px 0 0;padding:0}
+.chs li{font-size:16px;line-height:1.45;margin:0 0 9px;padding:2px 0 2px 10px;border-left:3px solid var(--rule);scroll-margin-top:120px}
+.chs li b{font-weight:600;font-variant-numeric:lining-nums;margin-right:4px}
+.chs li.here{border-left-color:var(--ac);background:var(--paper)}
+.lead-in a,.notes a,#prophets+p a{color:var(--prophet)}
+.lead-in{font-size:16.5px;color:var(--ink-soft)}
+.lead-in b{color:var(--ink);font-weight:600}
+.split-next{margin:18px 0 0;padding:10px 12px;border:1px solid var(--rule);border-radius:2px;font-size:15.5px;line-height:1.4;color:var(--ink-soft)}
+.split-next b{display:block;color:var(--ink);font-weight:600}
+.rulers{list-style:none;margin:10px 0 0;padding:0}
+.rulers li{margin:0 0 14px;padding-left:12px;border-left:3px solid var(--judah);font-size:16.5px;line-height:1.45}
+.rulers li b{font-weight:600}
+.rulers li span{display:block;font-size:14.5px;color:var(--ink-soft);font-style:italic;margin-bottom:2px}
+.dv-close{margin:2px 0 8px;font-size:14.5px;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+.c-dive{--cc:var(--judah);font-weight:600}
+a.xref{color:var(--prophet)}
+a.guide-link{text-decoration:none}
+.hint .sc-link{font-style:normal;color:var(--ink);font-size:15px}
+
+/* Genesis page: family lists */
+.fam-list{margin:8px 0 34px}
+.fam-list h3{font-size:1.3rem;font-weight:600;margin:28px 0 2px;scroll-margin-top:120px}
+.fam-intro{font-size:16px;color:var(--ink-soft);margin:0 0 6px}
+.fam-ctl{font-size:14.5px;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;margin:0 14px 8px 0;padding:4px 0}
+ul.ft{list-style:none;margin:0;padding:0}
+ul.ft ul.ft{margin-left:10px;padding-left:9px;border-left:2px solid var(--rule)}
+ul.ft[hidden]{display:none}
+.fn{margin:0;padding:0;scroll-margin-top:130px}
+.fr{display:flex;align-items:baseline;gap:5px;padding:6px 2px;border-bottom:1px solid var(--rule);line-height:1.35;border-radius:2px}
+@media (prefers-reduced-motion:no-preference){ .fr{transition:background-color .6s ease} }
+.fn.flash>.fr{background:var(--judah-tint)}
+.ftg{flex:none;width:26px;min-height:26px;font-size:15px;line-height:1.35;color:var(--ink-soft);text-align:center;border-radius:4px}
+button.ftg{color:var(--ink);background:var(--paper-2);border:1px solid var(--rule)}
+.fgen{flex:none;width:1.7em;font-size:13px;color:var(--ink-soft);font-variant-numeric:lining-nums tabular-nums;text-align:right}
+.fb{flex:1;min-width:0}
+.fmark{color:var(--judah);font-size:12px}
+.fpr>.fr .pn{text-decoration-color:var(--judah)}
+.fage{font-size:14px;color:var(--ink-soft);font-style:italic;white-space:nowrap}
+.fnote{display:block;font-size:15.5px;color:var(--ink-soft)}
+.fm{font-size:14.5px;font-style:italic;color:var(--ink-soft);padding:9px 2px 2px 33px}
+.fam-key{font-size:15.5px;color:var(--ink-soft)}
+.th p b{font-weight:600}
+
+.tg{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--rule);border-radius:3px;padding:0 5px;margin:0 5px 0 0;line-height:1.55;color:var(--ink-soft);vertical-align:1px;font-style:normal;white-space:nowrap}
+.tg-s{border-color:var(--judah);color:var(--judah)}
+.tg-l{border-color:var(--israel);color:var(--israel)}
+.tg-t{border-color:var(--prophet);color:var(--prophet)}
+.strand-key{font-size:15.5px;color:var(--ink-soft);line-height:1.9}
+.blk{position:relative;margin:2px 0 8px 30px;padding:8px 12px 8px;border:1px dashed var(--rule);border-radius:3px;scroll-margin-top:110px}
+.blk.here{background:var(--israel-tint);border-style:solid}
+.blk h4{font-size:1.1rem;font-weight:500;line-height:1.2;margin:2px 0 0;outline:none}
+.blk-k{margin:0;font-size:13.5px;color:var(--ink-soft)}
+.blk .sc-ref{margin:0 0 3px}
+.blk-n{margin:0 0 2px;font-size:16px;line-height:1.4;color:var(--ink-soft)}
+.blk-go{margin:5px 0 0;font-size:14.5px;font-style:italic;color:var(--ink-soft)}
+.blk-go a,.strand-key a{color:var(--prophet);text-underline-offset:3px}
+.sc-dt{margin:0 0 9px;padding:6px 10px 7px;border-left:3px solid var(--israel);background:var(--paper);font-size:16px;line-height:1.42}
+.sc-dt b{font-weight:600;display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--israel)}
+.road{list-style:none;margin:12px 0 0;padding:0}
+.road li{position:relative;padding:0 0 13px 20px;border-left:2px solid var(--rule);margin-left:7px}
+.road li:last-child{border-left-color:transparent}
+.road li::before{content:"";position:absolute;left:-7px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--judah)}
+.road b{font-weight:600}
+.road cite,.texts cite{font-style:normal;font-size:14.5px;color:var(--ink-soft);margin-left:5px;font-variant-numeric:lining-nums}
+.road .rd-d{display:block;font-size:14.5px;font-style:italic;color:var(--ink-soft)}
+.road .rd-n,.texts .tx-n{display:block;font-size:16px;line-height:1.4}
+.texts{list-style:none;margin:12px 0 0;padding:0}
+.texts li{margin:0 0 12px;padding:1px 0 1px 11px;border-left:3px solid var(--rule)}
+.texts b{font-weight:600}
+.reigns.four{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+.reigns.four .ro{text-align:left}
+@media(min-width:720px){.reigns.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.plan{margin:18px 0 22px}
+.plan svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto}
+.plan figcaption{font-size:15px;line-height:1.45;color:var(--ink-soft);margin-top:8px}
+.plan figcaption b{color:var(--ink);font-weight:600}
+.pl-out{fill:none;stroke:var(--ink-soft);stroke-width:1.5}
+.pl-in{fill:var(--prophet-tint);stroke:var(--prophet);stroke-width:1}
+.pl-tent{fill:var(--paper-2);stroke:var(--ink);stroke-width:1.5}
+.pl-br{fill:var(--israel-tint);stroke:var(--israel);stroke-width:1.5}
+.pl-au{fill:var(--israel);stroke:none}
+.pl-veil{stroke:var(--prophet);stroke-width:2.5}
+.pl-gate{stroke:var(--judah);stroke-width:5}
+.plan text{font-family:inherit;fill:var(--ink)}
+.pl-h{font-size:14px;font-weight:600;letter-spacing:.04em}
+.pl-s{font-size:13px}
+.pl-n{font-size:11.5px;fill:var(--ink-soft) !important;font-style:italic}
+.pl-l{font-size:12px;fill:var(--prophet) !important}
+.pl-c{font-size:10.5px;letter-spacing:.08em;fill:var(--ink-soft) !important}
+.pl-num{font-size:13px;font-weight:600}
+.pl-w{fill:var(--judah-tint);stroke:var(--judah);stroke-width:1}
+.pl-j{stroke:var(--judah);stroke-width:2.5;fill:none}
+.pl-tr{fill:var(--paper-2);stroke:var(--ink-soft);stroke-width:1.2}
+.pl-e{fill:var(--israel-tint);stroke:var(--israel);stroke-width:1.2}
+.pl-dot{fill:var(--prophet);stroke:none}
+.rulers cite{font-style:normal;font-size:14.5px;color:var(--ink-soft);margin:0 5px;font-variant-numeric:lining-nums}
+.rulers li.nj{border-left-color:var(--prophet)}
+.rulers .pn b{font-weight:600}
+.blk-go a,.lead-in a{color:var(--prophet)}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <p class="home-link" id="home-link" hidden><a href="./">Lex et Prophetae</a></p>
+  <h1>Before the Kings</h1>
+  <p class="lede">Joshua, Judges and Ruth: from the crossing of the Jordan to the birth of David’s grandfather. The land is taken and divided, and then for generations held badly, by a people with no king and a short memory. Choose the chapter you’re reading to jump to its place. Tap any name for that person’s whole story.</p>
+  <div class="reigns grid four">
+    <p class="rs"><b>Joshua 1–12</b>The crossing and three campaigns.</p>
+    <p class="rd"><b>Joshua 13–24</b>The land divided; the covenant at Shechem.</p>
+    <p class="rd"><b>Judges</b>Twelve judges, and two stories of what came of having none.</p>
+    <p class="ro"><b>Ruth</b>A Moabite widow in Bethlehem.</p>
+  </div>
+</header>
+
+<div class="bar" id="bar">
+  <div class="wrap">
+    <div class="bar-row">
+      <label for="book">Reading</label>
+      <select id="book" aria-label="Book">
+        <option value="Josh">Joshua</option>
+        <option value="Judg">Judges</option>
+        <option value="Ruth">Ruth</option>
+      </select>
+      <select id="chap" aria-label="Chapter"></select>
+      <button type="button" class="clear" id="clear" hidden>Clear</button>
+    </div>
+    <div class="found" id="found" aria-live="polite"></div>
+  </div>
+</div>
+
+<main>
+  <div class="story">
+    <p class="page-nav">Further down: <a href="#judges">The twelve judges</a>, <a href="#land">The land</a>, <a href="#road">The campaigns</a>, <a href="#texts">Passages to know</a>, <a href="#family">The family</a>, <a href="#cast">The cast</a>, <a href="#threads">Threads</a>, <a href="#names">Same name, different person</a>.</p>
+    <h2 id="scenes">The story in scenes</h2>
+    <p class="lead-in"><b>When.</b> These books give lengths of time and no dates. If the exodus was about 1446 BC, Joshua crossed about 1406 and the judges fill three and a half centuries down to Saul, about 1050. If it was about 1260, the crossing falls near 1220 and the judges, several of them at work in different regions at the same time, fit into under two hundred years. The argument is on the Exodus page under <a href="exodus.html#dd-ramesses">When was the exodus, and how many came out?</a> What came before is on <a href="exodus.html">that page</a>, and what comes after is on <a href="samuel.html">The United Kingdom</a>.</p>
+    <p class="strand-key"><b>Two strands.</b> Nearly every chapter is <span class="tg tg-s">Story</span>, told in the scenes below. Joshua 13–21 is mostly <span class="tg tg-l">Land</span>: borders and lists of towns. Those chapters are summarized in boxes with a dashed edge at the point where they fall, and drawn in <a href="#land">The land</a> further down.</p>
+    <p>Each scene lists who is in it and what passed between them. The verb’s color says what kind of thing it was:</p>
+    <p class="verbs"><span class="t-anoint"><i>blesses, promises or sends</i></span> <span class="t-save"><i>spares or saves</i></span> <span class="t-betray"><i>deceives or wrongs</i></span> <span class="t-kill"><i>kills, or means to</i></span> <span class="t-rebuke"><i>judges, rebukes or curses</i></span></p>
+    <div id="story"></div>
+    <p class="split-next"><b>1 Samuel 1</b>A barren woman prays at Shiloh, and the son she is given will anoint Saul and then David. The story goes on at <a class="xref" href="samuel.html">The United Kingdom</a>.</p>
+  </div>
+
+  <div class="lower">
+    <h2 id="judges">The twelve judges</h2>
+    <p>In the order the book gives them, with the tribe or region, the enemy, and the years. Six have stories and six have a few verses each. Tap a name for the details. The years add up to 410, which is more than the time available on any dating, so some of the judges must have overlapped; the book never claims that each one led all Israel.</p>
+    <ol class="rulers" id="judges-list"></ol>
+
+    <h2 id="land">The land</h2>
+    <p>Joshua 13–21 gives every tribe its ground. The lists are dull to read and were the most important part of the book to the people who kept it, since they were a family’s title to its fields. Judges 1 then records what each tribe failed to take.</p>
+    <figure class="plan">
+      <svg viewBox="0 0 340 452" role="img" aria-labelledby="land-t land-d">
+        <title id="land-t">Schematic of the tribes and their land</title>
+        <desc id="land-d">North at the top. West of the Jordan, from north to south: Dan’s later home, Asher and Naphtali, Zebulun and Issachar, western Manasseh, Ephraim, Dan’s first lot and Benjamin, Judah with Simeon inside it. East of the Jordan, from north to south: eastern Manasseh, Gad, Reuben.</desc>
+        <text class="pl-c" x="170" y="12" text-anchor="middle">NORTH</text>
+        <text class="pl-c" x="12" y="230" text-anchor="middle" transform="rotate(-90 12 230)">THE GREAT SEA</text>
+        <rect class="pl-tr" x="150" y="20" width="75" height="24"/>
+        <text class="pl-n" x="187" y="36" text-anchor="middle">Dan, later</text>
+        <rect class="pl-tr" x="26" y="44" width="84" height="66"/>
+        <text class="pl-s" x="68" y="80" text-anchor="middle">Asher</text>
+        <rect class="pl-tr" x="110" y="44" width="115" height="66"/>
+        <text class="pl-s" x="160" y="72" text-anchor="middle">Naphtali</text>
+        <rect class="pl-tr" x="46" y="110" width="94" height="40"/>
+        <text class="pl-s" x="93" y="134" text-anchor="middle">Zebulun</text>
+        <rect class="pl-tr" x="140" y="110" width="85" height="40"/>
+        <text class="pl-s" x="182" y="134" text-anchor="middle">Issachar</text>
+        <rect class="pl-tr" x="26" y="150" width="199" height="62"/>
+        <text class="pl-s" x="112" y="176" text-anchor="middle">Manasseh</text>
+        <text class="pl-n" x="112" y="191" text-anchor="middle">the western half</text>
+        <rect class="pl-tr" x="36" y="212" width="189" height="50"/>
+        <text class="pl-s" x="112" y="242" text-anchor="middle">Ephraim</text>
+        <rect class="pl-tr" x="26" y="262" width="80" height="36"/>
+        <text class="pl-s" x="66" y="279" text-anchor="middle">Dan</text>
+        <text class="pl-n" x="66" y="292" text-anchor="middle">first lot</text>
+        <rect class="pl-tr" x="106" y="262" width="119" height="36"/>
+        <text class="pl-s" x="170" y="285" text-anchor="middle">Benjamin</text>
+        <rect class="pl-tr" x="36" y="298" width="189" height="118"/>
+        <text class="pl-h" x="92" y="338" text-anchor="middle">JUDAH</text>
+        <rect class="pl-in" x="52" y="364" width="96" height="40"/>
+        <text class="pl-s" x="100" y="389" text-anchor="middle">Simeon</text>
+        <rect class="pl-e" x="250" y="44" width="78" height="106"/>
+        <text class="pl-s" x="289" y="92" text-anchor="middle">Manasseh</text>
+        <text class="pl-n" x="289" y="107" text-anchor="middle">eastern half</text>
+        <rect class="pl-e" x="250" y="150" width="78" height="112"/>
+        <text class="pl-s" x="289" y="210" text-anchor="middle">Gad</text>
+        <rect class="pl-e" x="250" y="262" width="78" height="84"/>
+        <text class="pl-s" x="289" y="308" text-anchor="middle">Reuben</text>
+        <ellipse class="pl-w" cx="237" cy="84" rx="7" ry="13"/>
+        <path class="pl-j" d="M237 97 L237 300"/>
+        <ellipse class="pl-w" cx="237" cy="344" rx="9" ry="44"/>
+        <text class="pl-c" x="237" y="402" text-anchor="middle">DEAD SEA</text>
+        <text class="pl-c" x="244" y="200" text-anchor="middle" transform="rotate(90 244 200)">JORDAN</text>
+        <circle class="pl-dot" cx="206" cy="58" r="4"/><text class="pl-num" x="190" y="63">1</text>
+        <circle class="pl-dot" cx="150" cy="200" r="4"/><text class="pl-num" x="134" y="205">2</text>
+        <circle class="pl-dot" cx="160" cy="226" r="4"/><text class="pl-num" x="168" y="231">3</text>
+        <circle class="pl-dot" cx="214" cy="280" r="4"/><text class="pl-num" x="198" y="285">4</text>
+        <circle class="pl-dot" cx="126" cy="274" r="4"/><text class="pl-num" x="111" y="279">5</text>
+        <circle class="pl-dot" cx="170" cy="310" r="4"/><text class="pl-num" x="178" y="315">6</text>
+        <circle class="pl-dot" cx="170" cy="346" r="4"/><text class="pl-num" x="178" y="351">7</text>
+        <text class="pl-n" x="170" y="440" text-anchor="middle">Levi: no territory; forty-eight towns among the rest</text>
+      </svg>
+      <figcaption>The tribes as Joshua 13–19 places them. This is a diagram of who lies next to whom, and not a map to scale. <b>1</b> Hazor. <b>2</b> Shechem. <b>3</b> Shiloh. <b>4</b> Jericho and Gilgal. <b>5</b> Gibeon. <b>6</b> Bethlehem. <b>7</b> Hebron. The tinted blocks east of the Jordan are the land Moses gave before the crossing.</figcaption>
+    </figure>
+    <ul class="texts" id="tribes-list"></ul>
+
+    <h2 id="road">The campaigns</h2>
+    <p>Joshua’s war in order: the center first, which cuts the land in two, then the south, then the north. Tap a place for its scene.</p>
+    <ol class="road" id="road-list"></ol>
+
+    <h2 id="texts">Passages to know</h2>
+    <p>Twelve passages worth knowing where to find, each with the place it falls in the story.</p>
+    <ul class="texts" id="texts-list"></ul>
+
+    <h2 id="family">The family</h2>
+    <p>Two short lists from the book of Ruth. Tap ▸ to open a branch, and any name for that person’s details.</p>
+    <div id="family-lists"></div>
+
+    <h2 id="cast">The cast</h2>
+    <p>Tap a name for the full record of what they did and what was done to them.</p>
+    <div class="cast" id="cast-list"></div>
+
+    <h2 id="threads">Threads</h2>
+    <p>Patterns that run through the three books and on into Samuel and Kings.</p>
+    <div id="threads-list"></div>
+
+    <h2 id="names">Same name, different person</h2>
+    <p>Names that repeat, people and places with two names, and spellings in the Douay that hide the difference.</p>
+    <div class="clashes" id="clashes"></div>
+
+    <h2>Notes</h2>
+    <div class="notes">
+      <p>Three books. In the Jewish Bible Joshua and Judges open the Former Prophets, one continuous history from the Jordan to the exile that runs on through Samuel and Kings and judges every generation by the standard of Deuteronomy. Jewish tradition named Joshua and Samuel as the authors. Most scholars think the history reached its present form during the exile, from much older material, of which the Song of Deborah is among the oldest. The Church has no teaching on who wrote these books. Ruth stands among the Writings in the Hebrew Bible. The Greek and Latin Bibles put it after Judges, where its first verse sets it, and Christian Bibles keep it there. Whether it was written under the early kings or after the exile is argued.</p>
+      <p>Dates. Solomon began the Temple 480 years after the exodus (1 Kgs 6:1). The years in Judges alone add up to 410, before the desert, Joshua, Eli, Samuel, Saul and David are counted. Either the figure in Kings is a round one, twelve generations of forty years, or the judges overlapped, or both. Outside the Bible, an inscription of the pharaoh Merneptah from about 1208 BC names Israel as a people already in Canaan. The Church has no teaching on the chronology, and nothing on this page depends on it.</p>
+      <p>The ban. Joshua reports the destruction of whole towns at God’s command. The Exodus page argues the question at length under <a href="exodus.html#dd-ban">The war on Midian and the violent texts</a>, with what the Church has said. Two things in these books bear on it and are marked in the scenes: the summaries that say no one was left stand beside chapters showing the same peoples still there, and the first Canaanite the reader meets is spared with her whole family.</p>
+      <p>What is on this page. Every chapter of story, in order. The land lists are summarized and drawn. Twenty-three deep dives are planned, from Rahab to the line of David, and none is written yet. Until they are, the hard passages are flagged in the scenes and not argued.</p>
+      <p>Names and numbers. The Douay-Rheims follows the Latin and spells many names differently: Josue, Hai, Gabaon, Galgal, Silo, Sichem, Aod, Debbora, Gedeon, Jephte, Dalila, Noemi, Booz. Those spellings are in each person’s details. Verse numbers follow the RSV-2CE. The Douay differs in five places, each noted in its chapter line: the ends of Joshua 4, 5 and 21, and of Judges 5 and 21.</p>
+      <p>Quotations follow the Douay-Rheims, with its name forms left as printed inside quotation marks. Where the Douay, which follows the Latin, parts from the Hebrew in a way that matters, the note says what the Hebrew has. The main cases here: Achan’s “scarlet garment,” which in Hebrew is a mantle from Shinar; Ehud, who in Hebrew is hindered in his right hand; Shamgar’s “ploughshare,” an ox goad; and the place the Douay calls “the place of weepers,” which other Bibles leave as Bochim.</p>
+    </div>
+  </div>
+</main>
+
+<div class="sheet" id="sheet" role="dialog" aria-labelledby="sh-title" inert>
+  <div class="sheet-inner">
+    <button type="button" class="close" id="close" aria-label="Close details">×</button>
+    <div id="sheet-body"></div>
+  </div>
+</div>
+<script>
+(function(){
+const R=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const SP=[
+// ---- Joshua's generation (c:3)
+{id:'joshua',name:'Joshua',c:3,dates:'died at 110',role:'Son of Nun, of Ephraim; Moses’s minister and successor',dy:'Josue',nn:'Born Hoshea; Moses renamed him (Num 13:16). The name means the Lord is salvation, and in Greek it is Iesous, Jesus',sum:'He fought Amalek while Moses prayed, waited on the mountain while Moses was in the cloud, and was one of the two spies who said the land could be taken. His earlier life is on the [[xp:joshua|Exodus page]]. Here he takes Israel over the Jordan, fights three campaigns, and divides the land by lot. He is a soldier and not a prophet: God speaks to him seldom after chapter 1, and he is told to keep the book of the Law in his mouth. His two mistakes are both failures to ask, at Ai and with the Gibeonites. He ends at Shechem, making the people choose. “Israel served the Lord all the days of Josue” (24:31), which is the last time the book of Judges can say so.',refs:'Josh 1–24; Judg 2:6–9; Sir 46:1–8',ch:{Josh:R(1,24),Judg:[1,2]}},
+{id:'caleb',name:'Caleb',c:3,dates:'85 at the division of the land',role:'Son of Jephunneh the Kenizzite; the other faithful spy',dy:'Caleb; his father is Jephone',sum:'Forty-five years after he told Israel the giants could be beaten, he asks Joshua for the hill country where they live: “Give me therefore this mountain” (14:12). He takes Hebron and drives out the three sons of Anak, and offers his daughter to whoever takes the next town. He is called a Kenizzite, a clan that Genesis counts among the peoples of Canaan and Edom, and yet he is a chief of Judah. The first great inheritance in the land goes to a man grafted in. His part in the story of the spies is on the [[xp:caleb|Exodus page]].',refs:'Josh 14:6–15; 15:13–19; Judg 1:9–20',ch:{Josh:[14,15],Judg:[1]}},
+{id:'achsah',name:'Achsah',c:3,role:'Caleb’s daughter; wife of Othniel',dy:'Axa',sum:'Promised to the man who takes Kiriath-sepher, she is won by Othniel. Then she gets off her donkey and asks her father for more: he has given her dry land, and she wants springs with it. He gives her the upper and the lower springs. The story is told twice, word for word. She is the first woman in Judges, and she asks for what she needs and gets it. The book’s later women are not so fortunate.',refs:'Josh 15:16–19; Judg 1:12–15',ch:{Josh:[15],Judg:[1]}},
+{id:'eleazar',name:'Eleazar',c:3,role:'Son of Aaron; high priest',sum:'He stands beside Joshua whenever the lot is cast, and his name comes first (Josh 14:1; 19:51). The land is given at the door of the tent at Shiloh, by the priest, before the Lord. His death closes the book of Joshua, three verses after Joshua’s own. His earlier life is on the [[xp:eleazar|Exodus page]].',refs:'Josh 14:1; 17:4; 19:51; 21:1; 24:33',ch:{Josh:[14,17,19,21,24]}},
+{id:'phinehas',name:'Phinehas',c:3,role:'Son of Eleazar; high priest after him',dy:'Phinees',sum:'The man of the spear at Baal-peor (see [[x:spear|Baal-peor and the zeal of Phinehas]]) is sent to the eastern tribes when they build an altar by the Jordan, and this time he listens first and no one dies. He appears once more, standing before the ark at Bethel during the war on Benjamin (Judg 20:28). That notice places the last story in Judges within a generation or so of Joshua, which shows that the book’s final chapters are not in order of time.',refs:'Josh 22:13–34; 24:33; Judg 20:27–28',ch:{Josh:[22,24],Judg:[20]}},
+{id:'rahab',name:'Rahab',c:3,role:'A harlot of Jericho who hid the spies',sum:'Her house is on the city wall. She hides Joshua’s two spies under the flax on her roof, sends the king’s men the wrong way, and tells the spies what Jericho believes: “the Lord your God he is God in heaven above, and in the earth beneath” (2:11). It is the fullest confession of faith in the book, and it comes from a Canaanite. She ties a scarlet cord in her window, and she and her father’s house are brought out alive. Matthew names her as the mother of Boaz (Mt 1:5). Hebrews praises her faith and James her works (Heb 11:31; Jas 2:25).',refs:'Josh 2; 6:17, 22–25; Mt 1:5',ch:{Josh:[2,6]}},
+{id:'achan',name:'Achan',c:3,role:'A man of Judah who took from the spoil of Jericho',sum:'Everything in Jericho was under the ban, devoted to God. Achan takes a fine mantle, two hundred shekels of silver and a bar of gold, and buries them under his tent. Israel loses its next battle and thirty-six men. The lot finds him: tribe, clan, household, man. He confesses, “I coveted them, and I took them away” (7:21), and is stoned in the valley of Achor with all that he has. The Douay calls the mantle a “scarlet garment”; the Hebrew says it came from Shinar, which is Babylonia. Chronicles spells his name Achar, the troubler (1 Chr 2:7).',refs:'Josh 7; 22:20',ch:{Josh:[7,22]}},
+{id:'commander',name:'The commander of the Lord’s army',short:'The commander',c:3,role:'A man with a drawn sword, met outside Jericho',dy:'“prince of the host of the Lord”',sum:'Joshua asks whose side he is on and is told, “No” (5:14). He has come as commander of the army of the Lord, and Joshua falls on his face and is told to take off his sandals, as Moses was at the bush. An angel in Scripture refuses worship (Rev 22:8–9), and this one receives it, which is why many of the Fathers took him for the Son of God before the Incarnation, and others for Michael. In the Douay the scene runs to 5:16.',refs:'Josh 5:13–15',ch:{Josh:[5]}},
+// ---- The judges (c:1)
+{id:'othniel',name:'Othniel',c:1,dates:'forty years of rest',role:'The first judge; of Judah, kin to Caleb',dy:'Othoniel',sum:'He wins Caleb’s daughter by taking Kiriath-sepher, and later frees Israel from Cushan-rishathaim after eight years. His notice is five verses long and has every part of the pattern in order and nothing else: Israel sins, is sold, cries out, is given a deliverer on whom the Spirit comes, and has rest. He is the model against which the others are measured. Each one after him adds something that should not be there.',refs:'Josh 15:16–17; Judg 1:12–13; 3:7–11',ch:{Josh:[15],Judg:[1,3]}},
+{id:'ehud',name:'Ehud',c:1,dates:'eighty years of rest',role:'A left-handed Benjaminite; the second judge',dy:'Aod',sum:'Israel has paid tribute to Eglon of Moab for eighteen years. Ehud carries it, with a short sword strapped to his right thigh where no guard will look. He asks for a private word, kills the king in his upper room, locks the doors and walks out. Then he holds the fords of the Jordan against the Moabite garrison. The Douay says he “used the left hand as well as the right”; the Hebrew says he was hindered in his right hand. Benjamin means son of the right hand.',refs:'Judg 3:12–30',ch:{Judg:[3]}},
+{id:'shamgar',name:'Shamgar',c:1,role:'Son of Anath; the third judge',dy:'Samgar',sum:'One verse: he killed six hundred Philistines with an ox goad, “and he also defended Israel” (3:31). The Douay has a ploughshare. His name is not Hebrew, and Anath is the name of a Canaanite goddess of war, so he may not have been an Israelite at all. Deborah’s song remembers his days as a time when the roads were empty (5:6).',refs:'Judg 3:31; 5:6',ch:{Judg:[3,5]}},
+{id:'deborah',name:'Deborah',c:1,dates:'forty years of rest',role:'Prophetess and judge, in the hill country of Ephraim',dy:'Debbora',sum:'The only judge who is shown judging: she sits under a palm tree and Israel comes to her for decisions. She is also the only one called a prophet. She summons Barak in the Lord’s name, goes with him when he will not go alone, and tells him the glory will go to a woman. Her song in chapter 5 is among the oldest poetry in the Bible. It calls her a mother in Israel.',refs:'Judg 4–5',ch:{Judg:[4,5]}},
+{id:'barak',name:'Barak',c:1,role:'Son of Abinoam, of Kedesh in Naphtali; Deborah’s general',dy:'Barac',sum:'He gathers ten thousand men of Naphtali and Zebulun on Mount Tabor and breaks Sisera’s nine hundred iron chariots at the river Kishon, where a storm seems to have turned the plain to mud. He would not go without Deborah, and so the enemy general falls to a woman’s hand and not to his. Hebrews lists him among those who conquered through faith (Heb 11:32).',refs:'Judg 4–5; Heb 11:32',ch:{Judg:[4,5]}},
+{id:'jael',name:'Jael',c:1,role:'Wife of Heber the Kenite',dy:'Jahel',sum:'Her husband’s clan is at peace with Jabin. Sisera, running from the battle on foot, comes to her tent. She gives him milk, covers him, and when he is asleep drives a tent peg through his temple. Deborah’s song calls her “Blessed among women” (5:24). She breaks the law of hospitality to keep faith with Israel, and the book does not explain how to weigh that. The Kenites were the family of Moses’s father-in-law.',refs:'Judg 4:11, 17–22; 5:24–27',ch:{Judg:[4,5]}},
+{id:'gideon',name:'Gideon',c:1,dates:'forty years of rest',role:'Son of Joash, of Manasseh; the fifth judge',aka:'Jerubbaal',dy:'Gedeon; Jerobaal',sum:'Found threshing wheat in a winepress to hide it from Midian, he is greeted as a mighty man of valor and answers with a complaint. He asks for a sign and then two more. He pulls down his father’s altar of Baal by night, and beats Midian with three hundred men, trumpets and torches, because God has sent the rest of his thirty-two thousand home. Then the story turns. He takes savage revenge on two Israelite towns, refuses the crown in words, and makes a golden ephod that becomes an idol. He has seventy sons and names one of them Abimelech, my father is king.',refs:'Judg 6–8; Heb 11:32',ch:{Judg:[6,7,8]}},
+{id:'abimelech',name:'Abimelech',c:1,dates:'ruled three years',role:'Gideon’s son by a concubine of Shechem; a king, and no judge',sum:'With silver from the temple of Baal-berith he hires men and kills his seventy brothers on one stone. Shechem crowns him. Three years later Shechem turns on him, and he destroys the city and sows it with salt. At Thebez a woman drops a millstone on his head from a tower, and he has his armor-bearer finish him so that no one can say a woman killed him. They said it anyway (2 Sam 11:21). He delivers Israel from no one. He is the oppressor in his own story.',refs:'Judg 8:31; 9',ch:{Judg:[8,9]}},
+{id:'tola',name:'Tola and Jair',c:1,dates:'23 and 22 years',role:'Two judges named in five verses',dy:'Thola',sum:'Tola son of Puah, of Issachar, “arose” after Abimelech and judged from Shamir in Ephraim. Jair of Gilead had thirty sons who rode thirty donkeys and held thirty towns. No enemy is named for either, and nothing is said of what they did. The detail about the donkeys is a sign of wealth and of something like a dynasty.',refs:'Judg 10:1–5',ch:{Judg:[10]}},
+{id:'jephthah',name:'Jephthah',c:1,dates:'judged six years',role:'A Gileadite, son of a harlot; the eighth judge',dy:'Jephte',sum:'Driven out by his brothers, he becomes the head of a band of outlaws in the land of Tob. When Ammon attacks, the elders who let him be thrown out come to hire him back, and he bargains for the headship of Gilead. He argues Israel’s title to the land from history before he fights for it. Then he vows to offer whatever comes out of his door, and what comes out is his only child. He ends by killing forty-two thousand men of Ephraim at the fords of the Jordan. Hebrews names him among the faithful (Heb 11:32).',refs:'Judg 10:6–12:7; Heb 11:32',ch:{Judg:[10,11,12]}},
+{id:'ibzan',name:'Ibzan, Elon and Abdon',c:1,dates:'7, 10 and 8 years',role:'Three judges named in eight verses',dy:'Abesan, Ahialon, Abdon',sum:'Ibzan of Bethlehem had thirty sons and thirty daughters and married all sixty outside his clan. Elon was a Zebulunite. Abdon of Pirathon had forty sons and thirty grandsons on seventy donkeys. They are set right after Jephthah, who had one child and lost her.',refs:'Judg 12:8–15',ch:{Judg:[12]}},
+{id:'samson',name:'Samson',c:1,dates:'judged twenty years',role:'A Danite of Zorah; a Nazirite from the womb; the last judge',sum:'His birth is announced by an angel to a barren woman, and he is to drink no wine, touch nothing dead and never cut his hair. He breaks the first two rules on his own and gives away the third. He leads no army. Every one of his fights is a private quarrel, usually over a woman, and God uses each of them against the Philistines. The Spirit rushes on him four times. He kills a lion, thirty men at Ashkelon, a thousand with a jawbone, and at the end, blind and chained, three thousand in the temple of Dagon, and himself with them. Of him alone it is said that he would only “begin” to deliver Israel (13:5).',refs:'Judg 13–16; Heb 11:32',ch:{Judg:[13,14,15,16]}},
+// ---- Israel in the days of the judges (c:0)
+{id:'joash',name:'Joash',c:0,role:'Gideon’s father, of Ophrah',dy:'Joas',sum:'He owns the altar of Baal that his son tears down. When the town comes for Gideon, Joash asks whether Baal needs men to fight for him: “if he be a god, let him revenge himself” (6:31). It is the argument Elijah will make on Carmel.',refs:'Judg 6:11, 25–32',ch:{Judg:[6]}},
+{id:'jotham',name:'Jotham',c:0,role:'Gideon’s youngest son; the one who escaped',dy:'Joatham',sum:'He stands on Mount Gerizim above Shechem and tells the first parable in the Bible. The trees want a king. The olive, the fig and the vine are too busy being useful, and only the bramble accepts. He curses Abimelech and Shechem to destroy each other and runs. Three years later they do.',refs:'Judg 9:5–21, 57',ch:{Judg:[9]}},
+{id:'daughter',name:'Jephthah’s daughter',c:0,role:'His only child; never named',sum:'She comes out to meet him with timbrels and dances, as Miriam met Moses after the sea. Told of the vow, she tells him to keep it and asks two months on the mountains to mourn that she will die unmarried. Her father “did to her as he had vowed” (11:39). The daughters of Israel kept four days a year in her memory. Whether she was killed or given to lifelong service has been argued since the Middle Ages, and the older tradition, Jewish and Christian, says killed.',refs:'Judg 11:34–40',ch:{Judg:[11]}},
+{id:'manoah',name:'Manoah and his wife',c:0,role:'Samson’s parents, Danites of Zorah',dy:'Manue',sum:'The angel comes to the wife, twice, and she is never named. She understands at once. Manoah asks for a second visit, asks what to do, asks the angel’s name, and when the angel goes up in the flame of the altar he is sure they will die. His wife points out that God would hardly have accepted the offering and told them all this if he meant to kill them. The angel’s name is “wonderful” (13:18).',refs:'Judg 13; 14:1–10; 16:31',ch:{Judg:[13,14]}},
+{id:'delilah',name:'Delilah',c:0,role:'A woman of the valley of Sorek whom Samson loved',dy:'Dalila',sum:'The text does not say she was a Philistine, a harlot or his wife. It says he loved her, the only woman of whom that is said, and that the five Philistine lords offered her eleven hundred pieces of silver each. She asks him four times where his strength lies, in so many words, and he tells her lies three times and then the truth. She has him shaved while he sleeps on her knees.',refs:'Judg 16:4–21',ch:{Judg:[16]}},
+{id:'micah',name:'Micah',c:0,role:'A man of the hill country of Ephraim with a shrine of his own',dy:'Michas',sum:'He steals eleven hundred pieces of silver from his mother, gives it back when she curses the thief, and she has part of it made into an idol for the Lord. He sets up a shrine with an ephod and household gods, ordains his son, and then hires a passing Levite and concludes that God must now prosper him. The tribe of Dan carries off his idol and his priest together. His name means who is like the Lord.',refs:'Judg 17–18',ch:{Judg:[17,18]}},
+{id:'jonathanlev',name:'Jonathan the Levite',short:'Micah’s Levite',c:0,role:'A young Levite from Bethlehem; Micah’s priest, then Dan’s',sum:'He is looking for a place, and takes ten pieces of silver a year and a suit of clothes. When six hundred armed Danites offer him a tribe in place of a household, he agrees at once and goes with the idol. Only at the end is he named: Jonathan, son of Gershom, son of Moses (18:30). The grandson of the lawgiver founds the idolatrous priesthood of Dan. Jewish scribes wrote a small raised letter into the name to make it read Manasseh, and many English Bibles used to follow them. The Douay has Moses.',refs:'Judg 17:7–13; 18:3–6, 14–31',ch:{Judg:[17,18]}},
+{id:'levite',name:'The Levite of Ephraim',short:'The Levite',c:0,role:'A Levite whose concubine is killed at Gibeah',sum:'He goes to Bethlehem to bring back a concubine who has left him, lets her father delay him five days, and sets out late. He will not stop in Jebus because it is a foreign town, and goes on to Gibeah of Benjamin. When the mob surrounds the house he puts her out to them. In the morning he finds her on the threshold and says, “Arise, and let us be going.” He cuts her body into twelve pieces to rouse the tribes, and in telling them what happened he leaves out his own part.',refs:'Judg 19–20',ch:{Judg:[19,20]}},
+{id:'concubine',name:'The Levite’s concubine',short:'The concubine',c:0,role:'A woman of Bethlehem; never named',sum:'She leaves the Levite and goes home to her father. She is fetched back, given to the men of Gibeah by the man who came for her, abused through the night, and dies with her hands on the threshold of the house where he is sleeping. No one in the story speaks to her, and she says nothing. The whole nation goes to war over her and no one mourns her.',refs:'Judg 19',ch:{Judg:[19]}},
+// ---- Ruth's Bethlehem (c:2)
+{id:'naomi',name:'Naomi',c:2,role:'Widow of Elimelech of Bethlehem; Ruth’s mother-in-law',dy:'Noemi',sum:'She leaves Bethlehem in a famine with a husband and two sons and comes back ten years later with a foreign daughter-in-law and nothing else. “I went out full, and the Lord hath brought me back empty” (1:21). She asks to be called Mara, bitter. The book is as much hers as Ruth’s. It is her emptiness that is filled, and at the end the women of the town say that a son has been born to Naomi.',refs:'Ruth 1–4',ch:{Ruth:[1,2,3,4]}},
+{id:'ruth',name:'Ruth',c:2,role:'A Moabite widow; wife of Boaz; great-grandmother of David',sum:'She is free to go home and she refuses: “Thy people shall be my people, and thy God my God” (1:16). She gleans behind the reapers, as the Law allows the poor and the stranger, and comes by chance to the field of a kinsman. On Naomi’s instruction she goes to him at night on the threshing floor and asks him to do a kinsman’s part. The Law says no Moabite may enter the assembly of the Lord to the tenth generation (Deut 23:3). The book calls her “the Moabitess” to the end and makes her an ancestor of the king. Matthew names her in the genealogy of Christ (Mt 1:5).',refs:'Ruth 1–4; Mt 1:5',ch:{Ruth:[1,2,3,4]}},
+{id:'boaz',name:'Boaz',c:2,role:'A landowner of Bethlehem; kinsman of Elimelech',dy:'Booz',sum:'He greets his reapers with a blessing and they bless him back. He notices the stranger, tells his men not to touch her, and has them drop grain on purpose. Woken at midnight with a woman at his feet, he praises her and promises to settle the matter by morning. At the gate he outmaneuvers a nearer kinsman in front of ten elders. He does more than the Law requires at every step. Matthew says his mother was Rahab (Mt 1:5).',refs:'Ruth 2–4; Mt 1:5',ch:{Ruth:[2,3,4]}},
+{id:'orpah',name:'Orpah',c:2,role:'Naomi’s other daughter-in-law',dy:'Orpha',sum:'She weeps, kisses Naomi and goes home to Moab, as Naomi told her to. Nothing in the story blames her. She does the sensible thing, and that is the measure of what Ruth does.',refs:'Ruth 1:4–14',ch:{Ruth:[1]}},
+{id:'elimelech',name:'Elimelech',c:2,role:'Naomi’s husband; an Ephrathite of Bethlehem',sum:'He takes his family to Moab to escape a famine in the town whose name means house of bread, and dies there. His sons Mahlon and Chilion marry Moabite women and die childless ten years later. His name means my God is king. His field in Bethlehem is what the kinsman must redeem.',refs:'Ruth 1:1–5; 4:3, 9',ch:{Ruth:[1,4]}},
+{id:'obed',name:'Obed',c:2,role:'Son of Boaz and Ruth; father of Jesse',sum:'The neighbor women name him, which happens nowhere else in the Old Testament, and Naomi takes him on her lap. Obed “is the father of Isai, the father of David” (4:17). Isai is the Douay’s spelling of Jesse.',refs:'Ruth 4:13–22; Mt 1:5',ch:{Ruth:[4]}},
+// ---- The nations (c:4)
+{id:'gibeonites',name:'The Gibeonites',c:4,role:'Hivites of four towns north-west of Jerusalem',dy:'Gabaonites',sum:'They hear what happened to Jericho and Ai and send envoys dressed as travelers from far away, with worn sandals, cracked wineskins and moldy bread. Israel tastes the bread and swears peace without asking the Lord. Three days later the truth comes out, and the oath stands. They are made woodcutters and water carriers for the altar. Joshua marches all night to rescue them when five kings attack. Centuries later Saul breaks the oath, and David’s kingdom pays for it, as [[s:rizpah|Rizpah’s vigil]] tells.',refs:'Josh 9; 10:1–10; 2 Sam 21:1–14',ch:{Josh:[9,10]}},
+{id:'adonizedek',name:'Adoni-zedek',c:4,role:'King of Jerusalem; leader of the five kings',dy:'Adonisedec',sum:'He brings Hebron, Jarmuth, Lachish and Eglon against Gibeon for making peace. Joshua routs them, hailstones kill more than the sword, and the sun stands still. The five kings are found in a cave at Makkedah. Joshua has his captains put their feet on the kings’ necks, kills them, and hangs them on five trees until evening. His name, my lord is righteousness, is built like Melchizedek’s, and it is the first time Jerusalem is named in the Bible.',refs:'Josh 10',ch:{Josh:[10]}},
+{id:'jabin',name:'Jabin of Hazor',c:4,role:'King of Hazor; the name of two kings, or of a dynasty',sum:'In Joshua 11 Jabin leads the kings of the north to the waters of Merom with horses and chariots “as the sand.” Joshua hamstrings the horses, burns the chariots, and burns Hazor, the one city on a mound that he burns. In Judges 4 a Jabin reigns in Hazor again and has oppressed Israel for twenty years. Hazor was the largest city in Canaan, and its ruins show a great burning in the thirteenth century BC.',refs:'Josh 11:1–15; Judg 4:1–3, 23–24',ch:{Josh:[11],Judg:[4]}},
+{id:'adonibezek',name:'Adoni-bezek',c:4,role:'A Canaanite king taken by Judah',dy:'Adonibezec',sum:'Judah cuts off his thumbs and great toes. He says he did the same to seventy kings who ate scraps under his table: “as I have done, so hath God requited me” (Judg 1:7). The first enemy in Judges states the book’s rule of justice in his own words. The seventy kings come back as Gideon’s seventy sons.',refs:'Judg 1:4–7',ch:{Judg:[1]}},
+{id:'eglon',name:'Eglon',c:4,role:'King of Moab; held Jericho for eighteen years',sum:'With Ammon and Amalek he takes the city of palm trees and makes Israel pay tribute. He is a very fat man, and the story does not spare him: the blade goes in after the hilt, and his servants wait outside the locked door, assuming he is relieving himself. His name sounds like the Hebrew for a calf. Moab’s origin is told on the Genesis page under [[g:lotline|Lot’s daughters: Moab and Ammon]].',refs:'Judg 3:12–25',ch:{Judg:[3]}},
+{id:'sisera',name:'Sisera',c:4,role:'Commander of Jabin’s army, with nine hundred iron chariots',dy:'Sisara',sum:'He lives at Harosheth and has crushed the northern tribes for twenty years. His chariots are useless at the flooded Kishon, and he runs on foot to the tent of an ally’s wife. Deborah’s song ends with his mother at the lattice, wondering why he is late and telling herself he is dividing the captured girls.',refs:'Judg 4–5',ch:{Judg:[4,5]}},
+{id:'zebah',name:'The chiefs of Midian',c:4,role:'Oreb and Zeeb, the princes; Zebah and Zalmunna, the kings',dy:'Zebee and Salmana',sum:'For seven years Midian and Amalek have come up at harvest on camels and stripped the land. Ephraim kills Oreb and Zeeb, the raven and the wolf, at the Jordan. Gideon runs down the two kings far to the east and learns that they killed his own brothers at Tabor. He tells his young son to kill them, the boy is afraid, and Gideon does it himself. Midian is the people of Moses’s wife, and Genesis traces them to Abraham, as [[g:eastward|Abraham’s other sons]] shows.',refs:'Judg 6:1–6; 7:25; 8:4–21',ch:{Judg:[6,7,8]}}
+];
+const FP=[
+{id:'perez',name:'Perez',c:9,role:'Son of Judah and Tamar',dy:'Phares',sum:'The line of David begins with another foreign woman, another dead husband and another kinsman who had to be made to do his duty. The elders at the gate say so: may your house be like the house of Perez, “whom Thamar bore unto Juda” (Ruth 4:12). That story is on the Genesis page under [[g:signet|Judah and Tamar]].',refs:'Gen 38:27–30; Ruth 4:12, 18',ch:{Ruth:[4]}},
+{id:'nahshon',name:'Nahshon',c:9,role:'Chief of Judah in the wilderness',dy:'Nahasson',sum:'He led the camp of Judah on the east side of the tabernacle and brought the first offering at its dedication (Num 2:3; 7:12). His sister Elisheba married Aaron.',refs:'Num 1:7; 2:3; Ruth 4:20',ch:{Ruth:[4]}},
+{id:'salmon',name:'Salmon',c:9,role:'Father of Boaz',sum:'Matthew says that Salmon begot Boaz “of Rahab” (Mt 1:5). The Old Testament does not mention the marriage. Five generations from Nahshon to David are too few for the years between the exodus and the kingdom, so the list has been shortened to ten names, as such lists often are.',refs:'Ruth 4:20–21; Mt 1:4–5',ch:{Ruth:[4]}},
+{id:'jesse',name:'Jesse',c:9,role:'Son of Obed; father of David',dy:'Isai',sum:'A man of Bethlehem with eight sons, the youngest of whom keeps the sheep.',refs:'Ruth 4:17, 22; 1 Sam 16',ch:{Ruth:[4]}},
+{id:'david',name:'David',c:9,role:'King of Israel',sum:'The last word of the book of Ruth. His story is on the [[sp:david|United Kingdom page]]. When he is on the run from Saul he sends his parents to the king of Moab for safety (1 Sam 22:3–4).',refs:'Ruth 4:17, 22',ch:{Ruth:[4]}},
+{id:'mahlon',name:'Mahlon and Chilion',c:9,role:'Sons of Elimelech and Naomi',dy:'Mahalon and Chelion',sum:'Their names sound like sickness and wasting. They marry Moabite women and die childless. Mahlon was Ruth’s husband (4:10).',refs:'Ruth 1:2–5; 4:9–10',ch:{Ruth:[1,4]}}
+];
+const FAM=[
+{id:'davidline',t:'From Judah to David',n:'The book of Ruth ends with ten names (4:18–22), and they are the reason the book was kept. The list runs from [[gp:judah|Judah]]’s son to the king, and Matthew copies it into the genealogy of Christ and adds the mothers (Mt 1:3–6). Three of the women he names are in this line, and none of the three is an Israelite: Tamar, Rahab and Ruth.',tree:[
+{p:'perez',g:'1',n:'Son of Judah by Tamar.'},
+{m:'2–4. Hezron, Ram, Amminadab. The Douay has Esron, Aram and Aminadab.'},
+{p:'nahshon',g:'5',n:'Chief of Judah at Sinai.'},
+{p:'salmon',g:'6',n:'Married Rahab, according to Matthew.'},
+{p:'boaz',g:'7',pr:1,n:'Married Ruth the Moabite.'},
+{p:'obed',g:'8',n:'Laid in Naomi’s lap.'},
+{p:'jesse',g:'9',n:'Of Bethlehem.'},
+{p:'david',g:'10',pr:1,n:'The king.'}
+]},
+{id:'naomis',t:'The house of Elimelech',n:'The family whose name is about to die out when the book of Ruth begins.',tree:[
+{p:'elimelech',o:1,n:'Dies in Moab.',k:[{p:'naomi',n:'His wife. Returns alone.'},{p:'mahlon',n:'Their sons. Both die childless in Moab.',k:[{p:'ruth',n:'Mahlon’s widow.'},{p:'orpah',n:'Chilion’s widow.'}]}]}
+]}
+];
+const ACTS=[
+{t:'Crossing and conquest',n:'Joshua 1–12. Moses is dead and the Jordan is in flood. Israel crosses on dry ground, takes Jericho without a siege, loses at Ai and learns why, is tricked into a treaty, and then fights two short campaigns, one in the south and one in the north. The book says this took “a long time” (11:18). It tells it in twelve chapters.'},
+{t:'The land divided',n:'Joshua 13–22. The fighting stops and the lists begin. Nine chapters of borders and town names are the point of the book: every tribe and clan is given a named piece of ground, by lot, before the Lord. This page keeps the stories that are set among the lists and summarizes the lists themselves in boxes, with a drawing further down.'},
+{t:'Joshua’s farewell',n:'Joshua 23–24. Two speeches, years later. In the first he warns the leaders. In the second, at Shechem, he tells the whole story from Abraham on and makes the people choose whom they will serve.'},
+{t:'The judges',n:'Judges 1–16. The generation that knew Joshua dies, and the next one does not know the Lord. The same thing happens again and again: Israel turns to the gods of the land, is handed to an enemy, cries out, and is given a deliverer. Each deliverer is a little worse than the one before, and the rest he wins is a little shorter. A strip of all twelve is further down.'},
+{t:'No king in Israel',n:'Judges 17–21. Two stories with no judge and no foreign enemy in them. A private shrine becomes a tribe’s idol, and a rape at Gibeah becomes a civil war that nearly wipes out Benjamin. Both belong early in the period by their own dates. They are set at the end to show where the road leads.'},
+{t:'Ruth',n:'Four chapters set “in the days of one of the judges,” with no battle and no villain. A widow from Moab follows her mother-in-law to Bethlehem, gleans in a kinsman’s field, and becomes the great-grandmother of David.'}
+];
+const SCENES=[
+// ---- Act 0
+{id:'commission',act:0,t:'Be strong',r:'Joshua 1',d:'the plains of Moab',ch:{Josh:[1]},who:['joshua'],n:'The book opens with a death and an order: “Moses my servant is dead: arise, and pass over this Jordan” (1:2). Joshua is told three times to take courage. What he is given to make that possible is a promise and a book. “As I have been with Moses, so will I be with thee” (1:5), and the book of the Law is not to leave his mouth. He is a general whose first standing order is to read. The two and a half tribes who already have land east of the river promise to cross and fight with the rest.'},
+{id:'rahab',act:0,t:'The spies and Rahab',r:'Joshua 2',d:'Jericho',ch:{Josh:[2]},who:['joshua','rahab'],n:'Forty years earlier twelve spies went in and ten came back afraid. This time two go, and they get no further than a house on the wall of the first city. The woman who keeps it has heard about the sea and about Sihon and Og, and she has drawn the conclusion her own king has not. She hides the men, lies to the king’s officers, and bargains for her family’s lives. The spies’ whole report to Joshua is what she told them.'},
+{id:'jordan',act:0,t:'The Jordan crossed',r:'Joshua 3–4',d:'the Jordan, opposite Jericho',ch:{Josh:[3,4]},who:['joshua'],n:'The river is in spring flood. The priests carry the ark ahead of the people by two thousand cubits, and when their feet touch the water it stops, piling up far upstream at a town called Adam. The priests stand in the riverbed with the ark until everyone is over. Twelve men carry twelve stones out of the river and set them up at Gilgal, so that children will ask. The book says outright what the crossing is: the sea, done again for those who were not there (4:23).'},
+{id:'gilgal',act:0,t:'Gilgal',r:'Joshua 5',d:'Gilgal, east of Jericho',ch:{Josh:[5]},who:['joshua','commander'],n:'Before any fighting, three things happen in enemy country. The men born in the desert are circumcised, which leaves the army helpless for days. The Passover is kept, forty years to the day after the first. And the next morning the manna stops, because they are eating the grain of the land. Then Joshua, alone near Jericho, meets a man with a drawn sword. In the Douay this chapter has sixteen verses, and the meeting ends at 5:16.'},
+{id:'jericho',act:0,t:'Jericho',r:'Joshua 6',d:'Jericho',ch:{Josh:[6]},who:['joshua','rahab'],n:'The oldest city in the land is taken by a procession. Armed men, seven priests with rams’ horns, and the ark go around it once a day for six days in silence, and seven times on the seventh. Then the horns sound, the people shout, and the wall falls. Everything in the city is put under the ban: nothing is to be kept, and every living thing is killed, except Rahab and all who are in her house. Joshua lays a curse on anyone who rebuilds it. The ban is one of the hardest things in the Bible, and the Exodus page argues it out under [[x:ban|The war on Midian and the violent texts]].'},
+{id:'achan',act:0,t:'Achan and Ai',r:'Joshua 7:1–8:29',d:'Ai; the valley of Achor',ch:{Josh:[7,8]},who:['joshua','achan'],n:'Jericho fell without a fight, so Joshua sends only three thousand men against the small town of Ai, and does not ask the Lord first. They are routed. Joshua tears his clothes and blames God, and is told to get up: Israel has sinned. One man has taken from the devoted things, and the whole people is treated as guilty until he is found. After that Ai is taken by an ambush, and this time Israel may keep the spoil.'},
+{id:'ebal',act:0,t:'The altar on Mount Ebal',r:'Joshua 8:30–35',d:'Ebal and Gerizim, at Shechem',ch:{Josh:[8]},who:['joshua'],n:'In the middle of a war Joshua marches the whole people some twenty miles north to do what Moses commanded in Deuteronomy 27. He builds an altar of uncut stones, writes the Law on stone, sets half the tribes on one mountain and half on the other, and reads out the blessings and the curses, to “the women and children and strangers” as well (8:35). The place is Shechem, where Abraham built his first altar in the land. No battle for it is recorded.'},
+{id:'gibeon',act:0,t:'The Gibeonites',r:'Joshua 9',d:'Gilgal; Gibeon',ch:{Josh:[9]},who:['joshua','gibeonites'],n:'The kings of Canaan combine to fight. One group of towns chooses another course and sends envoys with stale bread and patched sandals, claiming to come from a far country. The Law allowed peace with distant cities and none with the cities of the land (Deut 20:10–18), and the Gibeonites seem to know it. Israel’s leaders examine the bread “and consulted not the mouth of the Lord” (9:14). The oath, once sworn, is kept, although it was obtained by a lie.'},
+{id:'south',act:0,t:'The long day, and the south',r:'Joshua 10',d:'Gibeon, Aijalon, Makkedah, and the southern cities',ch:{Josh:[10]},who:['joshua','adonizedek','gibeonites'],n:'Five kings attack Gibeon for changing sides, and Gibeon calls on its new ally. Joshua marches all night from Gilgal and falls on them at dawn. Hailstones kill more than the sword does. Then Joshua speaks to the sun and the moon, and the book quotes an older poem for what happened. The five kings are taken from a cave and killed. A fast campaign follows through Libnah, Lachish, Eglon, Hebron and Debir, and the summary says he left none remaining. Judges 1 will show most of these places still to be taken.'},
+{id:'north',act:0,t:'Hazor and the north',r:'Joshua 11–12',d:'the waters of Merom; Hazor',ch:{Josh:[11,12]},who:['joshua','jabin','caleb'],n:'The king of Hazor gathers the north with chariots. Joshua surprises them at the waters of Merom, lames the horses and burns the chariots, since Israel is not to build a chariot army of its own. Hazor alone is burned. The Anakim, the giants who frightened the spies, are cut off from the hill country and survive only in Gaza, Gath and Ashdod. Chapter 12 is a list of thirty-one kings, each followed by the word “one.” “And the land rested from wars” (11:23).'},
+// ---- Act 1
+{id:'remains',act:1,t:'The land that remains',r:'Joshua 13:1–7',d:'Gilgal',ch:{Josh:[13]},who:['joshua'],n:'The second half of the book begins by taking back the summary that ended the first. “Thou art grown old … and there is a very large country left” (13:1). The Philistine coast, the far north and the Lebanon are untouched. Joshua is told to divide it anyway. The land is given before it is all held, and each tribe is to finish the work in its own portion.'},
+{id:'caleb',act:1,t:'Caleb asks for the mountain',r:'Joshua 14; 15:13–19',d:'Gilgal; Hebron',ch:{Josh:[14,15]},who:['caleb','joshua','eleazar','achsah','othniel'],n:'Before the lots are cast, one old man steps forward with a claim forty-five years old. Moses swore that the ground Caleb walked on as a spy would be his. He is eighty-five, says he is as strong as he was at forty, and asks for the district where the Anakim are. He gets Hebron, where Abraham is buried. His daughter is won by Othniel, and asks for springs.'},
+{id:'witness',act:1,t:'The altar by the Jordan',r:'Joshua 22',d:'Shiloh; the Jordan',ch:{Josh:[22]},who:['joshua','phinehas'],n:'The eastern tribes are sent home with thanks, and on the way they build a huge altar at the river. The rest of Israel gathers at Shiloh to go to war against them, since a second altar means a second religion. Phinehas and ten chiefs go first to ask. The answer is that the altar is a copy, for no sacrifice. They built it so that the western tribes could never tell their children, “You have no part in the Lord” (22:27). A civil war is avoided by asking a question. The last chapters of Judges show what happens when no one asks.'},
+// ---- Act 2
+{id:'farewell',act:2,t:'Joshua’s warning',r:'Joshua 23',d:'not named',ch:{Josh:[23]},who:['joshua'],n:'“A long time after,” Joshua is old and calls the leaders together. Not one promise has failed (23:14), and the threats will prove as reliable as the promises. The danger he names is not defeat. It is mixing: marrying into the nations that remain and taking up their gods. Then those nations will be “a pit and a snare” (23:13).'},
+{id:'shechem',act:2,t:'Choose this day',r:'Joshua 24',d:'Shechem',ch:{Josh:[24]},who:['joshua','eleazar','phinehas'],n:'At Shechem Joshua speaks for God in the first person and tells the history from Abraham’s father, who “served strange gods,” down to the present. Then he gives the people a choice, and when they choose the Lord he tells them they cannot do it. They insist. He writes it in the book of the Law and sets up a stone as witness. Three burials end the book: Joshua, the bones of Joseph, brought from Egypt and laid in the ground Jacob bought, and Eleazar.'},
+// ---- Act 3
+{id:'after',act:3,t:'After the death of Joshua',r:'Judges 1:1–2:5',d:'the hill country, the south, the plains',ch:{Judg:[1,2]},who:['caleb','othniel','achsah','adonibezek'],n:'The tribes go up one at a time to take their portions. Judah goes first and does best, and even Judah cannot take the plain, because the Canaanites have iron chariots. From there the chapter is a list of failures, each a little worse: they did not drive them out, they lived among them, the Canaanites lived among them, and at last the Amorites pushed Dan back into the hills. An angel of the Lord comes up from Gilgal and says why. They made treaties and left the altars standing. The people weep, and the place is named Weepers.'},
+{id:'cycle',act:3,t:'The pattern',r:'Judges 2:6–3:6',d:'',ch:{Judg:[2,3]},who:['joshua'],n:'A second introduction goes back to Joshua’s death and gives the plan of the book. A generation arises “that knew not the Lord” (2:10). They serve the Baals. God hands them to raiders. They groan, and he raises up a judge and is with the judge for as long as the judge lives. Then the judge dies, and they go back and do worse than before. The nations left in the land are there to test Israel, and to teach war to those who had not known it.'},
+{id:'firstthree',act:3,t:'Othniel, Ehud and Shamgar',r:'Judges 3:7–31',d:'the south; Jericho; the Philistine border',ch:{Judg:[3]},who:['othniel','ehud','eglon','shamgar'],n:'The first judge is given in five verses, as the pattern with a name in it. The second is a story told with relish: a left-handed man, a hidden blade, a fat king, a locked door, and servants too embarrassed to knock. The third is a single verse.'},
+{id:'deborah',act:3,t:'Deborah, Barak and Jael',r:'Judges 4–5',d:'Mount Tabor; the river Kishon',ch:{Judg:[4,5]},who:['deborah','barak','jael','sisera','jabin','shamgar'],n:'The story is told twice, in prose and then in a song, and the song is much the older. The prose gives the plan: Barak on Tabor, Sisera drawn to the Kishon, the rout, the tent. The song gives what the prose leaves out. The roads were empty and the villages deserted “until Debbora arose.” The stars fought from heaven and the river swept the chariots away. The tribes are called by name, the ones that came and the ones that stayed with their flocks and ships. It ends with two women: Jael standing over Sisera, and his mother waiting at a window. In the Douay the song runs to 5:32.'},
+{id:'gideoncall',act:3,t:'Gideon called',r:'Judges 6',d:'Ophrah, in Manasseh',ch:{Judg:[6]},who:['gideon','joash','zebah'],n:'For the first time God sends a prophet before he sends a deliverer, to tell Israel why it is suffering. Then the angel of the Lord sits down under an oak and waits for a man who is hiding his grain. Gideon’s call is modeled on that of Moses: an objection, “I will be with thee,” a sign, fire. His first act is at home and by night, against his own father’s altar. Then the Spirit comes on him, he blows the horn, and with an army already gathered he asks for the sign of the fleece, twice.'},
+{id:'gideon300',act:3,t:'The three hundred',r:'Judges 7:1–8:21',d:'the spring of Harod; the valley of Jezreel; beyond the Jordan',ch:{Judg:[7,8]},who:['gideon','zebah'],n:'Thirty-two thousand is too many, “lest Israel should glory against me” (7:2). The fearful are sent home under the rule of Deuteronomy 20, and then all but those who lap water from their hands. Gideon, still afraid, is sent to overhear a Midianite telling a dream about a loaf of barley bread that knocks a tent flat. Three hundred men with horns, empty jars and torches surround the camp at night, and Midian turns its swords on itself. After the victory the story changes. Ephraim picks a quarrel, two towns of Israel refuse bread to Gideon’s men, and he comes back and punishes them with thorns and with the sword.'},
+{id:'ephod',act:3,t:'The ephod',r:'Judges 8:22–35',d:'Ophrah',ch:{Judg:[8]},who:['gideon','abimelech'],n:'Israel offers Gideon a dynasty and he gives the right answer: “the Lord shall rule over you” (8:23). In the next verse he asks for the gold earrings from the spoil and makes an ephod, a priestly vestment used for consulting God, and sets it up in his own town. “All Israel committed fornication with it” (8:27). He lives like a king, with many wives and seventy sons. The land has rest for forty years. It is the last time the book says so.'},
+{id:'abimelech',act:3,t:'Abimelech',r:'Judges 9',d:'Shechem; Thebez',ch:{Judg:[9]},who:['abimelech','jotham'],n:'The longest chapter in Judges has no judge in it. Gideon’s son by a woman of Shechem persuades his mother’s kin that one ruler is better than seventy, and murders his brothers to make it so. Shechem, where Joshua made the covenant, crowns him beside the same oak. Jotham’s fable from the mountain gives the book’s view of the men who want crowns. God sends “a very evil spirit” between the king and the city, and each destroys the other. Israel’s first king is brought down by a woman with a millstone.'},
+{id:'jephthah',act:3,t:'Jephthah',r:'Judges 10–12',d:'Gilead; Mizpah; the fords of the Jordan',ch:{Judg:[10,11,12]},who:['tola','jephthah','daughter','ibzan'],n:'Two quiet judges, and then the worst apostasy so far: seven kinds of foreign gods in one verse. When Israel cries out this time, God refuses. “Go and call upon the gods which you have chosen” (10:14). They put the idols away, and he “was touched with their miseries.” The deliverer is an outcast whom the elders of Gilead hire because they have no one else. He wins, and his vow costs him his only child. Then Ephraim picks the quarrel it picked with Gideon, and Jephthah, unlike Gideon, answers with a massacre. Three more quiet judges follow.'},
+{id:'samsonbirth',act:3,t:'Samson’s birth',r:'Judges 13',d:'Zorah, between Judah and Dan',ch:{Judg:[13]},who:['manoah','samson'],n:'Forty years under the Philistines, and for the first time Israel does not cry out. God acts anyway. An angel comes to a barren woman and tells her she will bear a son who is to be a Nazirite from the womb, under the vow of Numbers 6 for life. It is the first annunciation of this kind in the Bible, and Luke’s account of Gabriel and Zechariah follows its lines.'},
+{id:'samsonwars',act:3,t:'The wedding at Timnah, and the jawbone',r:'Judges 14–15',d:'Timnah; Ashkelon; Lehi',ch:{Judg:[14,15]},who:['samson','manoah'],n:'Samson sees a Philistine woman and wants her. His parents object. They “knew not that the thing was done by the Lord” (14:4). On the way he kills a lion, later eats honey from its carcass, and makes a riddle of it for his wedding guests, who get the answer out of his bride by threats. From there one injury answers another: thirty men killed for their clothes, the bride given away, the grain fields burned by three hundred foxes, the bride and her father burned, a slaughter, and at last three thousand men of Judah handing Samson over bound to keep the peace with their masters. He breaks the ropes and kills a thousand with the jawbone of a donkey.'},
+{id:'samsonend',act:3,t:'Gaza, Delilah and the house of Dagon',r:'Judges 16',d:'Gaza; the valley of Sorek',ch:{Judg:[16]},who:['samson','delilah'],n:'He visits a harlot in Gaza and walks off with the city gates. Then he loves a woman who is paid to find out his secret, and after three false answers he tells her all his heart. He wakes shaved, “not knowing that the Lord was departed from him” (16:20). The Philistines put out his eyes and set him to grind grain in prison. “And now his hair began to grow again” (16:22). Brought out to entertain the crowd at a feast for their god, he prays for the first time for something other than a drink of water, and pulls the house down.'},
+// ---- Act 4
+{id:'micah',act:4,t:'Micah’s idol and the tribe of Dan',r:'Judges 17–18',d:'the hill country of Ephraim; Laish',ch:{Judg:[17,18]},who:['micah','jonathanlev'],n:'A son robs his mother, she curses and then blesses, and the silver becomes an idol dedicated to the Lord. Everyone in the story means well and thinks God is pleased. A Levite with no post becomes a house chaplain for wages. Then the tribe of Dan, which has failed to hold its own land, comes through looking for an easier one, and takes the shrine, the idol and the priest along. They destroy a quiet town in the far north and name it Dan. The idol stays there “all the time that the house of God was in Silo” (18:31).'},
+{id:'gibeah',act:4,t:'The Levite’s concubine',r:'Judges 19',d:'Bethlehem; Gibeah of Benjamin',ch:{Judg:[19]},who:['levite','concubine'],n:'A Levite avoids a Canaanite town at nightfall to lodge among his own people. What follows is told in the words of Genesis 19: the square, the one host who takes them in, the men of the city at the door demanding the guest, the offer of the women instead. In Sodom angels were inside the house and the door was shut. Here no one stops it. Israel has become what it was sent to replace. Gibeah is the town Saul will come from.'},
+{id:'benjamin',act:4,t:'The war on Benjamin',r:'Judges 20–21',d:'Mizpah; Gibeah; Shiloh',ch:{Judg:[20,21]},who:['levite','phinehas'],n:'All Israel assembles “as one man,” for the only time in the book, and it is to fight a tribe of Israel. Benjamin will not hand over the guilty. Israel loses forty thousand men in two days before it wins, and then destroys Benjamin’s towns as if they were under the ban. Six hundred men are left. Having sworn to give them no wives, the tribes find two ways round their oath: they destroy Jabesh-gilead for staying home and take its unmarried girls, and they tell the Benjaminites to seize the dancers at the feast in Shiloh. A war begun over the rape of one woman ends with the seizing of six hundred. The last sentence is the book’s verdict. In the Douay it is 21:24.'},
+// ---- Act 5
+{id:'moab',act:5,t:'To Moab and back',r:'Ruth 1',d:'Bethlehem; Moab; the road',ch:{Ruth:[1]},who:['naomi','ruth','orpah','elimelech'],n:'A famine in Bethlehem sends one family east across the Dead Sea to Moab, the country of Eglon and of Balaam’s employer. In ten years the three men are dead. Naomi hears there is bread at home again and sets out, and tells her daughters-in-law to go back: she has no more sons to give them. Orpah goes. Ruth’s answer is a vow made by Naomi’s God. They reach Bethlehem at the start of the barley harvest, and Naomi tells the women not to use her name.'},
+{id:'field',act:5,t:'The field of Boaz',r:'Ruth 2',d:'Bethlehem',ch:{Ruth:[2]},who:['ruth','boaz','naomi'],n:'Ruth goes out to glean, which the Law gives the poor and the stranger a right to do, as the Law page explains under [[l:gleaning|Gleaning, interest and the stranger]]. “It happened” that the field belonged to Boaz (2:3). The book says nothing about providence and lets the reader notice. Boaz has heard what she did for Naomi. He feeds her at his own table and sends her home with about an ephah of barley, more than a week’s food for two. Naomi hears the name and stops being bitter: the man is a kinsman, one of those with the right to redeem.'},
+{id:'floor',act:5,t:'The threshing floor',r:'Ruth 3',d:'Bethlehem',ch:{Ruth:[3]},who:['ruth','boaz','naomi'],n:'The harvest ends and nothing more has happened, so Naomi makes a plan. Ruth is to wash, dress, go down to the threshing floor where Boaz will sleep beside his grain, uncover his feet and lie down. It is a dangerous thing to ask, and the Hebrew is full of words that can be taken two ways. What Ruth says when he wakes is plain. “Spread thy coverlet over thy servant, for thou art a near kinsman” (3:9). She is asking him to marry her. He calls it a kindness, tells her there is a nearer kinsman, and sends her home before light with six measures of barley.'},
+{id:'gate',act:5,t:'The gate, and a son',r:'Ruth 4',d:'the gate of Bethlehem',ch:{Ruth:[4]},who:['boaz','ruth','naomi','obed'],n:'Boaz sits in the gate, stops the nearer kinsman as he passes, and seats ten elders. He offers the man Elimelech’s field, and the man says yes. Then Boaz adds that the field comes with Ruth the Moabitess, and with the duty of raising an heir to the dead who will inherit it. The man withdraws and hands over his sandal. The elders bless Ruth by Rachel, Leah and Tamar. A son is born, the women give him to Naomi, and ten names lead to David.'}
+];
+const BLOCKS=[
+{id:'eastlots',after:'remains',k:'l',t:'East of the Jordan',r:'Joshua 13:8–33',ch:{Josh:[13]},n:'What Moses had already given to Reuben, Gad and half of Manasseh from the kingdoms of Sihon and Og. Two notes are set among the borders. Balaam the soothsayer was killed in that war (13:22). And Levi receives no land, “because the Lord the God of Israel himself is their possession” (13:33).'},
+{id:'judahlots',after:'caleb',k:'l',t:'Judah',r:'Joshua 15',ch:{Josh:[15]},n:'The first lot and the largest: the whole south, from the Dead Sea to the coast. The border is traced point by point, and then more than a hundred towns are listed by district. The chapter ends on what Judah could not do. The Jebusites still held Jerusalem “until this present day” (15:63), and would until David.'},
+{id:'josephlots',after:'caleb',k:'l',t:'The house of Joseph',r:'Joshua 16–17',ch:{Josh:[16,17]},n:'Ephraim and the western half of Manasseh take the central hills. The five daughters of Zelophehad come to Eleazar and Joshua and collect the inheritance Moses promised them (17:3–6). Then the sons of Joseph complain that one lot is too small for so great a people. Joshua tells them that if they are so great they can clear the forest and face the iron chariots.'},
+{id:'sevenlots',after:'caleb',k:'l',t:'Shiloh, and the seven lots',r:'Joshua 18–19',ch:{Josh:[18,19]},n:'The tent is set up at Shiloh in Ephraim, where it will stay until Eli’s day. Seven tribes still have nothing, and Joshua asks how long they mean to be slack. Three men from each tribe survey what is left and write it up in seven parts, and Joshua casts lots at the door of the tent: Benjamin, Simeon (inside Judah), Zebulun, Issachar, Asher, Naphtali, Dan. Last of all Joshua is given his own town.'},
+{id:'refuge',after:'caleb',k:'l',t:'Cities of refuge and the towns of the Levites',r:'Joshua 20–21',ch:{Josh:[20,21]},n:'Six cities, three on each side of the Jordan, where a man who has killed by accident is safe until he is tried; the law is on the Law page under [[l:eyeforeye|Eye for eye, slaves and the death penalty]]. Then forty-eight towns for the Levites, scattered through every tribe, so that no one in Israel lives far from a teacher of the Law. The section ends with the summary that governs the whole book: “Not so much as one word … was made void” (21:45; Douay 21:43).'}
+];
+const EVS=[
+// commission
+{s:'commission',a:'#the Lord',y:'anoint',v:'commissions',b:'joshua',r:'Josh 1:1–9',n:'“Take courage, and be strong,” three times over. The land is promised from the desert to Lebanon and from the Euphrates to the sea, far more than Israel ever held.'},
+{s:'commission',a:'joshua',y:'anoint',v:'calls out',b:'#Reuben, Gad and half Manasseh',r:'Josh 1:12–18',n:'They have their land already, east of the river. They leave their families there and cross armed, ahead of the rest, as they promised Moses (Num 32).'},
+// rahab
+{s:'rahab',a:'joshua',y:'anoint',v:'sends',b:'#two spies',r:'Josh 2:1',n:'From Shittim, the camp where Israel fell at Baal-peor. The Douay calls it Setim.'},
+{s:'rahab',a:'rahab',y:'save',v:'hides',b:'#the spies',r:'Josh 2:2–7',n:'Under stalks of flax on the roof. She tells the king’s men they left at dusk and can still be caught. The text reports the lie and does not comment on it.'},
+{s:'rahab',a:'rahab',y:'betray',v:'deceives',b:'#the king of Jericho',r:'Josh 2:3–7',n:'His men ride to the fords of the Jordan, and the gate is shut behind them.'},
+{s:'rahab',a:'#the spies',y:'save',v:'swear safety to',b:'rahab',r:'Josh 2:12–21',n:'On three conditions: the scarlet cord in the window, the whole family inside the house, and her silence. She ties the cord as soon as they have gone.'},
+// jordan
+{s:'jordan',a:'#the Lord',y:'save',v:'cuts off the Jordan before',b:'#Israel',r:'Josh 3:14–17',n:'At harvest, when the river overflows. The water stands “swelling up like a mountain” at Adam, some eighteen miles upstream, where the banks have been known to collapse and dam the river. The timing is the miracle.'},
+{s:'jordan',a:'#the Lord',y:'anoint',v:'exalts',b:'joshua',r:'Josh 3:7; 4:14',n:'“That they may know that as I was with Moses, so I am with thee also.” The crossing does for Joshua what the sea did for Moses.'},
+{s:'jordan',a:'joshua',y:'anoint',v:'sets up twelve stones for',b:'#the children to come',r:'Josh 4:1–9, 19–24',n:'One for each tribe, carried from where the priests stood. “What mean these stones?” The answer is a story. They cross on the tenth day of the first month, the day the Passover lamb is chosen.'},
+// gilgal
+{s:'gilgal',a:'joshua',y:'anoint',v:'circumcises',b:'#the men born in the desert',r:'Josh 5:2–9',n:'With flint knives. The generation that refused the land had not circumcised its sons. “This day have I taken away from you the reproach of Egypt,” and the place is named Gilgal, rolling.'},
+{s:'gilgal',a:'#Israel',y:'anoint',v:'keeps',b:'#the Passover',r:'Josh 5:10–12',n:'On the fourteenth day, in the plains of Jericho. The next day they eat unleavened bread and roasted grain from the land, “and the manna ceased.” It had fallen for forty years.'},
+{s:'gilgal',a:'commander',y:'rebuke',v:'halts',b:'joshua',r:'Josh 5:13–15',n:'“Art thou one of ours, or of our adversaries?” “No.” God is not on Israel’s side. Israel is to be on his. Joshua takes off his sandals on holy ground, in Canaan.'},
+// jericho
+{s:'jericho',a:'#the Lord',y:'save',v:'gives Jericho to',b:'joshua',r:'Josh 6:1–21',n:'Seven priests, seven horns, seven days, seven circuits on the seventh day. The city is taken by an act of worship, and its metal goes into the treasury of the Lord.'},
+{s:'jericho',a:'joshua',y:'kill',v:'puts under the ban',b:'#Jericho',r:'Josh 6:17–21',n:'“Let this city be an anathema.” Men and women, young and old, ox, sheep and donkey. The Hebrew word means devoted to God and so withdrawn from every human use.'},
+{s:'jericho',a:'joshua',y:'save',v:'spares',b:'rahab',r:'Josh 6:22–25',n:'The two spies bring her out with her father, mother, brothers and all her kin. They are set outside the camp at first, and then “they dwelt in the midst of Israel until this present day.”',also:['rahab']},
+{s:'jericho',a:'joshua',y:'rebuke',v:'curses',b:'#whoever rebuilds Jericho',r:'Josh 6:26',n:'He will lay its foundation at the cost of his firstborn and set up its gates at the cost of his youngest. In Ahab’s day a man named Hiel does it and loses both sons (1 Kgs 16:34).'},
+// achan
+{s:'achan',a:'achan',y:'betray',v:'steals from',b:'#the devoted things',r:'Josh 7:1, 20–21',n:'“I saw … and I coveted them, and I took.” They are the verbs of Eve at the tree (Gen 3:6).'},
+{s:'achan',a:'#the men of Ai',y:'kill',v:'rout',b:'#Israel',r:'Josh 7:2–5',n:'Thirty-six men die, and the people’s heart “melted like water.” That is what Rahab said had happened to Canaan.'},
+{s:'achan',a:'#the Lord',y:'rebuke',v:'rebukes',b:'joshua',r:'Josh 7:6–15',n:'Joshua lies on his face until evening and asks why God brought them over the Jordan at all. “Arise, why liest thou flat on the ground? Israel hath sinned.”'},
+{s:'achan',a:'#Israel',y:'kill',v:'stones',b:'achan',r:'Josh 7:16–26',n:'With his sons and daughters, his animals and his tent. The Law says children are not to die for a father’s crime (Deut 24:16), and readers have asked ever since whether the family knew what was buried under their floor. A heap of stones marks the valley of Achor, trouble. Hosea will call it “an opening of hope” (Hos 2:15).',by:['joshua']},
+{s:'achan',a:'joshua',y:'kill',v:'takes and burns',b:'#Ai',r:'Josh 8:1–29',n:'An ambush lies behind the town while the main force pretends to run. Twelve thousand die. The king is hanged and taken down at sunset, as Deuteronomy 21:23 requires. Ai means the ruin, and the site usually identified with it was already a ruin in this period, which is a problem the dives will take up.'},
+// ebal
+{s:'ebal',a:'joshua',y:'anoint',v:'reads the Law to',b:'#all Israel',r:'Josh 8:30–35',n:'“He left out nothing.” Sacrifice first, then the Law copied onto stone, then the blessings and curses shouted between two hills. The native-born and the stranger stand together.'},
+// gibeon
+{s:'gibeon',a:'gibeonites',y:'betray',v:'deceive',b:'joshua',r:'Josh 9:3–15',n:'“From a very far country thy servants are come.” They mention Egypt, Sihon and Og, and leave out Jericho and Ai, which travelers from far away would not have heard of yet.'},
+{s:'gibeon',a:'joshua',y:'save',v:'swears peace to',b:'gibeonites',r:'Josh 9:15–21',n:'The people grumble when the trick comes out. The leaders answer that they have sworn by the Lord and may not touch them.'},
+{s:'gibeon',a:'joshua',y:'rebuke',v:'curses to service',b:'gibeonites',r:'Josh 9:22–27',n:'Woodcutters and water carriers “of the altar of the Lord.” The curse puts them in the sanctuary. The tabernacle later stands at Gibeon, and Solomon has his dream there.'},
+// south
+{s:'south',a:'adonizedek',y:'kill',v:'attacks',b:'gibeonites',r:'Josh 10:1–5',n:'With the kings of Hebron, Jarmuth, Lachish and Eglon. Gibeon was “a great city, and one of the royal cities,” and its defection opened the road into the hills.'},
+{s:'south',a:'joshua',y:'save',v:'rescues',b:'gibeonites',r:'Josh 10:6–11',n:'A night march of some twenty miles uphill. He keeps a treaty he was tricked into, at once and in person. “The Lord cast down upon them great stones from heaven.”'},
+{s:'south',a:'joshua',y:'anoint',v:'commands',b:'#the sun and the moon',r:'Josh 10:12–14',n:'“Move not, O sun, toward Gabaon.” The lines are quoted from the Book of the Just, a lost collection of poems. The narrator’s own wonder is at something else: “the Lord obeying the voice of a man.”'},
+{s:'south',a:'joshua',y:'kill',v:'hangs',b:'adonizedek',r:'Josh 10:16–27',n:'And the other four kings, after his captains have set their feet on their necks. The bodies are thrown into the cave where they hid, and stones are set at its mouth.',v2:'on a tree'},
+{s:'south',a:'joshua',y:'kill',v:'takes',b:'#the cities of the south',r:'Josh 10:28–43',n:'Six towns in a set form of words. “He left not any remains therein, but slew all that breathed.” Read beside Judges 1, where Hebron and Debir have to be taken again, the language is that of a victory report, as it is in the royal inscriptions of the time.'},
+// north
+{s:'north',a:'jabin',y:'kill',v:'musters the north against',b:'joshua',r:'Josh 11:1–5',n:'Kings from Galilee to Mount Hermon, “a people exceeding numerous as the sand that is on the sea shore,” with horses and chariots.'},
+{s:'north',a:'joshua',y:'kill',v:'defeats, and burns the city of,',b:'jabin',r:'Josh 11:6–15',n:'He hamstrings the horses and burns the chariots, as he is told. The other towns on their mounds are left standing for Israel to live in. Hazor, “the head of all these kingdoms,” is burned.'},
+{s:'north',a:'joshua',y:'kill',v:'cuts off',b:'#the Anakim',r:'Josh 11:21–22',n:'From Hebron, Debir and the hill country. They remain in Gaza, Gath and Ashdod. Goliath of Gath is waiting in that sentence. The Douay calls them the Enacims.'},
+// remains / caleb / witness
+{s:'remains',a:'#the Lord',y:'anoint',v:'orders the land divided by',b:'joshua',r:'Josh 13:1–7',n:'The unconquered districts are listed first. “I am he that will cut them off,” God says. The promise is still open when the book closes.'},
+{s:'caleb',a:'caleb',y:'anoint',v:'claims Hebron from',b:'joshua',r:'Josh 14:6–15',n:'“I am eighty-five years old, as strong as I was at that time.” Joshua blesses him and gives it. Hebron had been called Kiriath-arba, after Arba, the greatest of the Anakim.'},
+{s:'caleb',a:'caleb',y:'kill',v:'drives out',b:'#the three sons of Anak',r:'Josh 15:13–14',n:'Sheshai, Ahiman and Talmai, the same three the spies saw (Num 13:22).'},
+{s:'caleb',a:'othniel',y:'kill',v:'takes Kiriath-sepher and wins',b:'achsah',r:'Josh 15:15–17',n:'The town is also called Debir. The Douay explains the old name as “the city of letters.”'},
+{s:'caleb',a:'caleb',y:'anoint',v:'gives the springs to',b:'achsah',r:'Josh 15:18–19',n:'“Give me a blessing.” A daughter asks her father for more and is given double.'},
+{s:'witness',a:'joshua',y:'anoint',v:'blesses and dismisses',b:'#the eastern tribes',r:'Josh 22:1–9',n:'They have kept their word for the whole war. They go home rich, with orders to share the spoil.'},
+{s:'witness',a:'phinehas',y:'rebuke',v:'accuses',b:'#the eastern tribes',r:'Josh 22:10–20',n:'He cites Peor and Achan: one man’s sin brought wrath on everyone. If their land is unclean, he says, come over and share ours. He is ready to give up ground to keep one altar.'},
+{s:'witness',a:'#the eastern tribes',y:'save',v:'satisfy',b:'phinehas',r:'Josh 22:21–34',n:'“The Lord the most mighty God, he knoweth.” The altar is a witness and a copy. Phinehas is glad, and the army goes home.'},
+// farewell / shechem
+{s:'farewell',a:'joshua',y:'rebuke',v:'warns',b:'#the elders of Israel',r:'Josh 23',n:'“I am going into the way of all the earth.” Cleave to the Lord, as you have until now. If you cleave to the nations instead, he will stop driving them out.'},
+{s:'shechem',a:'joshua',y:'anoint',v:'makes a covenant with',b:'#the people',r:'Josh 24:1–28',n:'“Choose this day … but as for me and my house we will serve the Lord.” They answer three times that they will serve him. “You are witnesses, that you yourselves have chosen you the Lord.” A great stone is set under the oak, because “it hath heard.”'},
+{s:'shechem',a:'#Israel',y:'anoint',v:'buries',b:'joshua',r:'Josh 24:29–33',n:'At Timnath-serah in Ephraim, aged a hundred and ten, like Joseph. Joseph’s bones are buried at Shechem, which ends a journey begun in the last verse of Genesis.'},
+// after
+{s:'after',a:'#Judah',y:'kill',v:'maims',b:'adonibezek',r:'Judg 1:1–7',n:'The Lord says Judah shall go up first. Judah asks Simeon to come along. The king is treated as he treated others, and says so.'},
+{s:'after',a:'othniel',y:'kill',v:'takes Kiriath-sepher and wins',b:'achsah',r:'Judg 1:11–15',n:'The story from Joshua 15, repeated. It puts the first judge on stage before the judges begin.',also:['caleb']},
+{s:'after',a:'#the tribes',y:'betray',v:'fail to drive out',b:'#the Canaanites',r:'Judg 1:19–36',n:'Benjamin, Manasseh, Ephraim, Zebulun, Asher, Naphtali, Dan, one after another. When Israel grew strong it put them to forced labor and left them in place. The failure in those cases was will and not strength.'},
+{s:'after',a:'#the angel of the Lord',y:'rebuke',v:'indicts',b:'#Israel',r:'Judg 2:1–5',n:'“I would not destroy them from before your face: that you may have enemies, and their gods may be your ruin.”'},
+// cycle
+{s:'cycle',a:'#Israel',y:'betray',v:'forsakes',b:'#the Lord',r:'Judg 2:10–13',n:'For Baal and the Astartes, the storm god and the goddess of the land they were farming. The book’s word for it, here and after, is fornication.'},
+{s:'cycle',a:'#the Lord',y:'save',v:'raises up judges for',b:'#Israel',r:'Judg 2:16–19',n:'A judge here is a deliverer first and a magistrate second. The Douay sometimes calls one “a saviour.” “He was moved to mercy, and heard the groanings of the afflicted.”'},
+// firstthree
+{s:'firstthree',a:'othniel',y:'save',v:'delivers Israel from',b:'#Cushan-rishathaim',r:'Judg 3:7–11',n:'A king from Mesopotamia whose name means something like Cushan of double wickedness. “The spirit of the Lord was in him,” the first time that is said of a judge.'},
+{s:'firstthree',a:'eglon',y:'betray',v:'subjects',b:'#Israel',r:'Judg 3:12–14',n:'Eighteen years. He holds the city of palm trees, Jericho, the first ground Joshua took.'},
+{s:'firstthree',a:'ehud',y:'kill',v:'kills',b:'eglon',r:'Judg 3:15–26',n:'“I have a word from God to thee.” The king stands up to receive it. Ehud is well away before the servants fetch a key.'},
+{s:'firstthree',a:'ehud',y:'save',v:'leads Israel against',b:'#Moab',r:'Judg 3:27–30',n:'He blows the horn in Ephraim and seizes the fords. Ten thousand Moabites die, “all strong and valiant men.” Eighty years of rest follow, the longest in the book.'},
+{s:'firstthree',a:'shamgar',y:'save',v:'strikes down',b:'#six hundred Philistines',r:'Judg 3:31',n:'With a farm tool. The Philistines appear here for the first time as an enemy.'},
+// deborah
+{s:'deborah',a:'deborah',y:'anoint',v:'summons',b:'barak',r:'Judg 4:4–10',n:'“If thou wilt come with me, I will go.” She comes, and tells him the honor will not be his.'},
+{s:'deborah',a:'barak',y:'kill',v:'routs the army of',b:'sisera',r:'Judg 4:12–16',n:'Down from Tabor on Deborah’s word, “This is the day.” The song says the Kishon swept them away. Not a man is left.'},
+{s:'deborah',a:'jael',y:'betray',v:'takes in, and kills,',b:'sisera',r:'Judg 4:17–22; 5:24–27',n:'“Come in to me, my lord, come in, fear not.” He asks for water and she gives him milk. He tells her to stand guard and lie for him. Barak arrives to find the work done.'},
+{s:'deborah',a:'deborah',y:'anoint',v:'sings of',b:'jael',r:'Judg 5',n:'“Blessed among women be Jahel.” Much the same is said to Judith after she kills Holofernes, and Elizabeth says it to Mary (Jdt 13:18; Lk 1:42).',also:['barak']},
+{s:'deborah',a:'deborah',y:'rebuke',v:'shames',b:'#the tribes that stayed home',r:'Judg 5:15–17, 23',n:'Reuben searched his heart among the sheepfolds. Gilead stayed beyond the Jordan, Dan with the ships, Asher on the coast. Judah is not mentioned at all.'},
+// gideon
+{s:'gideoncall',a:'#Midian',y:'kill',v:'ravages',b:'#Israel',r:'Judg 6:1–6',n:'Seven years. They come at harvest “like locusts,” with camels beyond counting, and leave nothing alive. Israel lives in caves.'},
+{s:'gideoncall',a:'#the angel of the Lord',y:'anoint',v:'calls',b:'gideon',r:'Judg 6:11–24',n:'“The Lord is with thee, O most valiant of men.” Gideon answers that if so, things would not be as they are. He is the least in the weakest clan. Fire from the rock consumes his offering, and he builds an altar called the Lord’s peace.'},
+{s:'gideoncall',a:'gideon',y:'rebuke',v:'pulls down the altar of Baal belonging to',b:'joash',r:'Judg 6:25–32',n:'By night, with ten servants, because he is afraid of his family and the town. He builds an altar to the Lord in its place and burns the sacred pole as firewood. They name him Jerubbaal, let Baal contend.'},
+{s:'gideoncall',a:'joash',y:'save',v:'defends',b:'gideon',r:'Judg 6:30–31',n:'The owner of the altar is the one who refuses to avenge it.'},
+{s:'gideoncall',a:'gideon',y:'anoint',v:'asks a sign of',b:'#the Lord',r:'Judg 6:36–40',n:'Dew on the fleece and dry ground, then dry fleece and wet ground. He has already been promised victory and has already called up the army. The text records the request without praising it. The Fathers read the fleece another way: the dew is the Word coming down first on Israel alone and then on the whole earth, and coming silently, as on Mary.'},
+{s:'gideon300',a:'#the Lord',y:'anoint',v:'reduces the army of',b:'gideon',r:'Judg 7:1–8',n:'Twenty-two thousand admit they are afraid and go. Of the ten thousand left, three hundred lap water from their hands. Nothing is said about why that matters, except that it leaves too few to take the credit.'},
+{s:'gideon300',a:'gideon',y:'kill',v:'throws into panic',b:'#the camp of Midian',r:'Judg 7:9–22',n:'“The sword of the Lord and of Gedeon.” Israel’s three hundred never draw a sword in the scene. Isaiah calls it the day of Midian and uses it for the victory of the child who is to be born (Isa 9:4).'},
+{s:'gideon300',a:'gideon',y:'save',v:'soothes',b:'#the men of Ephraim',r:'Judg 8:1–3',n:'They are angry at being called late. He tells them their gleanings are better than his whole vintage, and they calm down.'},
+{s:'gideon300',a:'gideon',y:'kill',v:'punishes',b:'#Succoth and Penuel',r:'Judg 8:4–17',n:'They would not feed his exhausted men until he had won. He threshes the elders of Succoth with thorns, and at Penuel he pulls down the tower and kills the men. They are Israelite towns.'},
+{s:'gideon300',a:'gideon',y:'kill',v:'kills',b:'zebah',r:'Judg 8:18–21',n:'The war turns out to have been a blood feud as well. “They were my brethren, the sons of my mother.” He takes the crescents from their camels’ necks.'},
+{s:'ephod',a:'#the men of Israel',y:'anoint',v:'offer the rule to',b:'gideon',r:'Judg 8:22–23',n:'“Rule thou over us and thy son, and thy son’s son.” It is the first request for a king. He refuses in words.'},
+{s:'ephod',a:'gideon',y:'betray',v:'makes a snare for',b:'#Israel',r:'Judg 8:24–27',n:'Seventeen hundred shekels of gold, some forty pounds. The man who began by tearing down an idol ends by setting one up, in the same town.'},
+// abimelech
+{s:'abimelech',a:'abimelech',y:'kill',v:'murders',b:'#his seventy brothers',r:'Judg 9:1–6',n:'“Upon one stone,” like a sacrifice. The money comes from the temple of Baal-berith, lord of the covenant, in the city of Joshua’s covenant.'},
+{s:'abimelech',a:'jotham',y:'rebuke',v:'curses',b:'abimelech',r:'Judg 9:7–21',n:'“Come ye and rest under my shadow,” says the bramble, which has none. If Shechem has dealt fairly with Gideon’s house, may it enjoy its king. If not, may fire come out of each and burn the other.',also:['jotham']},
+{s:'abimelech',a:'abimelech',y:'kill',v:'destroys',b:'#Shechem',r:'Judg 9:22–49',n:'A newcomer named Gaal stirs up the city at the grape harvest. Abimelech kills the people, levels the town, sows it with salt, and burns about a thousand men and women in the tower of the temple.'},
+{s:'abimelech',a:'#a woman of Thebez',y:'kill',v:'kills',b:'abimelech',r:'Judg 9:50–57',n:'An upper millstone, the kind a woman used every day. “God repaid the evil that Abimelech had done.”'},
+// jephthah
+{s:'jephthah',a:'#the Lord',y:'rebuke',v:'refuses',b:'#Israel',r:'Judg 10:6–16',n:'Ammon presses from the east and the Philistines from the west for eighteen years. “I will deliver you no more.” It is the only time. They answer, do what you like with us, only save us today, and they put the gods away.'},
+{s:'jephthah',a:'#the elders of Gilead',y:'anoint',v:'recall',b:'jephthah',r:'Judg 11:1–11',n:'“Are not you the men that hated me?” Their bargaining with him echoes Israel’s with God in the chapter before. He makes them swear at Mizpah before the Lord.'},
+{s:'jephthah',a:'jephthah',y:'rebuke',v:'argues the case against',b:'#the king of Ammon',r:'Judg 11:12–28',n:'A history lesson from Numbers 21. Israel took this land from Sihon the Amorite, never from Ammon, and has held it three hundred years. He slips once, naming Chemosh, Moab’s god, as Ammon’s.'},
+{s:'jephthah',a:'jephthah',y:'kill',v:'vows away',b:'daughter',r:'Judg 11:29–40',n:'The Spirit has already come upon him when he makes the vow. Nothing in the Law required it and everything in the Law forbade the keeping of it. “Alas! my daughter, thou hast deceived me.” He blames her. God says nothing in the scene.'},
+{s:'jephthah',a:'jephthah',y:'kill',v:'slaughters',b:'#the men of Ephraim',r:'Judg 12:1–6',n:'They threaten to burn his house over him for not calling them. The Gileadites hold the fords and test each fugitive with one word. An Ephraimite could not pronounce the sh. The Douay spells the word Scibboleth.'},
+// samson
+{s:'samsonbirth',a:'#the angel of the Lord',y:'anoint',v:'announces a son to',b:'manoah',r:'Judg 13:2–23',n:'The mother is to keep the Nazirite rules herself while she carries him. Manoah offers a kid on a rock, and the angel goes up in the flame.'},
+{s:'samsonbirth',a:'#the Lord',y:'anoint',v:'blesses',b:'samson',r:'Judg 13:24–25',n:'His name is from the word for the sun. “The spirit of the Lord began to be with him in the camp of Dan.”'},
+{s:'samsonwars',a:'samson',y:'kill',v:'tears apart',b:'#a young lion',r:'Judg 14:5–9',n:'Bare-handed, and he tells no one. Later he scoops honey from the carcass and gives some to his parents without saying where it came from. A Nazirite was to touch nothing dead.'},
+{s:'samsonwars',a:'#the woman of Timnah',y:'betray',v:'gives away the riddle of',b:'samson',r:'Judg 14:10–18',n:'“Out of the eater came forth meat.” The guests threaten to burn her and her father’s house. She weeps for seven days, and he tells her.'},
+{s:'samsonwars',a:'samson',y:'kill',v:'strikes down',b:'#thirty men of Ashkelon',r:'Judg 14:19',n:'To pay the wager with their clothes. The Spirit comes on him for it.'},
+{s:'samsonwars',a:'samson',y:'kill',v:'burns the harvest of',b:'#the Philistines',r:'Judg 15:1–8',n:'Three hundred foxes, or jackals, tied tail to tail with torches. The Philistines burn his wife and her father, which is what she betrayed him to prevent. He answers with a great slaughter.'},
+{s:'samsonwars',a:'#three thousand men of Judah',y:'betray',v:'hand over',b:'samson',r:'Judg 15:9–13',n:'“Knowest thou not that the Philistines rule over us?” The tribe that went up first in chapter 1 now arrests its own deliverer for disturbing the peace. He lets them bind him.'},
+{s:'samsonwars',a:'samson',y:'kill',v:'kills',b:'#a thousand Philistines',r:'Judg 15:14–20',n:'With the fresh jawbone of a donkey, and makes a rhyme about it. Then he is dying of thirst and calls on the Lord, and God opens a spring.'},
+{s:'samsonend',a:'samson',y:'rebuke',v:'carries off the gates of',b:'#Gaza',r:'Judg 16:1–3',n:'Doors, posts and bar, to a hill toward Hebron, nearly forty miles away. The Fathers saw Christ in it, breaking out of the city of death by night.'},
+{s:'samsonend',a:'delilah',y:'betray',v:'sells',b:'samson',r:'Judg 16:4–20',n:'Fresh bowstrings, new ropes, his hair woven into a loom. Each time she shouts that the Philistines are on him, and each time he goes back. “How dost thou say thou lovest me?” She presses him until his soul is weary to death.'},
+{s:'samsonend',a:'#the Philistines',y:'kill',v:'blind and enslave',b:'samson',r:'Judg 16:21–25',n:'The man who followed his eyes loses them. They praise Dagon for the capture and send for him to make sport.'},
+{s:'samsonend',a:'samson',y:'kill',v:'brings down the house on',b:'#the lords of the Philistines',r:'Judg 16:26–31',n:'“Let me die with the Philistines.” About three thousand were on the roof alone. His family comes for the body. Augustine and Aquinas ask whether he took his own life, and answer that he acted at God’s prompting.'},
+// micah
+{s:'micah',a:'micah',y:'betray',v:'makes an idol and a priest for',b:'#his own house',r:'Judg 17:1–6',n:'His mother dedicates the silver “to the Lord” for a carved image. The second commandment is broken in his name. “Every one did that which seemed right to himself.”'},
+{s:'micah',a:'micah',y:'anoint',v:'hires',b:'jonathanlev',r:'Judg 17:7–13',n:'“Be unto me a father and a priest.” The phrase for installing him is the one used for Aaron’s ordination.'},
+{s:'micah',a:'#the Danites',y:'betray',v:'rob',b:'micah',r:'Judg 18:14–26',n:'He runs after them shouting that they have taken the gods he made. They ask what is the matter with him and advise him to keep his voice down.',also:['jonathanlev']},
+{s:'micah',a:'#the Danites',y:'kill',v:'destroy',b:'#Laish',r:'Judg 18:7–10, 27–31',n:'A people “secure and easy,” far from help. Nothing in the Law gave Dan this land. The shrine they found is one of the two where Jeroboam will set a golden calf (1 Kgs 12:29).'},
+// gibeah
+{s:'gibeah',a:'#an old man of Ephraim',y:'save',v:'takes in',b:'levite',r:'Judg 19:14–21',n:'No one in Gibeah offers them a roof. The one host is an outsider, as Lot was in Sodom.'},
+{s:'gibeah',a:'levite',y:'betray',v:'thrusts out',b:'concubine',r:'Judg 19:22–26',n:'The host offers his own daughter and the concubine. The men refuse. Then the Levite takes hold of her and puts her outside.'},
+{s:'gibeah',a:'#the men of Gibeah',y:'kill',v:'abuse to death',b:'concubine',r:'Judg 19:25–28',n:'They “abused her all the night.” The text does not say when she died.'},
+{s:'gibeah',a:'levite',y:'rebuke',v:'summons Israel with the body of',b:'concubine',r:'Judg 19:29–30',n:'Twelve pieces to twelve tribes. Saul will call up Israel the same way with a yoke of oxen, from this same town (1 Sam 11:7).'},
+// benjamin
+{s:'benjamin',a:'#the tribe of Benjamin',y:'betray',v:'shelters',b:'#the men of Gibeah',r:'Judg 20:12–17',n:'They muster twenty-six thousand, with seven hundred left-handed slingers who can hit a hair.'},
+{s:'benjamin',a:'#Israel',y:'kill',v:'all but destroys',b:'#Benjamin',r:'Judg 20:18–48',n:'They ask God who should go first and are told Judah, as in chapter 1. They lose twenty-two thousand, weep, and lose eighteen thousand more. Only then do they fast and sacrifice. On the third day an ambush takes the town, and twenty-five thousand Benjaminites die.',also:['phinehas']},
+{s:'benjamin',a:'#Israel',y:'kill',v:'destroys',b:'#Jabesh-gilead',r:'Judg 21:1–14',n:'For not answering the summons. Four hundred girls are spared and given to Benjamin. Saul’s first act as king will be to rescue Jabesh-gilead (1 Sam 11), and its men will bury him.'},
+{s:'benjamin',a:'#the men of Benjamin',y:'betray',v:'carry off',b:'#the daughters of Shiloh',r:'Judg 21:15–24',n:'Two hundred, from the dances at a feast of the Lord, on the elders’ advice. Their fathers are told they have broken no oath, since they did not give the girls.'},
+// ruth
+{s:'moab',a:'naomi',y:'anoint',v:'blesses and releases',b:'orpah',r:'Ruth 1:6–14',n:'“The Lord deal mercifully with you, as you have dealt with the dead and with me.” The Hebrew word is hesed, loyal kindness, the key word of the book.',also:['ruth']},
+{s:'moab',a:'ruth',y:'save',v:'cleaves to',b:'naomi',r:'Ruth 1:14–18',n:'“Whithersoever thou shalt go, I will go.” She binds herself with an oath in the name of the Lord, which is the first time she uses it. The verb for cleaving is the one used of a man and his wife in Genesis 2:24.'},
+{s:'field',a:'boaz',y:'save',v:'protects and feeds',b:'ruth',r:'Ruth 2:4–17',n:'“Under whose wings thou art fled.” She asks why he should notice a foreigner. He has been told everything.'},
+{s:'field',a:'naomi',y:'anoint',v:'blesses',b:'boaz',r:'Ruth 2:19–23',n:'“Blessed be he of the Lord,” whose kindness has not forsaken the living or the dead. It is Naomi’s first good word about God since she came home.'},
+{s:'floor',a:'naomi',y:'anoint',v:'sends to the threshing floor',b:'ruth',r:'Ruth 3:1–6',n:'She wants “rest” for Ruth, a home. The plan stakes Ruth’s name on one man’s character.'},
+{s:'floor',a:'boaz',y:'anoint',v:'pledges himself to',b:'ruth',r:'Ruth 3:7–18',n:'“All the people … know that thou art a virtuous woman.” The Hebrew phrase is the one that opens the poem of the valiant woman in Proverbs 31:10, and in the Hebrew Bible the book of Ruth comes directly after Proverbs.'},
+{s:'gate',a:'boaz',y:'save',v:'redeems the field and the name of',b:'elimelech',r:'Ruth 4:1–10',n:'The nearer kinsman is never named. The Hebrew calls him something like so-and-so. He would not risk his own inheritance to preserve another man’s name, and his own is lost.',also:['ruth','naomi']},
+{s:'gate',a:'#the elders and the people',y:'anoint',v:'bless',b:'ruth',r:'Ruth 4:11–12',n:'“Like Rachel, and Lia, who built up the house of Israel.” A Moabite is set beside the mothers of the twelve tribes.',also:['boaz']},
+{s:'gate',a:'#the women of Bethlehem',y:'anoint',v:'give a son to',b:'naomi',r:'Ruth 4:13–17',n:'Ruth, they say, “is much better to thee, than if thou hadst seven sons.” The Lord gave conception, which is one of only two things the book says he did. The other was to give bread (1:6).',also:['obed','ruth']}
+];
+const DIVES=[];
+const ST={
+Josh:{1:'s',2:'s',3:'s',4:'s',5:'s',6:'s',7:'s',8:'s',9:'s',10:'s',11:'s',12:'s',13:'sl',14:'s',15:'ls',16:'l',17:'l',18:'l',19:'l',20:'l',21:'l',22:'s',23:'s',24:'s'},
+Judg:{1:'s',2:'s',3:'s',4:'s',5:'s',6:'s',7:'s',8:'s',9:'s',10:'s',11:'s',12:'s',13:'s',14:'s',15:'s',16:'s',17:'s',18:'s',19:'s',20:'s',21:'s'},
+Ruth:{1:'s',2:'s',3:'s',4:'s'}
+};
+const CHL={
+Josh:{
+1:'The Lord commissions Joshua: be strong, and keep the book of the Law. Three days’ notice to cross. The eastern tribes pledge to fight.',
+2:'Two spies lodge with Rahab in Jericho. She hides them, confesses the Lord, and is promised her life by the sign of a scarlet cord.',
+3:'The ark goes ahead. The Jordan, in flood, stops when the priests’ feet touch it, and Israel crosses on dry ground.',
+4:'Twelve stones from the riverbed are set up at Gilgal as a memorial. The waters return. (The Douay divides the last verses differently and ends at 4:25.)',
+5:'The men are circumcised at Gilgal. The Passover is kept; the manna ceases. Joshua meets the commander of the Lord’s army. (The Douay ends at 5:16.)',
+6:'Jericho is circled for seven days and its wall falls. The city is put under the ban. Rahab and her house are spared. Joshua’s curse on the rebuilder.',
+7:'Defeat at Ai. Achan has taken from the devoted things; he is found by lot and stoned in the valley of Achor.',
+8:'Ai taken by ambush and burned. The altar on Mount Ebal; the Law written on stone and read to all the people.',
+9:'The Gibeonites pose as distant travelers and obtain a treaty. The oath is kept; they become servants of the sanctuary.',
+10:'Five kings attack Gibeon. Joshua’s night march, the hailstones, the sun standing still, the cave at Makkedah. The southern cities taken.',
+11:'The northern kings defeated at the waters of Merom. Hazor burned. The Anakim cut off. “The land rested from wars.”',
+12:'The list of defeated kings: Sihon and Og east of the Jordan, and thirty-one west of it.',
+13:'Joshua is old, and much land remains. He is told to divide it. The territories of Reuben, Gad and half Manasseh east of the Jordan. Levi has no land.',
+14:'The division begins at Gilgal. Caleb, eighty-five, claims Hebron as Moses swore.',
+15:'The borders and towns of Judah. Caleb drives out the sons of Anak; Othniel wins Achsah; she asks for springs. The Jebusites remain in Jerusalem.',
+16:'The lot of the sons of Joseph, and the territory of Ephraim. The Canaanites remain in Gezer.',
+17:'The territory of western Manasseh. The daughters of Zelophehad receive their share. Joseph’s sons complain that their lot is too small.',
+18:'The tent is set up at Shiloh. Seven tribes remain; the land is surveyed in seven parts. The lot of Benjamin.',
+19:'The lots of Simeon, Zebulun, Issachar, Asher, Naphtali and Dan. Dan later moves north. Joshua receives Timnath-serah.',
+20:'Six cities of refuge named: Kedesh, Shechem and Hebron in the west; Bezer, Ramoth and Golan in the east.',
+21:'Forty-eight towns for the Levites, by clan. “Not so much as one word … was made void.” (The Douay’s chapter is two verses shorter; RSV-2CE 21:43–45 is Douay 21:41–43.)',
+22:'The eastern tribes go home and build an altar by the Jordan. War is threatened; Phinehas inquires; the altar is a witness, not for sacrifice.',
+23:'Joshua’s farewell to the leaders: hold to the Lord, do not mix with the nations that remain.',
+24:'The covenant at Shechem: the history recited, the choice put, the stone set up. Joshua dies at 110. Joseph’s bones buried. Eleazar dies.'
+},
+Judg:{
+1:'After Joshua’s death Judah goes up first. Adoni-bezek. Caleb, Othniel and Achsah. Then the list of what each tribe failed to drive out.',
+2:'The angel at Bochim. Joshua’s death retold; a generation that knew not the Lord; the cycle of sin, oppression, deliverance and relapse.',
+3:'The nations left to test Israel. Othniel against Cushan-rishathaim. Ehud kills Eglon of Moab. Shamgar and the ox goad.',
+4:'Deborah summons Barak. Sisera’s chariots routed at the Kishon. Jael kills Sisera with a tent peg.',
+5:'The Song of Deborah. (The Douay numbers the closing note, “the land rested for forty years,” as 5:32.)',
+6:'Midian’s raids; a prophet’s rebuke. Gideon is called, tears down Baal’s altar, and asks the sign of the fleece.',
+7:'The army is cut from thirty-two thousand to three hundred. The Midianite’s dream. Trumpets, jars and torches; Midian routed.',
+8:'Ephraim’s complaint soothed. Succoth and Penuel punished. Zebah and Zalmunna killed. Gideon refuses to rule, makes an ephod, and dies.',
+9:'Abimelech murders his brothers and is made king at Shechem. Jotham’s fable. Shechem revolts and is destroyed. Abimelech dies at Thebez.',
+10:'Tola and Jair. Israel serves seven sets of gods and is sold to Ammon and the Philistines. God refuses, then relents.',
+11:'Jephthah recalled from exile. His message to the king of Ammon. His vow, his victory, and his daughter.',
+12:'Jephthah and Ephraim: Shibboleth at the fords. Ibzan, Elon and Abdon.',
+13:'Forty years under the Philistines. An angel announces Samson’s birth to Manoah’s wife. He is to be a Nazirite from the womb.',
+14:'Samson wants a woman of Timnah. The lion and the honey. The riddle at the wedding feast, and the thirty men of Ashkelon.',
+15:'The foxes in the grain. Samson handed over by Judah; a thousand killed with a jawbone at Lehi. The spring.',
+16:'The gates of Gaza. Delilah. Samson shaved, blinded and set to grind. He pulls down the house of Dagon and dies.',
+17:'Micah’s silver, his idol and his shrine. He hires a Levite from Bethlehem. “There was no king in Israel.”',
+18:'The Danites spy out Laish, take Micah’s idol and priest, destroy the town and rename it Dan.',
+19:'A Levite fetches his concubine from Bethlehem. The night at Gibeah. He sends her body to the twelve tribes.',
+20:'Israel assembles at Mizpah. Benjamin will not give up Gibeah. Two defeats, then an ambush; Benjamin is nearly destroyed.',
+21:'Wives for the six hundred survivors: the girls of Jabesh-gilead and the dancers of Shiloh. “Every one did that which seemed right to himself.” (RSV-2CE 21:25 is Douay 21:24.)'
+},
+Ruth:{
+1:'Famine sends Elimelech’s family to Moab. He and his sons die. Naomi returns to Bethlehem, and Ruth will not leave her.',
+2:'Ruth gleans in the field of Boaz, a kinsman of Elimelech. He protects and feeds her.',
+3:'At Naomi’s direction Ruth goes to Boaz on the threshing floor at night and asks him to act as kinsman. He agrees.',
+4:'At the gate a nearer kinsman gives up his right. Boaz marries Ruth. Obed is born. The line from Perez to David.'
+}
+};
+const GUIDE={};
+const MOM={};
+const DEEP={};
+const THREADS=[
+['Every word kept, and land left over','Joshua says twice that not one of God’s promises failed (21:45; 23:14) and twice that much of the land was not yet taken (13:1; 23:4–5). Both are meant. The gift was complete, and taking possession of it was left to each tribe and each generation. Judges 1 shows what they did with it. Then Judges gives three reasons the nations were left: as a punishment (2:3), as a test of whether Israel would keep the way of the Lord (2:22), and to teach war to those who had not known it (3:2). Hebrews takes it a step further. If Joshua had given them rest, God would not have spoken of another day (Heb 4:8).'],
+['The cycle that runs down','Judges 2:11–19 states the pattern, and [[othniel]] fits it exactly. After him every turn is worse. [[ehud]] wins by an assassination. [[barak]] will not go without a woman. [[gideon]] needs three signs and ends with an idol. [[jephthah]] kills his daughter and forty-two thousand Israelites. [[samson]] never raises an army and dies a prisoner. The rest shrinks too: forty years, eighty, forty, forty, and then none. After Gideon the phrase “the land rested” is not used again. By the time of Samson the people have stopped crying out. The book’s shape is a spiral downward, and the last five chapters are the bottom of it.'],
+['The Spirit of the Lord','The Spirit comes on [[othniel]], clothes itself with [[gideon]], comes on [[jephthah]], and rushes on [[samson]] four times. In each case it is power for a task. It is given to men who are doubtful, rash or dissolute, and it does not make them holy. Jephthah makes his vow after the Spirit has come. Samson’s strength leaves him only when his hair is cut. The same Spirit will rush on Saul and then leave him for David. The New Testament distinguishes gifts given for the good of others from the grace that makes a person pleasing to God (1 Cor 12–13). Judges is the plainest Old Testament picture of the first without the second.'],
+['Weak things','A left-handed man, an ox goad, a tent peg, three hundred men with jars, a millstone dropped by a woman, a jawbone. A harlot of Jericho keeps faith when a prince of Judah does not. The reason is stated once: “lest Israel should glory against me, and say: I was delivered by my own strength” (Judg 7:2). Paul states it again: God chose the weak things of the world to shame the strong (1 Cor 1:27).'],
+['The women','How women fare is the book’s barometer. It begins with [[achsah]], who asks her father for springs and gets them, and with [[deborah]], to whom all Israel comes for judgment. In the middle are [[jael]] and the woman of Thebez, who finish what the men could not. Then a [[daughter]] is sacrificed for her father’s vow, a bride is burned with her father, a [[concubine]] is put out the door, and the daughters of Shiloh are carried off with the elders’ consent. The book of Ruth is set in the same years and reads as the answer. A foreign widow is noticed, protected, fed and asked what she wants.'],
+['No king in Israel','The sentence comes four times in the last five chapters (17:6; 18:1; 19:1; 21:25), twice with its other half: every man did what was right in his own eyes. Whether the writer wants a king is less clear than it looks. [[gideon]] says the Lord is king, and then lives like one. [[abimelech]] is what a king looks like. The request finally made to Samuel is granted as a concession, as [[s:king|Give us a king]] shows. What Judges proves is the need. Ruth, by ending on the name of David, says where the answer will come from.'],
+['Outsiders in, insiders out','[[rahab]] the Canaanite is saved out of Jericho, and [[achan]] of Judah is put under the ban inside Israel. The [[gibeonites]] end up serving the altar. [[caleb]] is a Kenizzite, [[jael]] a Kenite, [[ruth]] a Moabite, and the Law itself bars Moab from the assembly (Deut 23:3). Meanwhile Israel becomes Canaan. Gibeah repeats Sodom, and Benjamin is destroyed like Jericho. The line between the people of God and the nations runs through faith and not through blood, and these three books say so before any prophet does.'],
+['Stones','Joshua is a book of monuments, most of them “until this present day.” Twelve stones at Gilgal. A heap over Achan, a heap over the king of Ai, great stones at the mouth of the cave at Makkedah. The Law on stones at Ebal. The altar of witness at the Jordan. The stone under the oak at Shechem, which has heard everything. A people with no king and no capital is given a land marked with reminders, and the question the book puts in children’s mouths is “What mean these stones?” (Josh 4:21).'],
+['The giants','The spies saw the sons of Anak and felt like grasshoppers (Num 13:33). Joshua cuts the Anakim off from the hills, [[caleb]] takes their city, and a remnant is left in three Philistine towns, one of them Gath. That is where the thread goes next: [[s:goliath|David and Goliath]]. Where it comes from is on the Genesis page under [[g:giants|Enoch, the long lives and the giants]], and Og of Bashan, whose kingdom is divided in Joshua 13, is on the [[xp:og|Exodus page]].'],
+['Bethlehem and Gibeah','The last three stories in these books all pass through Bethlehem. Micah’s Levite comes from there, the concubine comes from there, and Ruth comes home to it. The two in Judges go wrong when they leave it, and the worst of it happens in Gibeah of Benjamin. Gibeah is Saul’s town and Bethlehem is David’s. Whoever arranged these books was already arguing about which house should rule.']
+];
+const CLASH=[
+{t:'Joshua, Josue, Jesus',ids:['joshua'],d:'One name. The Douay’s Josue follows the Latin. The Greek Old Testament writes Iesous, which is the name the angel gives to Mary’s son, and so at Acts 7:45 and Hebrews 4:8 the Douay prints “Jesus” where Joshua is meant. The Fathers thought the coincidence was intended: it is not Moses, the Law, who brings the people in, and the man who does bears this name.'},
+{t:'Two Jabins of Hazor',ids:['jabin','sisera'],d:'Joshua kills a Jabin and burns Hazor (Josh 11). In Judges 4 Jabin king of Canaan reigns in Hazor. The name may have been borne by more than one king of the city, as Pharaoh or Abimelech were. Many scholars think one event is remembered two ways. In Judges 4–5 the real enemy is Sisera, and Jabin never appears in person.'},
+{t:'Gideon and Jerubbaal',ids:['gideon'],d:'The same man. Jerubbaal, let Baal contend, is the name he is given after he pulls down the altar, and chapter 9 uses it throughout. Second Samuel 11:21 writes Jerubbesheth, with the word for shame in place of Baal. The Douay has Gedeon and Jerobaal.'},
+{t:'Othniel, Kenaz and Caleb',ids:['othniel','caleb'],d:'Othniel is “the son of Cenez, the younger brother of Caleb.” The phrase can mean that Othniel was Caleb’s younger brother or that Kenaz was, which would make Othniel his nephew. Either way he marries Caleb’s daughter. Caleb is himself called a Kenizzite, so Kenaz may be the name of the clan.'},
+{t:'Towns with two names',ids:['caleb','micah'],d:'Hebron was Kiriath-arba. Debir was Kiriath-sepher. Bethel was Luz. Jerusalem is Jebus in Judges 19. Laish, or Leshem, becomes Dan. The Douay has Cariath-Arbe, Dabir and Cariath-Sepher, Luza, and Lais.'},
+{t:'Gibeon, Gibeah, Geba',ids:['gibeonites','levite'],d:'Three towns within a few miles of each other in Benjamin, all from the word for a hill. Gibeon is the town of the treaty and the long day. Gibeah is the town of the outrage, and later Saul’s. The Douay spells them Gabaon and Gabaa.'},
+{t:'More than one Bethlehem',ids:['ibzan','ruth'],d:'Ruth’s Bethlehem is “Bethlehem Juda,” and the books say so each time, because there was another in Zebulun (Josh 19:15). Ibzan’s Bethlehem is probably the northern one, since the judges on either side of him are northerners. Jewish tradition identified Ibzan with Boaz all the same.'},
+{t:'Moses or Manasseh',ids:['jonathanlev'],d:'At Judges 18:30 the Hebrew text writes the name of Jonathan’s grandfather as Moses with a small letter n hung above the line, which turns it into Manasseh. The scribes left the original visible. The Latin and the Douay read Moses, and so does the RSV-2CE.'},
+{t:'Naomi and Mara; the Douay’s names',ids:['naomi','boaz'],d:'Naomi means pleasant, and she asks to be called Mara, bitter; no one does. The Douay spells the people of these books in the Latin way: Noemi, Booz, Orpha; Aod for Ehud, Debbora, Jahel, Gedeon, Jephte, Dalila, Michas; Hai for Ai, Silo for Shiloh, Sichem for Shechem, Galgal for Gilgal.'}
+];
+const ROAD=[
+{t:'Shittim',r:'Josh 2:1; 3:1',n:'The last camp east of the Jordan. The spies go out from here.',s:'rahab'},
+{t:'The Jordan, at Adam',r:'Josh 3:14–17',d:'10th day, 1st month',n:'The river stops far upstream. The priests stand in the bed with the ark.',s:'jordan'},
+{t:'Gilgal',r:'Josh 4:19–5:12',d:'14th day: the Passover',n:'The base camp for the whole war. Twelve stones, circumcision, the first bread of the land.',s:'gilgal'},
+{t:'Jericho',r:'Josh 6',n:'Seven days. The wall falls. The first city, wholly devoted.',s:'jericho'},
+{t:'Ai, near Bethel',r:'Josh 7–8',n:'Up from the valley into the hills. A defeat, and then an ambush.',s:'achan'},
+{t:'Mount Ebal, at Shechem',r:'Josh 8:30–35',n:'The altar and the reading of the Law. The center of the land, reached without a recorded battle.',s:'ebal'},
+{t:'Gibeon',r:'Josh 9–10',n:'The treaty, and the night march to keep it.',s:'gibeon'},
+{t:'Beth-horon, Aijalon, Makkedah',r:'Josh 10:10–27',n:'The pursuit down the pass westward. Hailstones, the long day, the cave.',s:'south'},
+{t:'The south',r:'Josh 10:28–43',n:'Libnah, Lachish, Eglon, Hebron, Debir, and back to Gilgal.',s:'south'},
+{t:'The waters of Merom, and Hazor',r:'Josh 11',n:'Nearly a hundred miles north. The chariots burned, and the greatest city of Canaan with them.',s:'north'},
+{t:'Shiloh',r:'Josh 18:1',n:'The tent is set up in Ephraim, and the last seven lots are cast before it.',b:'sevenlots'},
+{t:'Shechem',r:'Josh 24',n:'The covenant, the stone, and the bones of Joseph.',s:'shechem'}
+];
+const TEXTS=[
+{t:'Be strong',r:'Josh 1:5–9',n:'“I will not leave thee, nor forsake thee.”',s:'commission'},
+{t:'Rahab’s confession',r:'Josh 2:9–11',n:'A Canaanite states the faith of Israel.',s:'rahab'},
+{t:'What mean these stones?',r:'Josh 4:21–24',n:'The children’s question and the answer to give.',s:'jordan'},
+{t:'Not one word failed',r:'Josh 21:43–45; 23:14',n:'The summary of the book. Douay 21:41–43.',b:'refuge',s2:'farewell'},
+{t:'Choose this day',r:'Josh 24:14–15',n:'“As for me and my house we will serve the Lord.”',s:'shechem'},
+{t:'The pattern of the judges',r:'Judg 2:11–19',n:'The whole book in nine verses.',s:'cycle'},
+{t:'The Song of Deborah',r:'Judg 5',n:'One of the oldest poems in the Bible.',s:'deborah'},
+{t:'Jotham’s fable',r:'Judg 9:7–15',n:'The trees go looking for a king.',s:'abimelech'},
+{t:'Samson’s riddle',r:'Judg 14:14, 18',n:'“Out of the strong came forth sweetness.”',s:'samsonwars'},
+{t:'The refrain',r:'Judg 17:6; 21:25',n:'“In those days there was no king in Israel.” Douay 21:24.',s:'micah',s2:'benjamin'},
+{t:'Ruth’s vow',r:'Ruth 1:16–17',n:'“Thy people shall be my people, and thy God my God.”',s:'moab'},
+{t:'The blessing at the gate',r:'Ruth 4:11–12',n:'Rachel, Leah and Tamar; Ephrathah and Bethlehem.',s:'gate'}
+];
+const JUDGES=[
+{p:'othniel',n:'Othniel',m:'Judah · against Cushan-rishathaim of Mesopotamia · 8 years under him, 40 of rest',r:'Judg 3:7–11',d:'The pattern with nothing added.'},
+{p:'ehud',n:'Ehud',m:'Benjamin · against Eglon of Moab · 18 years, then 80 of rest',r:'Judg 3:12–30',d:'A left-handed man and a hidden blade.'},
+{p:'shamgar',n:'Shamgar',m:'Tribe not given · against the Philistines · no years given',r:'Judg 3:31',d:'One verse and an ox goad.'},
+{p:'deborah',n:'Deborah, with Barak',m:'Ephraim and Naphtali · against Jabin of Hazor and Sisera · 20 years, then 40 of rest',r:'Judg 4–5',d:'A prophetess, a reluctant general, and a tent peg.'},
+{p:'gideon',n:'Gideon',m:'Manasseh · against Midian and Amalek · 7 years, then 40 of rest',r:'Judg 6–8',d:'Three hundred men, and afterward an ephod. The last rest in the book.'},
+{p:'abimelech',n:'Abimelech, who was no judge',m:'Shechem · against his own people · reigned 3 years',r:'Judg 9',d:'Gideon’s son makes himself king.',x:1},
+{p:'tola',n:'Tola',m:'Issachar · no enemy named · judged 23 years',r:'Judg 10:1–2',d:'He “arose” after Abimelech.'},
+{p:'tola',n:'Jair',m:'Gilead · no enemy named · judged 22 years',r:'Judg 10:3–5',d:'Thirty sons on thirty donkeys.'},
+{p:'jephthah',n:'Jephthah',m:'Gilead · against Ammon · 18 years, then judged 6',r:'Judg 10:6–12:7',d:'An outcast hired back. The vow, and civil war with Ephraim.'},
+{p:'ibzan',n:'Ibzan',m:'Bethlehem · no enemy named · judged 7 years',r:'Judg 12:8–10',d:'Thirty sons and thirty daughters.'},
+{p:'ibzan',n:'Elon',m:'Zebulun · no enemy named · judged 10 years',r:'Judg 12:11–12',d:'A name and a grave.'},
+{p:'ibzan',n:'Abdon',m:'Ephraim · no enemy named · judged 8 years',r:'Judg 12:13–15',d:'Forty sons, thirty grandsons, seventy donkeys.'},
+{p:'samson',n:'Samson',m:'Dan · against the Philistines · 40 years under them; judged 20',r:'Judg 13–16',d:'He will “begin” to deliver. Samuel and David finish it.'}
+];
+const TRIBES=[
+{t:'Reuben, Gad and half Manasseh',r:'Josh 13:8–33',n:'East of the Jordan, from the Arnon to Mount Hermon: the old kingdoms of Sihon and Og. Given by Moses before the crossing.'},
+{t:'Judah',r:'Josh 15',n:'The southern hills, the Negeb and the lowland toward the coast. Hebron goes to Caleb. Not taken: Jerusalem (15:63), and the plain, where the chariots were (Judg 1:19).'},
+{t:'Simeon',r:'Josh 19:1–9',n:'Towns inside Judah’s portion, around Beersheba, “because it was too great” for Judah. Simeon is in time absorbed.'},
+{t:'Ephraim',r:'Josh 16',n:'The central hills, with Shiloh, Bethel and Joshua’s own town. Not taken: Gezer.'},
+{t:'Manasseh, the western half',r:'Josh 17',n:'North of Ephraim to the valley of Jezreel, with Shechem. Not taken: Beth-shean, Taanach, Megiddo and Dor, the fortress towns of the plain.'},
+{t:'Benjamin',r:'Josh 18:11–28',n:'A small strip between Ephraim and Judah, holding Jericho, Gibeon, Gibeah and, on paper, Jerusalem.'},
+{t:'Zebulun and Issachar',r:'Josh 19:10–23',n:'Lower Galilee and the valley of Jezreel, around Mount Tabor.'},
+{t:'Asher and Naphtali',r:'Josh 19:24–39',n:'The coast toward Tyre and Sidon, and upper Galilee with Hazor and Kedesh. Asher “dwelt in the midst of the Chanaanites” (Judg 1:32).'},
+{t:'Dan',r:'Josh 19:40–48; Judg 1:34; 18',n:'A lot on the coastal plain west of Benjamin, which it could not hold. Part of the tribe moves to Laish in the far north. Samson’s family is among those who stayed.'},
+{t:'Levi',r:'Josh 13:14, 33; 21',n:'No territory. Forty-eight towns with pasture, spread through all the others, six of them cities of refuge. “The Lord the God of Israel himself is their possession.”'}
+];
+const KP=new Set(['elijah','elisha','ahijah','shemaiah','man_of_god','micaiah','jonah','amos','hosea','isaiah','micah','oded','nahum','zephaniah','huldah','jeremiah','uriah','habakkuk','baruch','daniel','ezekiel','joel','obadiah','zechariah_p','jehu_p','hanani','azariah_o','jahaziel']);
+const BOOKS={Josh:'Joshua',Judg:'Judges',Ruth:'Ruth'};
+const CHAPS={Josh:R(1,24),Judg:R(1,21),Ruth:R(1,4)};
+const ADD={};
+const GROUPS=[['Joshua and his generation',3],['The judges',1],['Israel in the days of the judges',0],['Ruth’s Bethlehem',2],['The nations',4]];
+const SN={s:'Story',l:'Land'};
+const bkById={}; BLOCKS.forEach(b=>bkById[b.id]=b);
+function tags(b,c){ const st=(ST[b]||{})[c]||''; return st.split('').map(k=>`<span class="tg tg-${k}">${SN[k]}</span>`).join(''); }
+
+const byId={}; SP.concat(FP).forEach(x=>byId[x.id]=x);
+const famIds=new Set(); (function walk(a){ a.forEach(n=>{ if(n.p) famIds.add(n.p); if(n.k) walk(n.k); if(n.tree) walk(n.tree); }); })(FAM);
+const scById={}; SCENES.forEach(s=>scById[s.id]=s);
+const PS=new Set(Object.keys(GUIDE));
+const $=s=>document.querySelector(s);
+const state={book:'Josh',chap:'',sel:null};
+const cv=v=>(v===''||isNaN(+v))?v:+v;
+function chLabel(b,c){ return typeof c==='string'?`${BOOKS[b]} ${ADD[c]}`:`${BOOKS[b]} ${c}`; }
+let lastFocus=null;
+const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function dates(x){ return x.dates||''; }
+function chipCls(x){ return PS.has(x.id)?'c-prop':x.c===1?'c-saul':x.c===2?'c-men':x.c===3?'c-dav':'c-neutral'; }
+function chip(id){ const x=byId[id]; return `<button type="button" class="chip ${chipCls(x)}" data-go="${id}">${x.short||x.name}</button>`; }
+function who(ref,cls){
+  if(ref.startsWith('#')) return `<span class="${cls} plain">${ref.slice(1)}</span>`;
+  if(ref.startsWith('k:')){ const [k,lab]=ref.slice(2).split('|'); return `<a class="xref" href="kings.html#${KP.has(k)?'guide-':'k-'}${k}">${lab||k}</a>`; }
+  const x=byId[ref]; return `<button type="button" class="pn" data-go="${ref}">${x.short||x.name}</button>`;
+}
+function cap(s){ return s.charAt(0).toUpperCase()+s.slice(1); }
+function evHTML(e,withScene){
+  let subj=who(e.a,'who'); if(e.a.startsWith('#')) subj=`<span class="who plain">${cap(e.a.slice(1))}</span>`;
+  const sc=withScene?` <button type="button" class="sc-link" data-scene="${e.s}">Scene: ${scById[e.s].t}</button>`:'';
+  return `<li class="ev t-${e.y}">${subj} <span class="vb">${e.v}</span> ${who(e.b,'who')}${e.v2?` <span class="vb">${e.v2}</span>`:''}<cite>${e.r}</cite><span class="nt">${xref(e.n)}${sc}</span></li>`;
+}
+
+function diveHTML(d){
+  const body=d.sec.map(([h,items])=>`<h5>${h}</h5>`+items.map(it=>Array.isArray(it)?`<p><b>${/[.?!]$/.test(it[0])?it[0]:it[0]+'.'}</b> ${xref(it[1])}</p>`:`<p>${xref(it)}</p>`).join('')).join('');
+  return `<details class="dive" id="dd-${d.id}"><summary><span class="dv-k">${d.k||'Deep dive'}</span><span class="dv-t">${d.t}</span><span class="dv-r">${d.r}</span><span class="dv-l">${d.lead}</span><span class="dv-more"><span class="o">${d.k?'Read the portrait':'Read the deep dive'}</span><span class="c">Close</span></span></summary><div class="dv-body">${body}<button type="button" class="dv-close" data-closedive="${d.id}">${d.k?'Close the portrait':'Close the deep dive'}</button></div></details>`;
+}
+function chsHTML(s){
+  const items=[]; Object.keys(s.ch).forEach(b=>s.ch[b].forEach(c=>{ const t=(CHL[b]||{})[c]; if(t) items.push(`<li data-ch="${b}:${c}"><b>${chLabel(b,c)}</b> ${((ST[b]||{})[c]||'').length>1?tags(b,c):''}${t}</li>`); }));
+  return items.length?`<details class="chs"><summary>Chapter by chapter</summary><ul>${items.join('')}</ul></details>`:'';
+}
+function blockHTML(b){
+  return `<li class="blk" id="bk-${b.id}"><p class="blk-k"><span class="tg tg-${b.k}">${SN[b.k]}</span>a list, summarized here</p><h4 tabindex="-1">${b.t}</h4><p class="sc-ref">${b.r}</p><p class="blk-n">${xref(b.n)}</p>${chsHTML(b)}${DIVES.filter(d=>d.b===b.id).map(diveHTML).join('')}<p class="blk-go"><a href="#land">The tribes and their land, drawn further down</a></p></li>`;
+}
+function renderStory(){
+  let h='';
+  ACTS.forEach((a,i)=>{
+    h+=`<div class="act a${i}"><h3>${a.t}</h3><p>${a.n}</p></div><ol class="scenes a${i}">`;
+    SCENES.filter(s=>s.act===i).forEach(s=>{
+      const evs=EVS.filter(e=>e.s===s.id);
+      h+=`<li class="scene" id="sc-${s.id}"><h4 tabindex="-1">${s.t}</h4><p class="sc-ref">${s.r}<span>${s.d}</span></p><p class="sc-n">${xref(s.n)}</p>${s.dt?`<p class="sc-dt"><b>In Deuteronomy</b>${xref(s.dt)}</p>`:''}<div class="sc-who">${s.who.map(chip).join('')}</div>${evs.length?`<ul class="evs">${evs.map(e=>evHTML(e,false)).join('')}</ul>`:''}${chsHTML(s)}${DIVES.filter(d=>d.s===s.id).map(diveHTML).join('')}</li>`;
+      BLOCKS.filter(b=>b.after===s.id).forEach(b=>{ h+=blockHTML(b); });
+    });
+    h+='</ol>';
+  });
+  $('#story').innerHTML=h;
+}
+function renderCast(){
+  $('#cast-list').innerHTML=GROUPS.map(([t,c])=>`<h3>${t}</h3><ul class="cast-list">${SP.filter(p=>p.c===c).map(p=>`<li><button type="button" class="cast-row" data-go="${p.id}"><b>${p.name}</b><span>${p.role}</span></button></li>`).join('')}</ul>`).join('');
+}
+
+function scenesFor(){
+  if(!state.chap) return [];
+  const c=cv(state.chap);
+  return SCENES.filter(s=>s.ch[state.book]&&s.ch[state.book].includes(c));
+}
+function blocksFor(){
+  if(!state.chap) return [];
+  const c=cv(state.chap);
+  return BLOCKS.filter(b=>b.ch[state.book]&&b.ch[state.book].includes(c));
+}
+function firstTarget(){
+  const scs=scenesFor(), bks=blocksFor(); if(!state.chap) return null;
+  const st=(ST[state.book]||{})[cv(state.chap)]||'s';
+  if(st[0]==='s'&&scs.length) return ['s',scs[0].id];
+  if(bks.length) return ['b',bks[0].id];
+  if(scs.length) return ['s',scs[0].id];
+  return null;
+}
+function goFirst(flash){ const t=firstTarget(); if(!t) return; if(t[0]==='s') goScene(t[1],flash); else goBlock(t[1],flash); }
+function goBlock(id,flash){
+  const a=document.getElementById('bk-'+id); if(!a) return;
+  if($('#sheet').classList.contains('open')) close();
+  const y=a.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-10;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  if(flash){ a.classList.add('here'); setTimeout(()=>apply(),1600); }
+  const hh=a.querySelector('h4'); if(hh) hh.focus({preventScroll:true});
+}
+function apply(){
+  const scs=scenesFor(), bks=blocksFor();
+  document.querySelectorAll('.scene').forEach(n=>n.classList.toggle('here',scs.some(s=>'sc-'+s.id===n.id)));
+  document.querySelectorAll('.blk').forEach(n=>n.classList.toggle('here',bks.some(b=>'bk-'+b.id===n.id)));
+  const f=$('#found');
+  if(!state.chap){ f.innerHTML='<span class="hint">Choose a chapter to see its strand and place.</span>'; }
+  else {
+    const c=cv(state.chap);
+    const people=SP.filter(x=>x.ch[state.book]&&x.ch[state.book].includes(c));
+    const sc=scs.map(s=>`<button type="button" class="sc-link" data-scene="${s.id}">${s.t}</button>`).concat(bks.map(b=>`<button type="button" class="sc-link" data-blk="${b.id}">${b.t}</button>`)).join(', ');
+    const dv=DIVES.filter(d=>d.ch[state.book]&&d.ch[state.book].includes(c));
+    f.innerHTML=`<span class="hint">${chLabel(state.book,c)} ${tags(state.book,c)}${sc}</span>`+dv.map(d=>`<button type="button" class="chip c-dive" data-dive="${d.id}">Deep dive: ${d.t}</button>`).join('')+people.map(x=>chip(x.id)).join('');
+  }
+  $('#clear').hidden=!state.chap;
+  const key=state.chap?`${state.book}:${state.chap}`:'';
+  document.querySelectorAll('.chs li').forEach(li=>{ const on=li.dataset.ch===key; li.classList.toggle('here',on); if(on) li.closest('details').open=true; });
+}
+function goScene(id,flash){
+  const a=document.getElementById('sc-'+id); if(!a) return;
+  if($('#sheet').classList.contains('open')) close();
+  const y=a.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-10;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  if(flash){ a.classList.add('here'); setTimeout(()=>apply(),1600); }
+  const hh=a.querySelector('h4'); if(hh) hh.focus({preventScroll:true});
+}
+
+function goDive(id){
+  const d=document.getElementById('dd-'+id); if(!d) return;
+  if($('#sheet').classList.contains('open')) close();
+  d.open=true;
+  const y=d.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-10;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  const t=d.querySelector('summary'); if(t) t.focus({preventScroll:true});
+}
+function xref(s){
+  return s.replace(/\[\[([\w:]+)(?:\|([^\]]+))?\]\]/g,(m,id,label)=>{
+    if(id.startsWith('dd:')){ const dd=DIVES.find(v=>v.id===id.slice(3)); return `<button type="button" class="xref" data-dive="${id.slice(3)}">${label||(dd?dd.t:id)}</button>`; }
+    if(id.startsWith('k:')){ const k=id.slice(2); return `<a class="xref" href="kings.html#${KP.has(k)?'guide-':'k-'}${k}">${label||k}</a>`; }
+    if(id.startsWith('gth:')){ const k=id.slice(4); return `<a class="xref" href="genesis.html#th-${k}">${label||k}</a>`; }
+    if(id.startsWith('gp:')){ const k=id.slice(3); return `<a class="xref" href="genesis.html#p-${k}">${label||k}</a>`; }
+    if(id.startsWith('g:')){ const k=id.slice(2); return `<a class="xref" href="genesis.html#dd-${k}">${label||k}</a>`; }
+    if(id.startsWith('sp:')){ const k=id.slice(3); return `<a class="xref" href="samuel.html#p-${k}">${label||k}</a>`; }
+    if(id.startsWith('xp:')){ const k=id.slice(3); return `<a class="xref" href="exodus.html#p-${k}">${label||k}</a>`; }
+    if(id.startsWith('x:')){ const k=id.slice(2); return `<a class="xref" href="exodus.html#dd-${k}">${label||k}</a>`; }
+    if(id.startsWith('l:')){ const k=id.slice(2); return `<a class="xref" href="law.html#dd-${k}">${label||k}</a>`; }
+    if(id.startsWith('s:')){ const k=id.slice(2); return `<a class="xref" href="samuel.html#dd-${k}">${label||k}</a>`; }
+    if(id.startsWith('m:')){ const k=id.slice(2); return `<a class="xref" href="maccabees.html#dd-${k}">${label||k}</a>`; }
+    if(id.startsWith('eg:')){ const k=id.slice(3); return `<a class="xref" href="exile.html#guide-${k}">${label||k}</a>`; }
+    if(id.startsWith('e:')){ const k=id.slice(2); return `<a class="xref" href="exile.html#dd-${k}">${label||k}</a>`; }
+    const x=byId[id]; if(!x) return label||id;
+    const lab=label||x.short||x.name;
+    return GUIDE[id]?`<button type="button" class="xref" data-guide="${id}">${lab}</button>`:`<button type="button" class="xref" data-go="${id}">${lab}</button>`;
+  });
+}
+function clashHTML(id){
+  const gs=CLASH.filter(g=>g.ids.includes(id));
+  if(!gs.length) return '';
+  return `<div class="clash"><h3>Watch the name</h3>${gs.map(g=>`<p><strong>${g.t}.</strong> ${xref(g.d)}</p>`).join('')}</div>`;
+}
+function personSheet(x){
+  let h=`<h2 id="sh-title" tabindex="-1">${x.name}</h2><p class="sh-sub">${x.role}${dates(x)?'; '+dates(x):''}</p>`;
+  let a=''; if(x.aka) a+=`Also called ${x.aka}. `; if(x.nn) a+=`${x.nn}. `; if(x.dy) a+=`<span>Douay-Rheims: ${x.dy}.</span>`;
+  if(a) h+=`<p class="sh-aka">${a}</p>`;
+  h+=`<p class="sum" style="margin-top:12px">${xref(x.sum)}</p>`;
+  if(famIds.has(x.id)) h+=`<button type="button" class="guide-link" data-fam="${x.id}">Find in the family lists</button>`;
+  if(GUIDE[x.id]) h+=`<button type="button" class="guide-link" data-guide="${x.id}">Open the reading guide</button>`;
+  const pts=DIVES.filter(d=>d.p===x.id);
+  if(pts.length) h+=`<h3>${pts.length>1?'Portraits':'Portrait'}</h3><p class="sc-chips">${pts.map(d=>`<button type="button" class="chip c-dive" data-dive="${d.id}">${d.t}</button>`).join('')}</p>`;
+  const evs=EVS.filter(e=>e.a===x.id||e.b===x.id||(e.by||[]).includes(x.id)||(e.also||[]).includes(x.id));
+  if(evs.length) h+=`<h3>What they did, and what was done to them</h3><ul class="evs">${evs.map(e=>{
+    const li=evHTML(e,true);
+    return (e.by||[]).includes(x.id)?li.replace('<span class="nt">',`<span class="nt">${x.short||x.name} gave the order. `):li;
+  }).join('')}</ul>`;
+  const dvs=DIVES.filter(d=>d.who.includes(x.id));
+  if(dvs.length) h+=`<h3>Deep dives</h3><p class="sc-chips">${dvs.map(d=>`<button type="button" class="chip c-dive" data-dive="${d.id}">${d.t}</button>`).join('')}</p>`;
+  const scs=SCENES.filter(s=>s.who.includes(x.id));
+  if(scs.length) h+=`<h3>Scenes</h3><p class="sc-chips">${scs.map(s=>`<button type="button" class="chip c-neutral" data-scene="${s.id}">${s.t}</button>`).join('')}</p>`;
+  h+=`<h3>Read</h3><p class="refs">${x.refs}</p>`;
+  return h+clashHTML(x.id);
+}
+function open(id){
+  const x=byId[id]; if(!x) return;
+  if(!$('#sheet').contains(document.activeElement)) lastFocus=document.activeElement;
+  state.sel=id;
+  $('#sheet-body').innerHTML=personSheet(x);
+  const sh=$('#sheet'); sh.inert=false; sh.classList.add('open'); sh.scrollTop=0;
+  requestAnimationFrame(()=>{ const t=$('#sh-title'); if(t) t.focus({preventScroll:true}); });
+}
+function close(){
+  const sh=$('#sheet'); sh.classList.remove('open'); sh.inert=true; state.sel=null;
+  if(lastFocus&&document.contains(lastFocus)) lastFocus.focus({preventScroll:true});
+}
+
+function guideCard(id){
+  const p=byId[id], g=GUIDE[id];
+  return `<article class="g" style="--pc:var(--prophet)" id="guide-${id}"><h4 tabindex="-1">${p.name}</h4><p class="g-meta">${dates(p)}. ${p.role}.</p><p>${p.sum}</p><h5>Confronted</h5><p>${g.c}</p>${DEEP[id]?`<h5>Beneath the surface</h5><div class="g-deep">${DEEP[id].map(d=>`<p><b>${/[.?!]$/.test(d[0])?d[0]:d[0]+'.'}</b> ${xref(d[1])}</p>`).join('')}</div>`:''}<details class="g-mom"><summary>Key moments (${MOM[id].length})</summary><ol class="g-m">${MOM[id].map(m=>`<li><b>${m[0]}</b> <cite>${m[1]}</cite><span class="g-d">${m[2]}</span></li>`).join('')}</ol></details><h5>Reading path</h5><p>${g.r}</p><h5>As you read</h5><p>${g.t}</p><button type="button" class="g-back" data-go="${id}">Details and scenes</button></article>`;
+}
+function goGuide(id){
+  const a=document.getElementById('guide-'+id); if(!a) return;
+  if($('#sheet').classList.contains('open')) close();
+  const y=a.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-12;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  a.classList.add('flash'); setTimeout(()=>a.classList.remove('flash'),1800);
+  const hh=a.querySelector('h4'); if(hh) hh.focus({preventScroll:true});
+}
+
+function famNode(nd){
+  if(nd.m) return `<li class="fm">${nd.m}</li>`;
+  const x=byId[nd.p]; const kids=nd.k&&nd.k.length; const op=!!nd.o; const nm=x.short||x.name;
+  return `<li class="fn${nd.pr?' fpr':''}" data-fn="${nd.p}"><div class="fr">${nd.g?`<span class="fgen">${nd.g}</span>`:''}${kids?`<button type="button" class="ftg" aria-expanded="${op}" aria-label="Show or hide what came of ${nm}">${op?'▾':'▸'}</button>`:'<span class="ftg" aria-hidden="true">·</span>'}<span class="fb">${nd.pr?'<span class="fmark" title="Line of promise">◆</span> ':''}<button type="button" class="pn" data-go="${nd.p}">${nm}</button>${nd.g&&x.dates?` <span class="fage">${x.dates}</span>`:''}<span class="fnote">${xref(nd.n||(x.role+'.'))}</span></span></div>${kids?`<ul class="ft"${op?'':' hidden'}>${nd.k.map(famNode).join('')}</ul>`:''}</li>`;
+}
+function renderFamily(){
+  $('#family-lists').innerHTML=FAM.map(f=>`<section class="fam-list" id="fam-${f.id}"><h3>${f.t}</h3><p class="fam-intro">${xref(f.n)}</p><button type="button" class="fam-ctl" data-famall="open" data-list="${f.id}">Open every branch</button><button type="button" class="fam-ctl" data-famall="close" data-list="${f.id}">Close them</button><ul class="ft">${f.tree.map(famNode).join('')}</ul></section>`).join('');
+}
+function setBranch(li,open){
+  const ul=li.querySelector(':scope > ul.ft'); if(!ul) return;
+  ul.hidden=!open;
+  const b=li.querySelector(':scope > .fr > button.ftg'); if(b){ b.setAttribute('aria-expanded',open?'true':'false'); b.textContent=open?'▾':'▸'; }
+}
+function goFam(id){
+  const li=document.querySelector('.fn[data-fn="'+id+'"]'); if(!li) return;
+  if($('#sheet').classList.contains('open')) close();
+  let p=li.parentElement.closest('.fn'); while(p){ setBranch(p,true); p=p.parentElement.closest('.fn'); }
+  const y=li.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-12;
+  window.scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+  li.classList.add('flash'); setTimeout(()=>li.classList.remove('flash'),1800);
+  const b=li.querySelector('.pn'); if(b) b.focus({preventScroll:true});
+}
+function renderLower(){
+  $('#judges-list').innerHTML=JUDGES.map(x=>`<li${x.x?' class="nj"':''}><span>${x.m}</span><button type="button" class="pn" data-go="${x.p}"><b>${x.n}</b></button><cite>${x.r}</cite>${x.d}</li>`).join('');
+  $('#tribes-list').innerHTML=TRIBES.map(x=>`<li><b>${x.t}</b><cite>${x.r}</cite><span class="tx-n">${xref(x.n)}</span></li>`).join('');
+  $('#road-list').innerHTML=ROAD.map(x=>`<li><button type="button" class="xref" ${x.b?`data-blk="${x.b}"`:`data-scene="${x.s}"`}><b>${x.t}</b></button><cite>${x.r}</cite>${x.d?`<span class="rd-d">${x.d}</span>`:''}<span class="rd-n">${xref(x.n)}</span></li>`).join('');
+  $('#texts-list').innerHTML=TEXTS.map(x=>{ const go=[]; if(x.s) go.push(`<button type="button" class="sc-link" data-scene="${x.s}">${scById[x.s].t}</button>`); if(x.s2) go.push(`<button type="button" class="sc-link" data-scene="${x.s2}">${scById[x.s2].t}</button>`); if(x.b) go.push(`<button type="button" class="sc-link" data-blk="${x.b}">${bkById[x.b].t}</button>`); return `<li><b>${x.t}</b><cite>${x.r}</cite><span class="tx-n">${x.n} Where it falls: ${go.join(', ')}.</span></li>`; }).join('');
+  $('#threads-list').innerHTML=THREADS.map(t=>`<div class="th"><h3>${t[0]}</h3><p>${xref(t[1])}</p></div>`).join('');
+  $('#clashes').innerHTML=CLASH.map(g=>`<article><h3>${g.t}</h3><p>${xref(g.d)}</p><div>${g.ids.map(chip).join('')}</div></article>`).join('');
+}
+
+function buildChaps(){
+  let h='<option value="">Chapter</option>';
+  CHAPS[state.book].forEach(c=>{ h+=`<option value="${c}">${typeof c==='string'?ADD[c]:c}</option>`; });
+  $('#chap').innerHTML=h; $('#chap').value=state.chap;
+}
+function save(){ try{ localStorage.setItem('jd-reading',JSON.stringify({b:state.book,c:state.chap})); }catch(e){} }
+function load(){
+  try{
+    const v=JSON.parse(localStorage.getItem('jd-reading')||'null');
+    if(v&&BOOKS[v.b]){ state.book=v.b; state.chap=(v.c&&CHAPS[v.b].map(String).includes(String(v.c)))?String(v.c):''; }
+  }catch(e){}
+}
+
+document.addEventListener('click',e=>{
+  const tg=e.target.closest('button.ftg');
+  if(tg){ const li=tg.closest('.fn'); setBranch(li,tg.getAttribute('aria-expanded')!=='true'); return; }
+  const fa=e.target.closest('[data-famall]');
+  if(fa){ const op=fa.dataset.famall==='open'; document.querySelectorAll('#fam-'+fa.dataset.list+' .fn').forEach(li=>setBranch(li,op)); return; }
+  const fm=e.target.closest('[data-fam]');
+  if(fm){ goFam(fm.dataset.fam); return; }
+  const cd=e.target.closest('[data-closedive]');
+  if(cd){ const d=document.getElementById('dd-'+cd.dataset.closedive); if(d){ d.open=false; const y=d.getBoundingClientRect().top+window.scrollY-$('#bar').offsetHeight-10; window.scrollTo({top:y,behavior:'auto'}); } return; }
+  const dvb=e.target.closest('[data-dive]');
+  if(dvb){ goDive(dvb.dataset.dive); return; }
+  const bk=e.target.closest('[data-blk]');
+  if(bk){ goBlock(bk.dataset.blk,true); return; }
+  const sc=e.target.closest('[data-scene]');
+  if(sc){ goScene(sc.dataset.scene,true); return; }
+  const gd=e.target.closest('[data-guide]');
+  if(gd){ goGuide(gd.dataset.guide); return; }
+  const g=e.target.closest('[data-go]');
+  if(g){ open(g.dataset.go); }
+});
+$('#close').addEventListener('click',close);
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&$('#sheet').classList.contains('open')) close(); });
+$('#book').addEventListener('change',e=>{ state.book=e.target.value; state.chap=''; buildChaps(); save(); apply(); });
+$('#chap').addEventListener('change',e=>{ state.chap=e.target.value; save(); apply(); requestAnimationFrame(()=>goFirst(false)); });
+$('#clear').addEventListener('click',()=>{ state.chap=''; $('#chap').value=''; save(); apply(); });
+
+load();
+$('#book').value=state.book;
+buildChaps();
+renderStory();
+renderCast();
+renderFamily();
+renderLower();
+apply();
+if(state.chap){ setTimeout(()=>goFirst(false),250); }
+const cm=location.hash.match(/^#ch-(\w+)-(\d+)$/);
+if(cm&&BOOKS[cm[1]]&&CHAPS[cm[1]].includes(+cm[2])){ state.book=cm[1]; state.chap=cm[2]; save(); $('#book').value=state.book; buildChaps(); apply(); setTimeout(()=>goFirst(false),300); }
+const bm=location.hash.match(/^#bk-(\w+)$/);
+if(bm&&bkById[bm[1]]) setTimeout(()=>goBlock(bm[1],true),300);
+const hm=location.hash.match(/^#p-(\w+)$/);
+if(hm&&byId[hm[1]]) setTimeout(()=>open(hm[1]),300);
+const dm=location.hash.match(/^#dd-(\w+)$/);
+if(dm) setTimeout(()=>goDive(dm[1]),300);
+const fh=location.hash.match(/^#fam-(\w+)$/);
+if(fh&&famIds.has(fh[1])) setTimeout(()=>goFam(fh[1]),300);
+const gm=location.hash.match(/^#guide-(\w+)$/);
+if(gm&&GUIDE[gm[1]]) setTimeout(()=>goGuide(gm[1]),300);
+})();
+</script>
+<script>
+try{ if(/github\.io$/.test(location.hostname)) document.getElementById('home-link').hidden=false; }catch(e){}
+</script>
+</body>
+</html>
